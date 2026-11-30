@@ -11,14 +11,6 @@
     "url": "https://aka.doubaocdn.com/s/t3TUlOaDfC",
     "notes": "1.8.198：转发 /gomoku/* 五子棋接口；含终局 ACK 去重与语音全套修复。"
   },
-  "requires": {
-    "plugin": "astrbot_plugin_lanyu_tools",
-    "version": "1.0.28",
-    "url": "https://aka.doubaocdn.com/s/QQ3Jfzus3Q",
-    "size": 645972,
-    "sha256": "abccc2c886331fda06f9780402d8e9f3a77c1ba10c3d917c461a0ba0c009dd14",
-    "note": "象棋 + 五子棋 + 抖音解析；1.0.28 新增 /gomoku/{state,new,move,undo,say,chat,sync}，15×15 无禁手，玩家执黑先手；象棋与五子棋 AI 都改到 asyncio.to_thread 线程里算，不再阻塞事件循环；残局写 lanyu_gomoku_live.json。需先于 self_app 安装。"
-  },
   "app": {
     "versionCode": 127,
     "versionName": "0.1.0-lanyu127",
