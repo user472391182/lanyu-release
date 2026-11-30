@@ -97,11 +97,11 @@
     {
       "id": "astrbot_plugin_songloft_bridge",
       "name": "小爱音乐桥",
-      "version": "1.5.11",
-      "url": "https://aka.doubaocdn.com/s/7v3FS1mUuV",
-      "size": 85330,
-      "sha256": "8ffada346716164ce55c6cad7cdb0c6ae1e357d4c52a1aa84787c3374fc3a014",
-      "notes": "1.5.11：曲库页显示真实曲库目录；新增「扫描下载目录」一键把手机 Download/Music 里的音频导入曲库（丢文件进目录也会自动登记）"
+      "version": "1.5.12",
+      "url": "https://aka.doubaocdn.com/s/JJdnDbmRIi",
+      "size": 85857,
+      "sha256": "6e1989ffa2d51198c88598e7db68fe6d8d133469e7f89160997031d434caa88b",
+      "notes": "1.5.12：删除/清空队列改成两步点击（不再用 confirm，WebView 会吞）；删除失败原因写在页面提示行；删除匹配先精确后模糊"
     },
     {
       "id": "astrbot_plugin_memory_vault",
