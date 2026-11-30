@@ -1,30 +1,30 @@
 {
   "plugin": "astrbot_plugin_self_app",
-  "version": "1.8.193",
-  "url": "https://aka.doubaocdn.com/s/GYsMyfgamP",
-  "size": 269132,
-  "sha256": "9ff098cd0b9b32af0ff6cbe33fc0ae98520ef9fd8e13127e152f9bbd905d9ec8",
+  "version": "1.8.198",
+  "url": "https://aka.doubaocdn.com/s/t3TUlOaDfC",
+  "size": 272804,
+  "sha256": "a3855c36a42d941d318e0468cf4234b1429f33027aeef15cc74b8ee5d8e70071",
   "layout": "flat",
-  "note": "1.8.193：修「下完棋好久之后突然冒一句这盘的结果」。棋局快照里的胜负以前每次聊天都会塞进模型上下文，旧局结束态一直存在，模型就隔一小时又报一次结果。现在对终局结果做 ACK：同一盘（status+手数）只送进上下文一次，之后记录到 lanyu_chess_result_ack.json 不再重复；终局超过 45 分钟也不再当当前棋局。含 1.8.192 的语音修复（v_/voice_ 路由前缀、ASR 路径、7 天回收）。",
+  "note": "1.8.198：新增 /gomoku/* 转发，和象棋一样把五子棋接口从 self_app(6199/6198) 转发到工具箱 127.0.0.1:6200，App 只认 /gomoku/*。含 1.8.193 的棋局终局结果 ACK 去重、45 分钟过期，以及语音路由前缀、ASR 路径、7 天回收等全部既有修复。",
   "plugin_detail": {
-    "version": "1.8.193",
-    "url": "https://aka.doubaocdn.com/s/GYsMyfgamP",
-    "notes": "1.8.193：棋局终局结果 ACK 去重 + 45 分钟过期；含语音全套修复。"
+    "version": "1.8.198",
+    "url": "https://aka.doubaocdn.com/s/t3TUlOaDfC",
+    "notes": "1.8.198：转发 /gomoku/* 五子棋接口；含终局 ACK 去重与语音全套修复。"
   },
   "requires": {
     "plugin": "astrbot_plugin_lanyu_tools",
-    "version": "1.0.4",
-    "url": "https://aka.doubaocdn.com/s/5ewVB9L86a",
-    "size": 620793,
-    "sha256": "e771b737e0b70f4eea2e7c184a99ee0bd4593ecd2732dcdcffeb6ca13004e61e",
-    "note": "象棋 + 抖音解析；1.0.4 加终局结果时间戳（result_ts），同一盘结果反复 sync 不再刷新成「刚结束」。"
+    "version": "1.0.28",
+    "url": "https://aka.doubaocdn.com/s/QQ3Jfzus3Q",
+    "size": 645972,
+    "sha256": "abccc2c886331fda06f9780402d8e9f3a77c1ba10c3d917c461a0ba0c009dd14",
+    "note": "象棋 + 五子棋 + 抖音解析；1.0.28 新增 /gomoku/{state,new,move,undo,say,chat,sync}，15×15 无禁手，玩家执黑先手；象棋与五子棋 AI 都改到 asyncio.to_thread 线程里算，不再阻塞事件循环；残局写 lanyu_gomoku_live.json。需先于 self_app 安装。"
   },
   "app": {
-    "versionCode": 115,
-    "versionName": "0.1.0-lanyu115",
-    "url": "https://aka.doubaocdn.com/s/fogX5U6Uxr",
-    "size": 100843713,
-    "sha256": "e91cc4826932d9a0916ba3f52bae8a3bb691446d52247fb7a7764a5e5d4e79dc",
-    "notes": "v115：语音条长按弹菜单（下载原声 / 转文字），常驻「转文字」按钮撤掉；下载存 Music/AstrBotBubble；正式渠道 com.lanyu.app 覆盖安装保留数据。"
+    "versionCode": 127,
+    "versionName": "0.1.0-lanyu127",
+    "url": "https://aka.doubaocdn.com/s/45aapihSbG",
+    "size": 109361286,
+    "sha256": "7cfa53c4f42306f630a1a6787ccf8f79b56f3f3981e8f971830da420857f9671",
+    "notes": "v127：「跟澜宝下象棋」页右上角新增「下五子棋」入口，象棋/五子棋两页可互相切换，同一套澜宝台词和边下边聊；悔一步、再来一局齐全，最后一手红圈标记。AI 计算移出事件循环，轮询与聊天不再跟着卡。覆盖安装保留数据。"
   }
 }
