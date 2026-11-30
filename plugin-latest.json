@@ -1,35 +1,124 @@
 {
-  "plugin": "astrbot_plugin_self_app",
-  "version": "1.8.201",
-  "url": "https://aka.doubaocdn.com/s/95DIqIEBHv",
-  "size": 275997,
-  "sha256": "f3f34ed44625cb8ea40e273361aba59401993e8070373bc57468ef904bac7188",
-  "layout": "flat",
-  "note": "1.8.201：board_status 报最近五局与累计胜负；棋局按需注入。全部插件已入云端，App 更新页可按中文名勾选安装。",
-  "plugin_detail": {
-    "version": "1.8.201",
-    "url": "https://aka.doubaocdn.com/s/95DIqIEBHv",
-    "notes": "1.8.201：board_status 增最近五局 + 累计胜负。"
+ "plugin": "astrbot_plugin_self_app",
+ "version": "1.8.202",
+ "url": "https://aka.doubaocdn.com/s/bKSwfsaXro",
+ "size": 276495,
+ "sha256": "8f5883974fcbf3ac6f3b6945cf275cbe8bf89580c575f131e2f6facfbccf0223",
+ "layout": "flat",
+ "note": "1.8.202：主动消息与朋友圈文案不再套句式，交给她自己写；「刚刷到…」开场判重写；朋友圈素材加入刷到的东西（只当背景）。全部插件已入云端，App 更新页可按中文名勾选安装。",
+ "plugin_detail": {
+  "version": "1.8.202",
+  "url": "https://aka.doubaocdn.com/s/bKSwfsaXro",
+  "notes": "1.8.202：主动消息与朋友圈文案不再套句式，交给她自己写；「刚刷到…」开场判重写；朋友圈素材加入刷到的东西（只当背景）。"
+ },
+ "plugins": [
+  {
+   "id": "astrbot_plugin_self_app",
+   "name": "澜雨直连",
+   "version": "1.8.202",
+   "url": "https://aka.doubaocdn.com/s/bKSwfsaXro",
+   "size": 276495,
+   "sha256": "8f5883974fcbf3ac6f3b6945cf275cbe8bf89580c575f131e2f6facfbccf0223",
+   "required": true,
+   "notes": "App 的后端通道，必装；1.8.202 起主动消息 / 朋友圈文案交给她自己写"
   },
-  "plugins": [
-    {"id": "astrbot_plugin_self_app", "name": "澜雨直连", "version": "1.8.201", "url": "https://aka.doubaocdn.com/s/95DIqIEBHv", "size": 275997, "sha256": "f3f34ed44625cb8ea40e273361aba59401993e8070373bc57468ef904bac7188", "required": true, "notes": "App 的后端通道，必装"},
-    {"id": "astrbot_plugin_lanyu_tools", "name": "澜宝工具服务", "version": "1.0.31", "url": "https://aka.doubaocdn.com/s/rq5Y8ERsMO", "size": 654639, "sha256": "7e04e531537dac37b55b410d16af7cc6dc62a5395b9bf4f846e76d2ad480c607", "notes": "象棋 / 五子棋 / 抖音解析 / 头像壁纸，战绩存档"},
-    {"id": "astrbot_plugin_lanyu_context", "name": "澜雨上下文压缩", "version": "1.0.3", "url": "https://aka.doubaocdn.com/s/KKA0eJdIsC", "size": 9887, "sha256": "074dbd30c7f839f3c46fb6aa50dec1845a42801b61013a612e736400619eee90", "notes": "折叠陈旧工具结果、压历史图片，省 token"},
-    {"id": "astrbot_plugin_lanyu_schedule", "name": "澜雨作息表", "version": "1.4.0", "url": "https://aka.doubaocdn.com/s/yIYnGEQuoL", "size": 16853, "sha256": "e04db0e2cf2227dabdffc92eb781d33b97631c99eb70d5499d6abbddcf65f649", "notes": "澜宝的作息安排"},
-    {"id": "astrbot_plugin_life_state", "name": "生命状态", "version": "1.0.5", "url": "https://aka.doubaocdn.com/s/K7SGYGhhnt", "size": 37602, "sha256": "902c8f1455024a6652354ef2925e818fb5820297a953068fe79a871c49f82ee0", "notes": "身体 / 情绪 / 60 秒心跳"},
-    {"id": "astrbot_plugin_lanyu_info", "name": "澜宝信息窗", "version": "1.1.0", "url": "https://aka.doubaocdn.com/s/RZ78ZM2Qxw", "size": 9674, "sha256": "bf4f171a750365b05aa27233b0cce287fbbd654ec106de3471f1ddae82092d44", "notes": "倩影 / 资料卡"},
-    {"id": "astrbot_plugin_feiyu_lanzhi", "name": "大肥鱼澜姿绘图", "version": "1.1.0", "url": "https://aka.doubaocdn.com/s/vlCAl2ozuA", "size": 23421, "sha256": "83b1782d70c718452e8254c68536134bc7828290792c2405af2bcef5dc9e9208", "notes": "自绘图片与表情"},
-    {"id": "astrbot_plugin_sticker_book", "name": "表情簿", "version": "1.1.10", "url": "https://aka.doubaocdn.com/s/RAVkIiG6oR", "size": 47406, "sha256": "776ad9a5d2fef3753baa0d73bd9128decc36982075977f749e651968d84888da", "notes": "表情包收藏与发送"},
-    {"id": "astrbot_plugin_qwen_tts", "name": "语音合成", "version": "1.9.3", "url": "https://aka.doubaocdn.com/s/jBRLVlO2nk", "size": 43839, "sha256": "3526fb55b6c6ee0db7c6b044008c734f360dd01e7fb554c6d089526fffedb54e", "notes": "把回复读成语音"},
-    {"id": "astrbot_plugin_songloft_bridge", "name": "小爱音乐桥", "version": "1.3.3", "url": "https://aka.doubaocdn.com/s/iqUBrkwk2j", "size": 31350, "sha256": "30b57797aded30f7c08b37a569bcd097f20ddf1122bf54bfcfcf7923bab96b99", "notes": "点歌与播放"},
-    {"id": "astrbot_plugin_memory_vault", "name": "长期记忆库", "version": "0.6.0", "url": "https://aka.doubaocdn.com/s/7L8Eoz77t8", "size": 78138, "sha256": "faa2804494c354fd3645030a2f69b0a61c8557124ecbc4debf7d81d3ff8a8be0", "notes": "Markdown 记忆库"}
-  ],
-  "app": {
-    "versionCode": 129,
-    "versionName": "0.1.0-lanyu129",
-    "url": "https://aka.doubaocdn.com/s/hV3JULxa1E",
-    "size": 109836446,
-    "sha256": "78ef37da7f6b3fb8fda6d1a0ce3823db8ac59282f94a5a3a2e2b292d41567645",
-    "notes": "v129：更新页改成勾选式——App 与 11 个插件（中文名）各自列出，勾上哪些就装哪些，插件直接解到 AstrBot 的 plugins 目录，装完去面板点「重载插件」或重启生效。覆盖安装保留数据。"
+  {
+   "id": "astrbot_plugin_lanyu_tools",
+   "name": "澜宝工具服务",
+   "version": "1.0.31",
+   "url": "https://aka.doubaocdn.com/s/rq5Y8ERsMO",
+   "size": 654639,
+   "sha256": "7e04e531537dac37b55b410d16af7cc6dc62a5395b9bf4f846e76d2ad480c607",
+   "notes": "象棋 / 五子棋 / 抖音解析 / 头像壁纸，战绩存档"
+  },
+  {
+   "id": "astrbot_plugin_lanyu_context",
+   "name": "澜雨上下文压缩",
+   "version": "1.0.3",
+   "url": "https://aka.doubaocdn.com/s/KKA0eJdIsC",
+   "size": 9887,
+   "sha256": "074dbd30c7f839f3c46fb6aa50dec1845a42801b61013a612e736400619eee90",
+   "notes": "折叠陈旧工具结果、压历史图片，省 token"
+  },
+  {
+   "id": "astrbot_plugin_lanyu_schedule",
+   "name": "澜雨作息表",
+   "version": "1.4.0",
+   "url": "https://aka.doubaocdn.com/s/yIYnGEQuoL",
+   "size": 16853,
+   "sha256": "e04db0e2cf2227dabdffc92eb781d33b97631c99eb70d5499d6abbddcf65f649",
+   "notes": "澜宝的作息安排"
+  },
+  {
+   "id": "astrbot_plugin_life_state",
+   "name": "生命状态",
+   "version": "1.0.5",
+   "url": "https://aka.doubaocdn.com/s/K7SGYGhhnt",
+   "size": 37602,
+   "sha256": "902c8f1455024a6652354ef2925e818fb5820297a953068fe79a871c49f82ee0",
+   "notes": "身体 / 情绪 / 60 秒心跳"
+  },
+  {
+   "id": "astrbot_plugin_lanyu_info",
+   "name": "澜宝信息窗",
+   "version": "1.1.0",
+   "url": "https://aka.doubaocdn.com/s/RZ78ZM2Qxw",
+   "size": 9674,
+   "sha256": "bf4f171a750365b05aa27233b0cce287fbbd654ec106de3471f1ddae82092d44",
+   "notes": "倩影 / 资料卡"
+  },
+  {
+   "id": "astrbot_plugin_feiyu_lanzhi",
+   "name": "大肥鱼澜姿绘图",
+   "version": "1.1.0",
+   "url": "https://aka.doubaocdn.com/s/vlCAl2ozuA",
+   "size": 23421,
+   "sha256": "83b1782d70c718452e8254c68536134bc7828290792c2405af2bcef5dc9e9208",
+   "notes": "自绘图片与表情"
+  },
+  {
+   "id": "astrbot_plugin_sticker_book",
+   "name": "表情簿",
+   "version": "1.1.10",
+   "url": "https://aka.doubaocdn.com/s/RAVkIiG6oR",
+   "size": 47406,
+   "sha256": "776ad9a5d2fef3753baa0d73bd9128decc36982075977f749e651968d84888da",
+   "notes": "表情包收藏与发送"
+  },
+  {
+   "id": "astrbot_plugin_qwen_tts",
+   "name": "语音合成",
+   "version": "1.9.3",
+   "url": "https://aka.doubaocdn.com/s/jBRLVlO2nk",
+   "size": 43839,
+   "sha256": "3526fb55b6c6ee0db7c6b044008c734f360dd01e7fb554c6d089526fffedb54e",
+   "notes": "把回复读成语音"
+  },
+  {
+   "id": "astrbot_plugin_songloft_bridge",
+   "name": "小爱音乐桥",
+   "version": "1.3.3",
+   "url": "https://aka.doubaocdn.com/s/iqUBrkwk2j",
+   "size": 31350,
+   "sha256": "30b57797aded30f7c08b37a569bcd097f20ddf1122bf54bfcfcf7923bab96b99",
+   "notes": "点歌与播放"
+  },
+  {
+   "id": "astrbot_plugin_memory_vault",
+   "name": "长期记忆库",
+   "version": "0.6.0",
+   "url": "https://aka.doubaocdn.com/s/7L8Eoz77t8",
+   "size": 78138,
+   "sha256": "faa2804494c354fd3645030a2f69b0a61c8557124ecbc4debf7d81d3ff8a8be0",
+   "notes": "Markdown 记忆库"
   }
+ ],
+ "app": {
+  "versionCode": 129,
+  "versionName": "0.1.0-lanyu129",
+  "url": "https://aka.doubaocdn.com/s/hV3JULxa1E",
+  "size": 109836446,
+  "sha256": "78ef37da7f6b3fb8fda6d1a0ce3823db8ac59282f94a5a3a2e2b292d41567645",
+  "notes": "v129：更新页改成勾选式——App 与 11 个插件（中文名）各自列出，勾上哪些就装哪些，插件直接解到 AstrBot 的 plugins 目录，装完去面板点「重载插件」或重启生效。覆盖安装保留数据。"
+ }
 }
