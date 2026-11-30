@@ -97,11 +97,11 @@
     {
       "id": "astrbot_plugin_songloft_bridge",
       "name": "小爱音乐桥",
-      "version": "1.5.9",
-      "url": "https://aka.doubaocdn.com/s/4HAL6bKnXi",
-      "size": 81545,
-      "sha256": "bcb49878d1160a633e3a1faeca138483800a8e105cb51f7c25381ad510b91faf",
-      "notes": "1.5.9：曲库页新增音频上传入库、每首播放/入队/删除按钮、音箱控制卡（暂停继续 · 上下首 · 停止 · 音量 · 播放模式）"
+      "version": "1.5.10",
+      "url": "https://aka.doubaocdn.com/s/F9VH2U33Cy",
+      "size": 84260,
+      "sha256": "988b700816d2ceed15b83cd5203a94bc0435730b3630b8e5badaf9c9dc7e5e54",
+      "notes": "1.5.10：删拉流卡；播放模式改按钮并上移到页面顶部；队列起播先停音箱+首条同步推+失败回报+超时兜底；新增聊天发音频自动入库与链接入库"
     },
     {
       "id": "astrbot_plugin_memory_vault",
