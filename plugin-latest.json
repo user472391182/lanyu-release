@@ -97,11 +97,11 @@
     {
       "id": "astrbot_plugin_songloft_bridge",
       "name": "小爱音乐桥",
-      "version": "1.5.5",
-      "url": "https://aka.doubaocdn.com/s/G9mxoN59Gs",
-      "size": 71658,
-      "sha256": "89dc1c8c4949e4b25b8edcb2af1dd9d7e156ce8c2f5bc922b30b6ec199c5719f",
-      "notes": "1.5.5：登录/设备/状态类工具改常驻，扫码登录米家不再被路由到别的米家插件；含 1.5.3 无目录条目、1.5.4 配置类型修复"
+      "version": "1.5.6",
+      "url": "https://aka.doubaocdn.com/s/pcPHJGy56M",
+      "size": 77209,
+      "sha256": "faa8c1b7d525e6455df0901cf19de93c1366bd05bfd0c5a1f86309b8bfc9ef37",
+      "notes": "1.5.6：后台「拓展功能-曲库」管理页（曲库查看/删除、队列开始/停止/清空、拉流日志）；扫码登录文案改为直出小米原生码、提示有效期短与短信码兜底"
     },
     {
       "id": "astrbot_plugin_memory_vault",
