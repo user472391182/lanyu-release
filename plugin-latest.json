@@ -97,11 +97,11 @@
     {
       "id": "astrbot_plugin_songloft_bridge",
       "name": "小爱音乐桥",
-      "version": "1.3.5",
-      "url": "https://aka.doubaocdn.com/s/MtefQ85ckw",
-      "size": 32666,
-      "sha256": "f1bcb5c7b6fe3848bfa1e8ecd3971baf2a08571fc7063d9909a01b5cd4fdd5df",
-      "notes": "1.3.5 新增 sl_timer_songs（放完 N 首自动停）/ sl_timer_minutes（N 分钟后停）/ sl_timer_status / sl_timer_cancel"
+      "version": "1.3.6",
+      "url": "https://aka.doubaocdn.com/s/Em187CVhJ4",
+      "size": 33389,
+      "sha256": "ec591d590cdb20f74dcc8a2454ecf7a856dfa5b8131632d3418aa1bf3d23b98f",
+      "notes": "1.3.6 定时工具按需注入：平时不占系统提示词，只在聊音乐、刚动过播放接口或计时中才带上"
     },
     {
       "id": "astrbot_plugin_memory_vault",
