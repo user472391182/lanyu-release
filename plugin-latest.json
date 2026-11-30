@@ -1,15 +1,15 @@
 {
   "plugin": "astrbot_plugin_self_app",
-  "version": "1.8.198",
-  "url": "https://aka.doubaocdn.com/s/t3TUlOaDfC",
-  "size": 272804,
-  "sha256": "a3855c36a42d941d318e0468cf4234b1429f33027aeef15cc74b8ee5d8e70071",
+  "version": "1.8.199",
+  "url": "https://aka.doubaocdn.com/s/1SLBdEWViJ",
+  "size": 274523,
+  "sha256": "7bf054c7113346c28b8780c0d5ef74fd7ed00129113d72ac50af7a1d328d0e2b",
   "layout": "flat",
-  "note": "1.8.198：新增 /gomoku/* 转发，和象棋一样把五子棋接口从 self_app(6199/6198) 转发到工具箱 127.0.0.1:6200，App 只认 /gomoku/*。含 1.8.193 的棋局终局结果 ACK 去重、45 分钟过期，以及语音路由前缀、ASR 路径、7 天回收等全部既有修复。",
+  "note": "1.8.199：①你评论澜宝的朋友圈时，把「她发的那条 + 你这句话 + 她随后的回复」合成一条写进长期记忆（记忆里能自然想起，她自己发的日常不记）；②正在下五子棋时，主聊天也会注入棋局背景（进行中状态、手数、最后一手、谁赢谁输，终局只提一次）。顺带把事实卡和原话统一到 memory.json 的 facts 里，不再另立 items 键。工具箱仍走本地 1.0.30，不上云。",
   "plugin_detail": {
-    "version": "1.8.198",
-    "url": "https://aka.doubaocdn.com/s/t3TUlOaDfC",
-    "notes": "1.8.198：转发 /gomoku/* 五子棋接口；含终局 ACK 去重与语音全套修复。"
+    "version": "1.8.199",
+    "url": "https://aka.doubaocdn.com/s/1SLBdEWViJ",
+    "notes": "1.8.199：朋友圈评论→记忆；五子棋棋局注入主聊天；记忆文件结构统一。"
   },
   "app": {
     "versionCode": 128,
