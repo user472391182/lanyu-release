@@ -25,11 +25,11 @@
     {
       "id": "astrbot_plugin_lanyu_tools",
       "name": "澜宝工具服务",
-      "version": "1.0.32",
-      "url": "https://aka.doubaocdn.com/s/1S9leUmTIz",
-      "size": 650260,
-      "sha256": "56b15979ea8534a36c9bb0fd09237a9dee819133c8f3204fa61e048b127c9cb9",
-      "notes": "象棋 / 抖音解析 / 头像壁纸，战绩存档（五子棋已移除）"
+      "version": "1.0.33",
+      "url": "https://aka.doubaocdn.com/s/EFbw6B07ws",
+      "size": 649890,
+      "sha256": "c0d006ba8b8f5c704a1e8f0a611a0abecf9b0fae95978b3237f21a25957b8812",
+      "notes": "1.0.33：出包改为不记录目录条目，修「在线更新报 Is a directory(errno 21)」；象棋 / 抖音解析功能不变"
     },
     {
       "id": "astrbot_plugin_lanyu_context",
@@ -97,11 +97,11 @@
     {
       "id": "astrbot_plugin_songloft_bridge",
       "name": "小爱音乐桥",
-      "version": "1.5.2",
-      "url": "https://aka.doubaocdn.com/s/fQvWXL8phg",
-      "size": 71206,
-      "sha256": "60c9fd4e4e1edd59a2e44ebe936a817d3fa32b9f5dbb9fb90396ae2599e6eb42",
-      "notes": "1.5.2：内嵌库改名 slb_miservice，与其它米家插件共存不冲突；扫码登录 + 本地库直推，Songloft 可删"
+      "version": "1.5.3",
+      "url": "https://aka.doubaocdn.com/s/M7BvcBeTlH",
+      "size": 70853,
+      "sha256": "a8cdc09e9f5d364845dbbf0fdc4e1bb46e10e192f16f0f20764e14f4bcee0722",
+      "notes": "1.5.3：出包改为不记录目录条目（zip -rD），修「在线更新报 Is a directory(errno 21)」；功能同 1.5.2（内嵌米家直连 + 扫码登录 + 本地库直推）"
     },
     {
       "id": "astrbot_plugin_memory_vault",
