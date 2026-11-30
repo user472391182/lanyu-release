@@ -1,15 +1,15 @@
 {
   "plugin": "astrbot_plugin_self_app",
-  "version": "1.8.199",
-  "url": "https://aka.doubaocdn.com/s/1SLBdEWViJ",
-  "size": 274523,
-  "sha256": "7bf054c7113346c28b8780c0d5ef74fd7ed00129113d72ac50af7a1d328d0e2b",
+  "version": "1.8.200",
+  "url": "https://aka.doubaocdn.com/s/cCQ16qW4Hs",
+  "size": 275451,
+  "sha256": "07af7b1251d0cbcc5243ba6bcf1262cdf0bd78d4f37720ce24d023c95e009c1b",
   "layout": "flat",
-  "note": "1.8.199：①你评论澜宝的朋友圈时，把「她发的那条 + 你这句话 + 她随后的回复」合成一条写进长期记忆（记忆里能自然想起，她自己发的日常不记）；②正在下五子棋时，主聊天也会注入棋局背景（进行中状态、手数、最后一手、谁赢谁输，终局只提一次）。顺带把事实卡和原话统一到 memory.json 的 facts 里，不再另立 items 键。工具箱仍走本地 1.0.30，不上云。",
+  "note": "1.8.200：①棋局改成按需——只有你那句话提到棋（棋/棋盘/几手/谁赢/悔棋…）时才注入，平时聊别的不会突然提棋，终局也只提一次；②新增 board_status 工具，她或你可以随时问「棋下到哪了」现查；③你评论她朋友圈时，把「她发的那条 + 你的话 + 她的回复」合成一条写进长期记忆；④事实卡与原话统一到 memory.json 的 facts。工具箱仍本地 1.0.30，不上云。",
   "plugin_detail": {
-    "version": "1.8.199",
-    "url": "https://aka.doubaocdn.com/s/1SLBdEWViJ",
-    "notes": "1.8.199：朋友圈评论→记忆；五子棋棋局注入主聊天；记忆文件结构统一。"
+    "version": "1.8.200",
+    "url": "https://aka.doubaocdn.com/s/cCQ16qW4Hs",
+    "notes": "1.8.200：棋局按需注入（提棋才提）+ board_status 查询工具；朋友圈评论写记忆；记忆结构统一。"
   },
   "app": {
     "versionCode": 128,
