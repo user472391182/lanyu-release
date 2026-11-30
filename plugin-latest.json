@@ -1,35 +1,35 @@
 {
  "plugin": "astrbot_plugin_self_app",
- "version": "1.8.202",
- "url": "https://aka.doubaocdn.com/s/bKSwfsaXro",
- "size": 276495,
- "sha256": "8f5883974fcbf3ac6f3b6945cf275cbe8bf89580c575f131e2f6facfbccf0223",
+ "version": "1.8.203",
+ "url": "https://aka.doubaocdn.com/s/b8UY39iTYY",
+ "size": 275972,
+ "sha256": "e1c8821d28ce9b528207de2e3f1654f24b67bf458f22ba2ec8e3186b35e54a3f",
  "layout": "flat",
- "note": "1.8.202：主动消息与朋友圈文案不再套句式，交给她自己写；「刚刷到…」开场判重写；朋友圈素材加入刷到的东西（只当背景）。全部插件已入云端，App 更新页可按中文名勾选安装。",
+ "note": "1.8.203：五子棋下线——不再注入五子棋棋局、board_status 只报象棋、/gomoku 转发已移除。全部插件已入云端。",
  "plugin_detail": {
-  "version": "1.8.202",
-  "url": "https://aka.doubaocdn.com/s/bKSwfsaXro",
-  "notes": "1.8.202：主动消息与朋友圈文案不再套句式，交给她自己写；「刚刷到…」开场判重写；朋友圈素材加入刷到的东西（只当背景）。"
+  "version": "1.8.203",
+  "url": "https://aka.doubaocdn.com/s/b8UY39iTYY",
+  "notes": "1.8.203：五子棋下线——不再注入五子棋棋局、board_status 只报象棋、/gomoku 转发已移除。"
  },
  "plugins": [
   {
    "id": "astrbot_plugin_self_app",
    "name": "澜雨直连",
-   "version": "1.8.202",
-   "url": "https://aka.doubaocdn.com/s/bKSwfsaXro",
-   "size": 276495,
-   "sha256": "8f5883974fcbf3ac6f3b6945cf275cbe8bf89580c575f131e2f6facfbccf0223",
+   "version": "1.8.203",
+   "url": "https://aka.doubaocdn.com/s/b8UY39iTYY",
+   "size": 275972,
+   "sha256": "e1c8821d28ce9b528207de2e3f1654f24b67bf458f22ba2ec8e3186b35e54a3f",
    "required": true,
-   "notes": "App 的后端通道，必装；1.8.202 起主动消息 / 朋友圈文案交给她自己写"
+   "notes": "App 的后端通道，必装；1.8.203 起五子棋下线"
   },
   {
    "id": "astrbot_plugin_lanyu_tools",
    "name": "澜宝工具服务",
-   "version": "1.0.31",
-   "url": "https://aka.doubaocdn.com/s/rq5Y8ERsMO",
-   "size": 654639,
-   "sha256": "7e04e531537dac37b55b410d16af7cc6dc62a5395b9bf4f846e76d2ad480c607",
-   "notes": "象棋 / 五子棋 / 抖音解析 / 头像壁纸，战绩存档"
+   "version": "1.0.32",
+   "url": "https://aka.doubaocdn.com/s/1S9leUmTIz",
+   "size": 650260,
+   "sha256": "56b15979ea8534a36c9bb0fd09237a9dee819133c8f3204fa61e048b127c9cb9",
+   "notes": "象棋 / 抖音解析 / 头像壁纸，战绩存档（五子棋已移除）"
   },
   {
    "id": "astrbot_plugin_lanyu_context",
@@ -114,11 +114,11 @@
   }
  ],
  "app": {
-  "versionCode": 129,
-  "versionName": "0.1.0-lanyu129",
-  "url": "https://aka.doubaocdn.com/s/hV3JULxa1E",
-  "size": 109836446,
-  "sha256": "78ef37da7f6b3fb8fda6d1a0ce3823db8ac59282f94a5a3a2e2b292d41567645",
-  "notes": "v129：更新页改成勾选式——App 与 11 个插件（中文名）各自列出，勾上哪些就装哪些，插件直接解到 AstrBot 的 plugins 目录，装完去面板点「重载插件」或重启生效。覆盖安装保留数据。"
+  "versionCode": 130,
+  "versionName": "0.1.0-lanyu130",
+  "url": "https://aka.doubaocdn.com/s/8KzcuPUWni",
+  "size": 109789074,
+  "sha256": "94a2c0d887e4b7db95c329fec8aecfd9f80e130314939500da5bb00efb5bb037",
+  "notes": "v130：下线五子棋入口（象棋页不再有「下五子棋」按钮）。覆盖安装保留数据。"
  }
 }
