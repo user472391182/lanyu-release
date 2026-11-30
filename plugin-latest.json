@@ -97,11 +97,11 @@
     {
       "id": "astrbot_plugin_songloft_bridge",
       "name": "小爱音乐桥",
-      "version": "1.4.0",
-      "url": "https://aka.doubaocdn.com/s/W24US44AJP",
-      "size": 42421,
-      "sha256": "3afd9a38eb748b7844b696105d4ee9d0bebb1a7cfb10176e5aa8e2aca48da6f8",
-      "notes": "1.4.0：插件接管播放器——本地音乐库+静态直链服务(58092)+洛雪下载落盘+队列播放；Songloft 只当 MIoT 通道。新增 8 个按需注入工具（放歌/列库/删歌/队列增查启停/拉流日志）"
+      "version": "1.5.0",
+      "url": "https://aka.doubaocdn.com/s/yx8qzlv3Ra",
+      "size": 68653,
+      "sha256": "3db50dfacb22dabc2abee7163e320e61b43bf809faf700d1bbdcb9e806ac191f",
+      "notes": "1.5.0：直连米家——内嵌 miservice(MIT)+米家登录(sl_login/sl_verify)+MiNA 推流与控制+内置在线音源；Songloft 可整刪"
     },
     {
       "id": "astrbot_plugin_memory_vault",
