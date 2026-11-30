@@ -97,11 +97,11 @@
     {
       "id": "astrbot_plugin_songloft_bridge",
       "name": "小爱音乐桥",
-      "version": "1.5.7",
-      "url": "https://aka.doubaocdn.com/s/GrUny8rT1W",
-      "size": 78108,
-      "sha256": "a76aff913b00d66b322694caff1ebcb68d2dbc8e347f5b8a4970737e13361a36",
-      "notes": "1.5.7：修曲库页 bridge 未注入导致 apiGet undefined 崩溃（脚本改 module + 空值兜底）；曲库/队列/日志接口可用"
+      "version": "1.5.8",
+      "url": "https://aka.doubaocdn.com/s/SDX8LTvisP",
+      "size": 78656,
+      "sha256": "3ecaef754d733fc10cab3531cfa4e22f4c5dbed3b5a54ae411184b709d5a29ba",
+      "notes": "1.5.8：修曲库页脚本被 bridge 注入点截断（整段 JS 变正文）——注释里的 body 闭合标签去掉；ready 加 1.5s 超时兜底"
     },
     {
       "id": "astrbot_plugin_memory_vault",
