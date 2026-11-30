@@ -20,7 +20,7 @@
     {"id": "astrbot_plugin_lanyu_info", "name": "澜宝信息窗", "version": "1.1.0", "url": "https://aka.doubaocdn.com/s/RZ78ZM2Qxw", "size": 9674, "sha256": "bf4f171a750365b05aa27233b0cce287fbbd654ec106de3471f1ddae82092d44", "notes": "倩影 / 资料卡"},
     {"id": "astrbot_plugin_feiyu_lanzhi", "name": "大肥鱼澜姿绘图", "version": "1.1.0", "url": "https://aka.doubaocdn.com/s/vlCAl2ozuA", "size": 23421, "sha256": "83b1782d70c718452e8254c68536134bc7828290792c2405af2bcef5dc9e9208", "notes": "自绘图片与表情"},
     {"id": "astrbot_plugin_sticker_book", "name": "表情簿", "version": "1.1.10", "url": "https://aka.doubaocdn.com/s/RAVkIiG6oR", "size": 47406, "sha256": "776ad9a5d2fef3753baa0d73bd9128decc36982075977f749e651968d84888da", "notes": "表情包收藏与发送"},
-    {"id": "qwen_tts", "name": "语音合成", "version": "1.9.3", "url": "https://aka.doubaocdn.com/s/jBRLVlO2nk", "size": 43839, "sha256": "3526fb55b6c6ee0db7c6b044008c734f360dd01e7fb554c6d089526fffedb54e", "notes": "把回复读成语音"},
+    {"id": "astrbot_plugin_qwen_tts", "name": "语音合成", "version": "1.9.3", "url": "https://aka.doubaocdn.com/s/jBRLVlO2nk", "size": 43839, "sha256": "3526fb55b6c6ee0db7c6b044008c734f360dd01e7fb554c6d089526fffedb54e", "notes": "把回复读成语音"},
     {"id": "astrbot_plugin_songloft_bridge", "name": "小爱音乐桥", "version": "1.3.3", "url": "https://aka.doubaocdn.com/s/iqUBrkwk2j", "size": 31350, "sha256": "30b57797aded30f7c08b37a569bcd097f20ddf1122bf54bfcfcf7923bab96b99", "notes": "点歌与播放"},
     {"id": "astrbot_plugin_memory_vault", "name": "长期记忆库", "version": "0.6.0", "url": "https://aka.doubaocdn.com/s/7L8Eoz77t8", "size": 78138, "sha256": "faa2804494c354fd3645030a2f69b0a61c8557124ecbc4debf7d81d3ff8a8be0", "notes": "Markdown 记忆库"}
   ],
