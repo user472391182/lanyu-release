@@ -97,11 +97,11 @@
     {
       "id": "astrbot_plugin_songloft_bridge",
       "name": "小爱音乐桥",
-      "version": "1.5.4",
-      "url": "https://aka.doubaocdn.com/s/Z7JiJv5S4o",
-      "size": 71108,
-      "sha256": "5619dc0d08972e5a74467f2c40c10c57cb89fd8070eee970363226e00a08b961",
-      "notes": "1.5.4：修配置类型 password 不被 AstrBot 支持（mi_pass 改 string）；含 1.5.3 的无目录条目打包修复"
+      "version": "1.5.5",
+      "url": "https://aka.doubaocdn.com/s/G9mxoN59Gs",
+      "size": 71658,
+      "sha256": "89dc1c8c4949e4b25b8edcb2af1dd9d7e156ce8c2f5bc922b30b6ec199c5719f",
+      "notes": "1.5.5：登录/设备/状态类工具改常驻，扫码登录米家不再被路由到别的米家插件；含 1.5.3 无目录条目、1.5.4 配置类型修复"
     },
     {
       "id": "astrbot_plugin_memory_vault",
