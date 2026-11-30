@@ -97,11 +97,11 @@
     {
       "id": "astrbot_plugin_songloft_bridge",
       "name": "小爱音乐桥",
-      "version": "1.5.1",
-      "url": "https://aka.doubaocdn.com/s/kQh9bxwSH1",
-      "size": 70768,
-      "sha256": "2d627942766564677a454e9cfc5076051918bdfcdcaba1787421dcabb53f5172",
-      "notes": "1.5.1：直连米家 + 扫码登录（sl_qr_login，不输密码不走短信）+ 本地库直推，Songloft 可删"
+      "version": "1.5.2",
+      "url": "https://aka.doubaocdn.com/s/fQvWXL8phg",
+      "size": 71206,
+      "sha256": "60c9fd4e4e1edd59a2e44ebe936a817d3fa32b9f5dbb9fb90396ae2599e6eb42",
+      "notes": "1.5.2：内嵌库改名 slb_miservice，与其它米家插件共存不冲突；扫码登录 + 本地库直推，Songloft 可删"
     },
     {
       "id": "astrbot_plugin_memory_vault",
