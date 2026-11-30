@@ -1,15 +1,15 @@
 {
   "plugin": "astrbot_plugin_self_app",
-  "version": "1.8.200",
-  "url": "https://aka.doubaocdn.com/s/cCQ16qW4Hs",
-  "size": 275451,
-  "sha256": "07af7b1251d0cbcc5243ba6bcf1262cdf0bd78d4f37720ce24d023c95e009c1b",
+  "version": "1.8.201",
+  "url": "https://aka.doubaocdn.com/s/GjqBUSttax",
+  "size": 275997,
+  "sha256": "f3f34ed44625cb8ea40e273361aba59401993e8070373bc57468ef904bac7188",
   "layout": "flat",
-  "note": "1.8.200：①棋局改成按需——只有你那句话提到棋（棋/棋盘/几手/谁赢/悔棋…）时才注入，平时聊别的不会突然提棋，终局也只提一次；②新增 board_status 工具，她或你可以随时问「棋下到哪了」现查；③你评论她朋友圈时，把「她发的那条 + 你的话 + 她的回复」合成一条写进长期记忆；④事实卡与原话统一到 memory.json 的 facts。工具箱仍本地 1.0.30，不上云。",
+  "note": "1.8.201：board_status 除了当前这盘，还会报最近五局战绩与累计胜败（数据由工具箱 1.0.31 落到本地 lanyu_board_history.json）。棋局注入仍按需：提到棋才提。工具箱本地交付，不上云。",
   "plugin_detail": {
-    "version": "1.8.200",
-    "url": "https://aka.doubaocdn.com/s/cCQ16qW4Hs",
-    "notes": "1.8.200：棋局按需注入（提棋才提）+ board_status 查询工具；朋友圈评论写记忆；记忆结构统一。"
+    "version": "1.8.201",
+    "url": "https://aka.doubaocdn.com/s/GjqBUSttax",
+    "notes": "1.8.201：board_status 增最近五局 + 累计胜负；需配工具箱 1.0.31。"
   },
   "app": {
     "versionCode": 128,
@@ -17,6 +17,6 @@
     "url": "https://aka.doubaocdn.com/s/c95AVyYas5",
     "size": 109367390,
     "sha256": "e73e32e732bd062a2d056b604331ff97baa3effba1fc964dad6290b73eadbd2e",
-    "notes": "v128：象棋/五子棋页各加「我先 / 她先」切换（点了立即开新局）。她先手时象棋她执红、五子棋她执黑，你先手时反过来；轮到谁、你执什么色、谁赢谁输的文案都按实际先手走。需配工具箱 1.0.30（本地装，不上云）。覆盖安装保留数据。"
+    "notes": "v128：象棋/五子棋页各加「我先 / 她先」切换（点了立即开新局）。她先手时象棋她执红、五子棋她执黑，你先手时反过来；轮到谁、你执什么色、谁赢谁输的文案都按实际先手走。需配工具箱 1.0.31（本地装，不上云）。覆盖安装保留数据。"
   }
 }
