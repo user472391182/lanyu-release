@@ -1,26 +1,26 @@
 {
   "plugin": "astrbot_plugin_self_app",
-  "version": "1.8.203",
-  "url": "https://aka.doubaocdn.com/s/b8UY39iTYY",
-  "size": 275972,
-  "sha256": "e1c8821d28ce9b528207de2e3f1654f24b67bf458f22ba2ec8e3186b35e54a3f",
+  "version": "1.8.204",
+  "url": "https://aka.doubaocdn.com/s/MNKxcp7K1L",
+  "size": 275730,
+  "sha256": "5c9d3d05deddf37e4938ef822fd63144c7e5eb5fcef752d33d35324907e53c45",
   "layout": "flat",
-  "note": "1.8.203：五子棋下线——不再注入五子棋棋局、board_status 只报象棋、/gomoku 转发已移除。全部插件已入云端。",
+  "note": "1.8.204：音乐守护默认名单清空——songloft 已下线（改由小爱音乐桥直连米家），不再每 5 分钟刷「没找到启动脚本」；同一端口只提示一次。",
   "plugin_detail": {
-    "version": "1.8.203",
-    "url": "https://aka.doubaocdn.com/s/b8UY39iTYY",
-    "notes": "1.8.203：五子棋下线——不再注入五子棋棋局、board_status 只报象棋、/gomoku 转发已移除。"
+    "version": "1.8.204",
+    "url": "https://aka.doubaocdn.com/s/MNKxcp7K1L",
+    "notes": "1.8.204：音乐守护默认名单清空——songloft 已下线（改由小爱音乐桥直连米家），不再每 5 分钟刷「没找到启动脚本」；同一端口只提示一次。"
   },
   "plugins": [
     {
       "id": "astrbot_plugin_self_app",
       "name": "澜雨直连",
-      "version": "1.8.203",
-      "url": "https://aka.doubaocdn.com/s/b8UY39iTYY",
-      "size": 275972,
-      "sha256": "e1c8821d28ce9b528207de2e3f1654f24b67bf458f22ba2ec8e3186b35e54a3f",
+      "version": "1.8.204",
+      "url": "https://aka.doubaocdn.com/s/MNKxcp7K1L",
+      "size": 275730,
+      "sha256": "5c9d3d05deddf37e4938ef822fd63144c7e5eb5fcef752d33d35324907e53c45",
       "required": true,
-      "notes": "App 的后端通道，必装；1.8.203 起五子棋下线"
+      "notes": "App 的后端通道，必装；1.8.204 起音乐守护默认名单清空，不再巡检 songloft 58091"
     },
     {
       "id": "astrbot_plugin_lanyu_tools",
