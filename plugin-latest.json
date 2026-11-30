@@ -1,124 +1,124 @@
 {
- "plugin": "astrbot_plugin_self_app",
- "version": "1.8.203",
- "url": "https://aka.doubaocdn.com/s/b8UY39iTYY",
- "size": 275972,
- "sha256": "e1c8821d28ce9b528207de2e3f1654f24b67bf458f22ba2ec8e3186b35e54a3f",
- "layout": "flat",
- "note": "1.8.203：五子棋下线——不再注入五子棋棋局、board_status 只报象棋、/gomoku 转发已移除。全部插件已入云端。",
- "plugin_detail": {
+  "plugin": "astrbot_plugin_self_app",
   "version": "1.8.203",
   "url": "https://aka.doubaocdn.com/s/b8UY39iTYY",
-  "notes": "1.8.203：五子棋下线——不再注入五子棋棋局、board_status 只报象棋、/gomoku 转发已移除。"
- },
- "plugins": [
-  {
-   "id": "astrbot_plugin_self_app",
-   "name": "澜雨直连",
-   "version": "1.8.203",
-   "url": "https://aka.doubaocdn.com/s/b8UY39iTYY",
-   "size": 275972,
-   "sha256": "e1c8821d28ce9b528207de2e3f1654f24b67bf458f22ba2ec8e3186b35e54a3f",
-   "required": true,
-   "notes": "App 的后端通道，必装；1.8.203 起五子棋下线"
+  "size": 275972,
+  "sha256": "e1c8821d28ce9b528207de2e3f1654f24b67bf458f22ba2ec8e3186b35e54a3f",
+  "layout": "flat",
+  "note": "1.8.203：五子棋下线——不再注入五子棋棋局、board_status 只报象棋、/gomoku 转发已移除。全部插件已入云端。",
+  "plugin_detail": {
+    "version": "1.8.203",
+    "url": "https://aka.doubaocdn.com/s/b8UY39iTYY",
+    "notes": "1.8.203：五子棋下线——不再注入五子棋棋局、board_status 只报象棋、/gomoku 转发已移除。"
   },
-  {
-   "id": "astrbot_plugin_lanyu_tools",
-   "name": "澜宝工具服务",
-   "version": "1.0.32",
-   "url": "https://aka.doubaocdn.com/s/1S9leUmTIz",
-   "size": 650260,
-   "sha256": "56b15979ea8534a36c9bb0fd09237a9dee819133c8f3204fa61e048b127c9cb9",
-   "notes": "象棋 / 抖音解析 / 头像壁纸，战绩存档（五子棋已移除）"
-  },
-  {
-   "id": "astrbot_plugin_lanyu_context",
-   "name": "澜雨上下文压缩",
-   "version": "1.0.3",
-   "url": "https://aka.doubaocdn.com/s/KKA0eJdIsC",
-   "size": 9887,
-   "sha256": "074dbd30c7f839f3c46fb6aa50dec1845a42801b61013a612e736400619eee90",
-   "notes": "折叠陈旧工具结果、压历史图片，省 token"
-  },
-  {
-   "id": "astrbot_plugin_lanyu_schedule",
-   "name": "澜雨作息表",
-   "version": "1.4.0",
-   "url": "https://aka.doubaocdn.com/s/yIYnGEQuoL",
-   "size": 16853,
-   "sha256": "e04db0e2cf2227dabdffc92eb781d33b97631c99eb70d5499d6abbddcf65f649",
-   "notes": "澜宝的作息安排"
-  },
-  {
-   "id": "astrbot_plugin_life_state",
-   "name": "生命状态",
-   "version": "1.0.5",
-   "url": "https://aka.doubaocdn.com/s/K7SGYGhhnt",
-   "size": 37602,
-   "sha256": "902c8f1455024a6652354ef2925e818fb5820297a953068fe79a871c49f82ee0",
-   "notes": "身体 / 情绪 / 60 秒心跳"
-  },
-  {
-   "id": "astrbot_plugin_lanyu_info",
-   "name": "澜宝信息窗",
-   "version": "1.1.0",
-   "url": "https://aka.doubaocdn.com/s/RZ78ZM2Qxw",
-   "size": 9674,
-   "sha256": "bf4f171a750365b05aa27233b0cce287fbbd654ec106de3471f1ddae82092d44",
-   "notes": "倩影 / 资料卡"
-  },
-  {
-   "id": "astrbot_plugin_feiyu_lanzhi",
-   "name": "大肥鱼澜姿绘图",
-   "version": "1.1.0",
-   "url": "https://aka.doubaocdn.com/s/vlCAl2ozuA",
-   "size": 23421,
-   "sha256": "83b1782d70c718452e8254c68536134bc7828290792c2405af2bcef5dc9e9208",
-   "notes": "自绘图片与表情"
-  },
-  {
-   "id": "astrbot_plugin_sticker_book",
-   "name": "表情簿",
-   "version": "1.1.10",
-   "url": "https://aka.doubaocdn.com/s/RAVkIiG6oR",
-   "size": 47406,
-   "sha256": "776ad9a5d2fef3753baa0d73bd9128decc36982075977f749e651968d84888da",
-   "notes": "表情包收藏与发送"
-  },
-  {
-   "id": "astrbot_plugin_qwen_tts",
-   "name": "语音合成",
-   "version": "1.9.3",
-   "url": "https://aka.doubaocdn.com/s/jBRLVlO2nk",
-   "size": 43839,
-   "sha256": "3526fb55b6c6ee0db7c6b044008c734f360dd01e7fb554c6d089526fffedb54e",
-   "notes": "把回复读成语音"
-  },
-  {
-   "id": "astrbot_plugin_songloft_bridge",
-   "name": "小爱音乐桥",
-   "version": "1.3.4",
-   "url": "https://aka.doubaocdn.com/s/yuQ8ZXVOQ5",
-   "size": 31348,
-   "sha256": "f3f5d8e5cd808404ea594210fdcfa34f27752af5238e62d50b8197f85a2378aa",
-   "notes": "点歌与播放；1.3.4 修 AstrBot 4.29 下 integer 参数类型报错"
-  },
-  {
-   "id": "astrbot_plugin_memory_vault",
-   "name": "长期记忆库",
-   "version": "0.6.0",
-   "url": "https://aka.doubaocdn.com/s/7L8Eoz77t8",
-   "size": 78138,
-   "sha256": "faa2804494c354fd3645030a2f69b0a61c8557124ecbc4debf7d81d3ff8a8be0",
-   "notes": "Markdown 记忆库"
+  "plugins": [
+    {
+      "id": "astrbot_plugin_self_app",
+      "name": "澜雨直连",
+      "version": "1.8.203",
+      "url": "https://aka.doubaocdn.com/s/b8UY39iTYY",
+      "size": 275972,
+      "sha256": "e1c8821d28ce9b528207de2e3f1654f24b67bf458f22ba2ec8e3186b35e54a3f",
+      "required": true,
+      "notes": "App 的后端通道，必装；1.8.203 起五子棋下线"
+    },
+    {
+      "id": "astrbot_plugin_lanyu_tools",
+      "name": "澜宝工具服务",
+      "version": "1.0.32",
+      "url": "https://aka.doubaocdn.com/s/1S9leUmTIz",
+      "size": 650260,
+      "sha256": "56b15979ea8534a36c9bb0fd09237a9dee819133c8f3204fa61e048b127c9cb9",
+      "notes": "象棋 / 抖音解析 / 头像壁纸，战绩存档（五子棋已移除）"
+    },
+    {
+      "id": "astrbot_plugin_lanyu_context",
+      "name": "澜雨上下文压缩",
+      "version": "1.0.3",
+      "url": "https://aka.doubaocdn.com/s/KKA0eJdIsC",
+      "size": 9887,
+      "sha256": "074dbd30c7f839f3c46fb6aa50dec1845a42801b61013a612e736400619eee90",
+      "notes": "折叠陈旧工具结果、压历史图片，省 token"
+    },
+    {
+      "id": "astrbot_plugin_lanyu_schedule",
+      "name": "澜雨作息表",
+      "version": "1.4.0",
+      "url": "https://aka.doubaocdn.com/s/yIYnGEQuoL",
+      "size": 16853,
+      "sha256": "e04db0e2cf2227dabdffc92eb781d33b97631c99eb70d5499d6abbddcf65f649",
+      "notes": "澜宝的作息安排"
+    },
+    {
+      "id": "astrbot_plugin_life_state",
+      "name": "生命状态",
+      "version": "1.0.5",
+      "url": "https://aka.doubaocdn.com/s/K7SGYGhhnt",
+      "size": 37602,
+      "sha256": "902c8f1455024a6652354ef2925e818fb5820297a953068fe79a871c49f82ee0",
+      "notes": "身体 / 情绪 / 60 秒心跳"
+    },
+    {
+      "id": "astrbot_plugin_lanyu_info",
+      "name": "澜宝信息窗",
+      "version": "1.1.0",
+      "url": "https://aka.doubaocdn.com/s/RZ78ZM2Qxw",
+      "size": 9674,
+      "sha256": "bf4f171a750365b05aa27233b0cce287fbbd654ec106de3471f1ddae82092d44",
+      "notes": "倩影 / 资料卡"
+    },
+    {
+      "id": "astrbot_plugin_feiyu_lanzhi",
+      "name": "大肥鱼澜姿绘图",
+      "version": "1.1.0",
+      "url": "https://aka.doubaocdn.com/s/vlCAl2ozuA",
+      "size": 23421,
+      "sha256": "83b1782d70c718452e8254c68536134bc7828290792c2405af2bcef5dc9e9208",
+      "notes": "自绘图片与表情"
+    },
+    {
+      "id": "astrbot_plugin_sticker_book",
+      "name": "表情簿",
+      "version": "1.1.10",
+      "url": "https://aka.doubaocdn.com/s/RAVkIiG6oR",
+      "size": 47406,
+      "sha256": "776ad9a5d2fef3753baa0d73bd9128decc36982075977f749e651968d84888da",
+      "notes": "表情包收藏与发送"
+    },
+    {
+      "id": "astrbot_plugin_qwen_tts",
+      "name": "语音合成",
+      "version": "1.9.3",
+      "url": "https://aka.doubaocdn.com/s/jBRLVlO2nk",
+      "size": 43839,
+      "sha256": "3526fb55b6c6ee0db7c6b044008c734f360dd01e7fb554c6d089526fffedb54e",
+      "notes": "把回复读成语音"
+    },
+    {
+      "id": "astrbot_plugin_songloft_bridge",
+      "name": "小爱音乐桥",
+      "version": "1.3.5",
+      "url": "https://aka.doubaocdn.com/s/MtefQ85ckw",
+      "size": 32666,
+      "sha256": "f1bcb5c7b6fe3848bfa1e8ecd3971baf2a08571fc7063d9909a01b5cd4fdd5df",
+      "notes": "1.3.5 新增 sl_timer_songs（放完 N 首自动停）/ sl_timer_minutes（N 分钟后停）/ sl_timer_status / sl_timer_cancel"
+    },
+    {
+      "id": "astrbot_plugin_memory_vault",
+      "name": "长期记忆库",
+      "version": "0.6.0",
+      "url": "https://aka.doubaocdn.com/s/7L8Eoz77t8",
+      "size": 78138,
+      "sha256": "faa2804494c354fd3645030a2f69b0a61c8557124ecbc4debf7d81d3ff8a8be0",
+      "notes": "Markdown 记忆库"
+    }
+  ],
+  "app": {
+    "versionCode": 130,
+    "versionName": "0.1.0-lanyu130",
+    "url": "https://aka.doubaocdn.com/s/8KzcuPUWni",
+    "size": 109789074,
+    "sha256": "94a2c0d887e4b7db95c329fec8aecfd9f80e130314939500da5bb00efb5bb037",
+    "notes": "v130：下线五子棋入口（象棋页不再有「下五子棋」按钮）。覆盖安装保留数据。"
   }
- ],
- "app": {
-  "versionCode": 130,
-  "versionName": "0.1.0-lanyu130",
-  "url": "https://aka.doubaocdn.com/s/8KzcuPUWni",
-  "size": 109789074,
-  "sha256": "94a2c0d887e4b7db95c329fec8aecfd9f80e130314939500da5bb00efb5bb037",
-  "notes": "v130：下线五子棋入口（象棋页不再有「下五子棋」按钮）。覆盖安装保留数据。"
- }
 }
