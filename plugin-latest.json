@@ -97,11 +97,11 @@
     {
       "id": "astrbot_plugin_songloft_bridge",
       "name": "小爱音乐桥",
-      "version": "1.5.3",
-      "url": "https://aka.doubaocdn.com/s/M7BvcBeTlH",
-      "size": 70853,
-      "sha256": "a8cdc09e9f5d364845dbbf0fdc4e1bb46e10e192f16f0f20764e14f4bcee0722",
-      "notes": "1.5.3：出包改为不记录目录条目（zip -rD），修「在线更新报 Is a directory(errno 21)」；功能同 1.5.2（内嵌米家直连 + 扫码登录 + 本地库直推）"
+      "version": "1.5.4",
+      "url": "https://aka.doubaocdn.com/s/Z7JiJv5S4o",
+      "size": 71108,
+      "sha256": "5619dc0d08972e5a74467f2c40c10c57cb89fd8070eee970363226e00a08b961",
+      "notes": "1.5.4：修配置类型 password 不被 AstrBot 支持（mi_pass 改 string）；含 1.5.3 的无目录条目打包修复"
     },
     {
       "id": "astrbot_plugin_memory_vault",
