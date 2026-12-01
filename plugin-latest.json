@@ -99,11 +99,11 @@
     {
       "id": "astrbot_plugin_songloft_bridge",
       "name": "小爱音乐桥",
-      "version": "1.6.2",
-      "url": "https://aka.doubaocdn.com/s/8Xw6o4oHo1",
-      "size": 101500,
-      "sha256": "8b2b6ca2614962337bdd0a520c487d3817548bd3eec216ff003c621f9501f8aa",
-      "notes": "1.6.2：播放队列按音频时长倒计时自动接播（推一首→计时→到点推下一首），暂停冻结倒计时，探不到时长退回状态判断，连续 3 首推失败判音箱离线；播放模式改回下拉；含 1.6.1 洛雪多后端"
+      "version": "1.6.3",
+      "url": "https://aka.doubaocdn.com/s/vG39gvwfkL",
+      "size": 104020,
+      "sha256": "eeb1abefc60d1284c0552a86dcdbb1258f226f2b457ec79b609fec668fa93d22",
+      "notes": "1.6.3：队列卡片移到音箱控制下方、可上下滑一页 10 首；单击某首立刻推音箱，长按出菜单（下一首播放 / 删除）；拿不到音频时长时 4 分半强制换歌（不再等 30 分钟）；含 1.6.1 洛雪多后端与 1.6.2 倒计时"
     },
     {
       "id": "astrbot_plugin_memory_vault",
