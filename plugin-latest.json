@@ -43,11 +43,11 @@
     {
       "id": "astrbot_plugin_lanyu_schedule",
       "name": "澜雨作息表",
-      "version": "1.5.3",
-      "url": "https://aka.doubaocdn.com/s/h2WrZzAfry",
-      "size": 20289,
-      "sha256": "eb8a2bf1e7a85feb5ba1edd48ad90d6134a599d613b39834327c5b73d2480b21",
-      "notes": "1.5.3：到点把提醒递进澜宝上下文（不弹消息、零 token）；nudge_push 可开关主动发消息"
+      "version": "1.5.4",
+      "url": "https://aka.doubaocdn.com/s/4V8ax3B3Fh",
+      "size": 20507,
+      "sha256": "3fc062a2cd942f6edf8c1e009fb80c0fe73201967bf130269a7dbde6efd13f4d",
+      "notes": "1.5.4：到点提醒默认关，她不会再在聊天里追问待办；想开启在面板打 nudge_enabled"
     },
     {
       "id": "astrbot_plugin_life_state",
