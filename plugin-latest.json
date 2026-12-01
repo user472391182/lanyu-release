@@ -43,11 +43,11 @@
     {
       "id": "astrbot_plugin_lanyu_schedule",
       "name": "澜雨作息表",
-      "version": "1.4.0",
-      "url": "https://aka.doubaocdn.com/s/yIYnGEQuoL",
-      "size": 16853,
-      "sha256": "e04db0e2cf2227dabdffc92eb781d33b97631c99eb70d5499d6abbddcf65f649",
-      "notes": "澜宝的作息安排"
+      "version": "1.5.0",
+      "url": "https://aka.doubaocdn.com/s/gBgQUo4vP8",
+      "size": 17522,
+      "sha256": "4e8d577ff95a5b9cb4b7fabb677634fc50409b979cef21c7e292cea870a85cf9",
+      "notes": "1.5.0：排表/开始/完成/取消作息各写一条事件进记忆库收件箱（零 token）"
     },
     {
       "id": "astrbot_plugin_life_state",
@@ -97,11 +97,11 @@
     {
       "id": "astrbot_plugin_songloft_bridge",
       "name": "小爱音乐桥",
-      "version": "1.5.13",
-      "url": "https://aka.doubaocdn.com/s/EAKPhCn4SH",
-      "size": 91481,
-      "sha256": "1ed697d8427139f29ebc9430165f8cc3119c31ca1053fa7f466db65ad780c9a3",
-      "notes": "1.5.13：接入洛雪音源——曲库没有的歌先在线搜索、下载进曲库、再推音箱；曲库页新增「在线搜歌」卡（下载并播放/入队/只入库）；新增配置 online_source_enabled"
+      "version": "1.6.0",
+      "url": "https://aka.doubaocdn.com/s/FjN22VSnI9",
+      "size": 92493,
+      "sha256": "6069e0e0fbc1c10228c27bfacedc615e28a12afcf80a45be3441e32e6d5caf03",
+      "notes": "1.6.0：点歌成功、在线搜歌入库各写一条事件进记忆库收件箱（零 token）；曲库/洛雪/直推能力不变"
     },
     {
       "id": "astrbot_plugin_memory_vault",
