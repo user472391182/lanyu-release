@@ -99,11 +99,11 @@
     {
       "id": "astrbot_plugin_songloft_bridge",
       "name": "小爱音乐桥",
-      "version": "1.6.1",
-      "url": "https://aka.doubaocdn.com/s/ryq5PEUYO2",
-      "size": 95960,
-      "sha256": "9eab5e43f651cb2a1490cd07177bf1d015f2e8d70a5ff28fc1c4f89c7ac64c44",
-      "notes": "1.6.1：洛雪音源多后端——yinyueku(www.yinyueku.cn) 做主力（网易云+酷狗，带 sign 签名），gdstudio 503 时自动跳过并换备用，再退网易云 outer；治「经常搜不到」"
+      "version": "1.6.2",
+      "url": "https://aka.doubaocdn.com/s/8Xw6o4oHo1",
+      "size": 101500,
+      "sha256": "8b2b6ca2614962337bdd0a520c487d3817548bd3eec216ff003c621f9501f8aa",
+      "notes": "1.6.2：播放队列按音频时长倒计时自动接播（推一首→计时→到点推下一首），暂停冻结倒计时，探不到时长退回状态判断，连续 3 首推失败判音箱离线；播放模式改回下拉；含 1.6.1 洛雪多后端"
     },
     {
       "id": "astrbot_plugin_memory_vault",
