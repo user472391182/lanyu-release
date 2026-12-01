@@ -99,11 +99,11 @@
     {
       "id": "astrbot_plugin_songloft_bridge",
       "name": "小爱音乐桥",
-      "version": "1.6.0",
-      "url": "https://aka.doubaocdn.com/s/FjN22VSnI9",
-      "size": 92493,
-      "sha256": "6069e0e0fbc1c10228c27bfacedc615e28a12afcf80a45be3441e32e6d5caf03",
-      "notes": "1.6.0：点歌成功、在线搜歌入库各写一条事件进记忆库收件箱（零 token）；曲库/洛雪/直推能力不变"
+      "version": "1.6.1",
+      "url": "https://aka.doubaocdn.com/s/ryq5PEUYO2",
+      "size": 95960,
+      "sha256": "9eab5e43f651cb2a1490cd07177bf1d015f2e8d70a5ff28fc1c4f89c7ac64c44",
+      "notes": "1.6.1：洛雪音源多后端——yinyueku(www.yinyueku.cn) 做主力（网易云+酷狗，带 sign 签名），gdstudio 503 时自动跳过并换备用，再退网易云 outer；治「经常搜不到」"
     },
     {
       "id": "astrbot_plugin_memory_vault",
