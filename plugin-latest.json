@@ -99,11 +99,11 @@
     {
       "id": "astrbot_plugin_songloft_bridge",
       "name": "小爱音乐桥",
-      "version": "1.6.3",
-      "url": "https://aka.doubaocdn.com/s/vG39gvwfkL",
-      "size": 104020,
-      "sha256": "eeb1abefc60d1284c0552a86dcdbb1258f226f2b457ec79b609fec668fa93d22",
-      "notes": "1.6.3：队列卡片移到音箱控制下方、可上下滑一页 10 首；单击某首立刻推音箱，长按出菜单（下一首播放 / 删除）；拿不到音频时长时 4 分半强制换歌（不再等 30 分钟）；含 1.6.1 洛雪多后端与 1.6.2 倒计时"
+      "version": "1.6.4",
+      "url": "https://aka.doubaocdn.com/s/eD1U628Y4g",
+      "size": 105206,
+      "sha256": "143ac14ff631545831ac7a2e0337835a3ce1cd195e4cf49acfaef097aff9f802",
+      "notes": "1.6.4：时长探测改为按文件内容嗅探（不看后缀），.mp3 壳装 m4a / 无名后缀也能算出时长；队列老条目自动补算并写回；实测 yinyueku 10 首 9 首拿到直链且 100% 算出时长，gdstudio 仅 2/10"
     },
     {
       "id": "astrbot_plugin_memory_vault",
