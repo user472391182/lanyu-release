@@ -1,28 +1,28 @@
 {
   "plugin": "astrbot_plugin_self_app",
-  "version": "1.8.210",
-  "url": "https://aka.doubaocdn.com/s/BmmBy8sAJj",
-  "size": 281561,
-  "sha256": "a889a14e1dd660b5181f9a2dc1c8e5a1aae1534947da15ce14961a3b2a7c18a8",
+  "version": "1.8.211",
+  "url": "https://aka.doubaocdn.com/s/FGRVVMy0NK",
+  "size": 283665,
+  "sha256": "6202adb3de2ddf433208b23d56fe4d9a192024a71468f0f265fce7c2ffbb4c8d",
   "layout": "flat",
-  "note": "1.8.210：加「别空许」——不许用等会儿/待会/回头/马上预告要做的动作，要么这轮做完要么直说不做；换头像门槛不变",
+  "note": "1.8.211：接晚安联动——她睡着时不刷朋友圈评论、被@不评论、不主动发消息、不排朋友圈；别人在她朋友圈下的回复先排队，醒透了再补；开关 moments_respect_sleep",
   "plugin_detail": {
-    "version": "1.8.210",
-    "url": "https://aka.doubaocdn.com/s/BmmBy8sAJj",
-    "notes": "1.8.210：加「别空许」——不许用等会儿/待会/回头/马上预告要做的动作，要么这轮做完要么直说不做；换头像门槛不变",
-    "size": 281561,
-    "sha256": "a889a14e1dd660b5181f9a2dc1c8e5a1aae1534947da15ce14961a3b2a7c18a8"
+    "version": "1.8.211",
+    "url": "https://aka.doubaocdn.com/s/FGRVVMy0NK",
+    "notes": "1.8.211：接晚安联动——她睡着时不刷朋友圈评论、被@不评论、不主动发消息、不排朋友圈；别人在她朋友圈下的回复先排队，醒透了再补；开关 moments_respect_sleep",
+    "size": 283665,
+    "sha256": "6202adb3de2ddf433208b23d56fe4d9a192024a71468f0f265fce7c2ffbb4c8d"
   },
   "plugins": [
     {
       "id": "astrbot_plugin_self_app",
       "name": "澜雨直连",
-      "version": "1.8.210",
-      "url": "https://aka.doubaocdn.com/s/BmmBy8sAJj",
-      "size": 281561,
-      "sha256": "a889a14e1dd660b5181f9a2dc1c8e5a1aae1534947da15ce14961a3b2a7c18a8",
+      "version": "1.8.211",
+      "url": "https://aka.doubaocdn.com/s/FGRVVMy0NK",
+      "size": 283665,
+      "sha256": "6202adb3de2ddf433208b23d56fe4d9a192024a71468f0f265fce7c2ffbb4c8d",
       "required": true,
-      "notes": "App 后端通道，必装；1.8.210：加「别空许」——不许用等会儿/待会/回头/马上预告要做的动作，要么这轮做完要么直说不做；换头像门槛不变"
+      "notes": "App 后端通道，必装；1.8.211：接晚安联动——她睡着时不刷朋友圈评论、被@不评论、不主动发消息、不排朋友圈；别人在她朋友圈下的回复先排队，醒透了再补；开关 moments_respect_sleep"
     },
     {
       "id": "astrbot_plugin_lanyu_tools",
@@ -59,6 +59,16 @@
       "size": 37602,
       "sha256": "902c8f1455024a6652354ef2925e818fb5820297a953068fe79a871c49f82ee0",
       "notes": "身体 / 情绪 / 60 秒心跳"
+    },
+    {
+      "id": "astrbot_plugin_lan_sleep",
+      "name": "晚安联动",
+      "version": "1.0.5",
+      "url": "https://aka.doubaocdn.com/s/l77fp3U1Ta",
+      "size": 26296,
+      "sha256": "eb8acc9ad7cc4189ac52ac261ed5db9ca51c38daac8b1e89c059ed5da2fb84b9",
+      "notes": "1.0.1：说晚安后按精力/腺苷分真睡/半睡/假睡，缓冲期每句话重置倒计时；缓冲结束写 life_state asleep，浅睡只发预制迷糊句（0 token），深睡完全静默不调模型；到点或喊起床后有苏醒过渡；斜杠指令全程放行。需配 life_state 1.0.5 与 self_app 1.8.211",
+      "required": false
     },
     {
       "id": "astrbot_plugin_lanyu_info",
@@ -99,11 +109,11 @@
     {
       "id": "astrbot_plugin_songloft_bridge",
       "name": "小爱音乐桥",
-      "version": "1.6.4",
-      "url": "https://aka.doubaocdn.com/s/eD1U628Y4g",
-      "size": 105206,
-      "sha256": "143ac14ff631545831ac7a2e0337835a3ce1cd195e4cf49acfaef097aff9f802",
-      "notes": "1.6.4：时长探测改为按文件内容嗅探（不看后缀），.mp3 壳装 m4a / 无名后缀也能算出时长；队列老条目自动补算并写回；实测 yinyueku 10 首 9 首拿到直链且 100% 算出时长，gdstudio 仅 2/10"
+      "version": "1.6.8",
+      "url": "https://aka.doubaocdn.com/s/TOXJEp3hOC",
+      "size": 110234,
+      "sha256": "c4cff3365c64d1bbb3181b76e30020aadfa57095715b3f3d1f35011de5b0fa6d",
+      "notes": "1.6.8：补桌面端右键呼出队列菜单——手机左滑、电脑右键，两端都能「下一首播放/删除」；菜单在鼠标处定位、出屏自动翻边，单击推流不变"
     },
     {
       "id": "astrbot_plugin_memory_vault",
@@ -116,11 +126,11 @@
     }
   ],
   "app": {
-    "versionCode": 131,
-    "versionName": "0.1.0-lanyu131",
-    "url": "https://aka.doubaocdn.com/s/W95PJSBLB1",
-    "size": 109805002,
-    "sha256": "cd17c735d871a6227171a86a7fc3f1a6889b611dc30b4bb1e3be64f25318e44a",
-    "notes": "v131：气泡字色自动兜底——按背景图平均亮度算对比度，低于 4.5:1 自动加反色描边（栗棕压深青那种不再糊）。覆盖安装保留数据。"
+    "versionCode": 135,
+    "versionName": "0.1.0-lanyu135",
+    "url": "https://aka.doubaocdn.com/s/ZRzO5ip3FV",
+    "size": 109839954,
+    "sha256": "5b2d5b055b32246cb99a64e285eae6eeda8f5d113bc0ca799f567d487bc24ab0",
+    "notes": "v135：修 V4 卡死——proot 里 /dev/tcp 连死端口可能挂住，导致守护循环停住不写日志不拉起。V5 判活改为「pid + comm=python + cmdline含main.py」为主，端口探测降为兜底且套 timeout 1 秒；主循环加 5 分钟心跳日志；脚本时间统一 Asia/Shanghai；开守护前先 kill 掉卡死的旧守护再 setsid 启动。"
   }
 }
