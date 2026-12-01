@@ -43,11 +43,11 @@
     {
       "id": "astrbot_plugin_lanyu_schedule",
       "name": "澜雨作息表",
-      "version": "1.5.0",
-      "url": "https://aka.doubaocdn.com/s/gBgQUo4vP8",
-      "size": 17522,
-      "sha256": "4e8d577ff95a5b9cb4b7fabb677634fc50409b979cef21c7e292cea870a85cf9",
-      "notes": "1.5.0：排表/开始/完成/取消作息各写一条事件进记忆库收件箱（零 token）"
+      "version": "1.5.1",
+      "url": "https://aka.doubaocdn.com/s/O6qHgk7Lme",
+      "size": 18768,
+      "sha256": "fbf7e51ac0b8addbd611c84f4f79385a9e3daf9fc43fd5d0804ab9a333df4ede",
+      "notes": "1.5.1：到点即时催办（每件只催一次）+ 事件附动作要求（start_action / plan_schedule），治只表态不动手"
     },
     {
       "id": "astrbot_plugin_life_state",
