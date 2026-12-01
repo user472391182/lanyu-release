@@ -116,11 +116,11 @@
     }
   ],
   "app": {
-    "versionCode": 130,
-    "versionName": "0.1.0-lanyu130",
-    "url": "https://aka.doubaocdn.com/s/8KzcuPUWni",
-    "size": 109789074,
-    "sha256": "94a2c0d887e4b7db95c329fec8aecfd9f80e130314939500da5bb00efb5bb037",
-    "notes": "v130：下线五子棋入口（象棋页不再有「下五子棋」按钮）。覆盖安装保留数据。"
+    "versionCode": 131,
+    "versionName": "0.1.0-lanyu131",
+    "url": "https://aka.doubaocdn.com/s/W95PJSBLB1",
+    "size": 109805002,
+    "sha256": "cd17c735d871a6227171a86a7fc3f1a6889b611dc30b4bb1e3be64f25318e44a",
+    "notes": "v131：气泡字色自动兜底——按背景图平均亮度算对比度，低于 4.5:1 自动加反色描边（栗棕压深青那种不再糊）。覆盖安装保留数据。"
   }
 }
