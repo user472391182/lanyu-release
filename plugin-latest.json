@@ -106,11 +106,11 @@
     {
       "id": "astrbot_plugin_memory_vault",
       "name": "长期记忆库",
-      "version": "0.7.0",
-      "url": "https://aka.doubaocdn.com/s/zrlnfMVayV",
-      "size": 82707,
-      "sha256": "e4c530474967912ba4c2104a5be016f6e965d8749f314c19ebb781740c5627ff",
-      "notes": "Markdown 记忆库；0.7.0 收聊天之外的动态（朋友圈/插件事件），只写归档不进提示词"
+      "version": "0.8.0",
+      "url": "https://aka.doubaocdn.com/s/LuLwaS5SHt",
+      "size": 86789,
+      "sha256": "ce117244021a4d5dd97b5fadbef1cc79f45e0b9434991aa0c465da4f68005022",
+      "notes": "0.8.0：查不到就说不知道（诚实出口）+ 她自己的口音统计（短句率/标点/语气词），两者零模型调用"
     }
   ],
   "app": {
