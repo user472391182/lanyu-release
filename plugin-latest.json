@@ -1,14 +1,14 @@
 {
   "plugin": "astrbot_plugin_self_app",
   "version": "1.8.205",
-  "url": "https://aka.doubaocdn.com/s/Mk6YPnr9KF",
-  "size": 276645,
-  "sha256": "9c0cff9cc7ebea111901bae6f928df43d70e2c9d38021da8400da43946be0d1f",
+  "url": "https://aka.doubaocdn.com/s/a4bbGmdEbU",
+  "size": 276646,
+  "sha256": "dad221061df52b5e7e65d1f26b3ba805bd84cec4dba22fc769038d96046906b2",
   "layout": "flat",
   "note": "1.8.205：朋友圈（发圈/评论/回复/你发圈）自动写进记忆库收件箱，只落文件不进提示词，不增加 token",
   "plugin_detail": {
     "version": "1.8.205",
-    "url": "https://aka.doubaocdn.com/s/Mk6YPnr9KF",
+    "url": "https://aka.doubaocdn.com/s/a4bbGmdEbU",
     "notes": "1.8.205：朋友圈（发圈/评论/回复/你发圈）自动写进记忆库收件箱，只落文件不进提示词，不增加 token"
   },
   "plugins": [
@@ -16,9 +16,9 @@
       "id": "astrbot_plugin_self_app",
       "name": "澜雨直连",
       "version": "1.8.205",
-      "url": "https://aka.doubaocdn.com/s/Mk6YPnr9KF",
-      "size": 276645,
-      "sha256": "9c0cff9cc7ebea111901bae6f928df43d70e2c9d38021da8400da43946be0d1f",
+      "url": "https://aka.doubaocdn.com/s/a4bbGmdEbU",
+      "size": 276646,
+      "sha256": "dad221061df52b5e7e65d1f26b3ba805bd84cec4dba22fc769038d96046906b2",
       "required": true,
       "notes": "App 的后端通道，必装；1.8.205 起朋友圈动态写进记忆库收件箱（零 token）"
     },
