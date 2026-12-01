@@ -1,26 +1,26 @@
 {
   "plugin": "astrbot_plugin_self_app",
-  "version": "1.8.204",
-  "url": "https://aka.doubaocdn.com/s/MNKxcp7K1L",
-  "size": 275730,
-  "sha256": "5c9d3d05deddf37e4938ef822fd63144c7e5eb5fcef752d33d35324907e53c45",
+  "version": "1.8.205",
+  "url": "https://aka.doubaocdn.com/s/Mk6YPnr9KF",
+  "size": 276645,
+  "sha256": "9c0cff9cc7ebea111901bae6f928df43d70e2c9d38021da8400da43946be0d1f",
   "layout": "flat",
-  "note": "1.8.204：音乐守护默认名单清空——songloft 已下线（改由小爱音乐桥直连米家），不再每 5 分钟刷「没找到启动脚本」；同一端口只提示一次。",
+  "note": "1.8.205：朋友圈（发圈/评论/回复/你发圈）自动写进记忆库收件箱，只落文件不进提示词，不增加 token",
   "plugin_detail": {
-    "version": "1.8.204",
-    "url": "https://aka.doubaocdn.com/s/MNKxcp7K1L",
-    "notes": "1.8.204：音乐守护默认名单清空——songloft 已下线（改由小爱音乐桥直连米家），不再每 5 分钟刷「没找到启动脚本」；同一端口只提示一次。"
+    "version": "1.8.205",
+    "url": "https://aka.doubaocdn.com/s/Mk6YPnr9KF",
+    "notes": "1.8.205：朋友圈（发圈/评论/回复/你发圈）自动写进记忆库收件箱，只落文件不进提示词，不增加 token"
   },
   "plugins": [
     {
       "id": "astrbot_plugin_self_app",
       "name": "澜雨直连",
-      "version": "1.8.204",
-      "url": "https://aka.doubaocdn.com/s/MNKxcp7K1L",
-      "size": 275730,
-      "sha256": "5c9d3d05deddf37e4938ef822fd63144c7e5eb5fcef752d33d35324907e53c45",
+      "version": "1.8.205",
+      "url": "https://aka.doubaocdn.com/s/Mk6YPnr9KF",
+      "size": 276645,
+      "sha256": "9c0cff9cc7ebea111901bae6f928df43d70e2c9d38021da8400da43946be0d1f",
       "required": true,
-      "notes": "App 的后端通道，必装；1.8.204 起音乐守护默认名单清空，不再巡检 songloft 58091"
+      "notes": "App 的后端通道，必装；1.8.205 起朋友圈动态写进记忆库收件箱（零 token）"
     },
     {
       "id": "astrbot_plugin_lanyu_tools",
@@ -106,11 +106,11 @@
     {
       "id": "astrbot_plugin_memory_vault",
       "name": "长期记忆库",
-      "version": "0.6.0",
-      "url": "https://aka.doubaocdn.com/s/7L8Eoz77t8",
-      "size": 78138,
-      "sha256": "faa2804494c354fd3645030a2f69b0a61c8557124ecbc4debf7d81d3ff8a8be0",
-      "notes": "Markdown 记忆库"
+      "version": "0.7.0",
+      "url": "https://aka.doubaocdn.com/s/zrlnfMVayV",
+      "size": 82707,
+      "sha256": "e4c530474967912ba4c2104a5be016f6e965d8749f314c19ebb781740c5627ff",
+      "notes": "Markdown 记忆库；0.7.0 收聊天之外的动态（朋友圈/插件事件），只写归档不进提示词"
     }
   ],
   "app": {
