@@ -17,12 +17,12 @@
     {
       "id": "astrbot_plugin_self_app",
       "name": "澜雨直连",
-      "version": "1.8.212",
-      "url": "https://aka.doubaocdn.com/s/tyyQBeXKqR",
-      "size": 284039,
-      "sha256": "46355a5b49132cd235c22bbf356bbd5daf08f741c8eb8a91f2c4a229e0624894",
+      "version": "1.8.213",
+      "url": "https://aka.doubaocdn.com/s/uRRx2veNaU",
+      "size": 290722,
+      "sha256": "ee05a139c29567f6899a6631cde410782b3235b4026209218a1b921b39b53e18",
       "required": true,
-      "notes": "1.8.212 聊天图片落盘后做真实解码校验（PNG 被截断时视觉模型看到的是空白图），首张表情包不再偶发空白"
+      "notes": "1.8.213 表情库从 WebView localStorage（约 5MB）搬到插件 data/emojis + index.json，新增 /emoji 批量管理页与增删清接口，表情生成 144→512；含 1.8.212 聊天图解码校验"
     },
     {
       "id": "astrbot_plugin_lanyu_tools",
