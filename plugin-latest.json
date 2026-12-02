@@ -135,11 +135,11 @@
   }
  ],
  "app": {
-  "versionCode": 142,
-  "versionName": "0.1.0-lanyu142",
-  "url": "https://aka.doubaocdn.com/s/LSpzxQ0bqC",
-  "size": 124455176,
-  "sha256": "8c8880dcc998c073f69e7e64aafa1cf7fba3f9487962a1da68b6af8ea338cac3",
-  "notes": "v142：OCR 从插件挪到 App 原生（ML Kit 中文识别）；表情查重时同组表情文字一致才自动勾选，文字不同或识别不出只标疑似、不自动勾；字节完全一致的重复图直接确认。"
+  "versionCode": 143,
+  "versionName": "0.1.0-lanyu143",
+  "url": "https://aka.doubaocdn.com/s/1lTONqcJAG",
+  "size": 125118111,
+  "sha256": "5a9409b0927ebeb3db2a60dd77a71ad6877dc710188ec4a6fba243ad3495df53",
+  "notes": "v143：修复按查重闪退——补上 ML Kit 中文（Hani）识别模型（v142 只带拉丁模型，请求中文脚本会原生崩溃）；OCR 改为串行排队，一次只跑一张；不再在页面销毁时关掉共享识别器。"
  }
 }
