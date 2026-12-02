@@ -17,12 +17,12 @@
     {
       "id": "astrbot_plugin_self_app",
       "name": "澜雨直连",
-      "version": "1.8.211",
-      "url": "https://aka.doubaocdn.com/s/aY7xzhSvsD",
-      "size": 283665,
-      "sha256": "f2ca4b48e84285dd79b795136cb8bd996045e40534837b6fb4c3525d73c12729",
+      "version": "1.8.212",
+      "url": "https://aka.doubaocdn.com/s/tyyQBeXKqR",
+      "size": 284039,
+      "sha256": "46355a5b49132cd235c22bbf356bbd5daf08f741c8eb8a91f2c4a229e0624894",
       "required": true,
-      "notes": "App 后端通道，必装；1.8.211：接晚安联动——她睡着时不刷朋友圈评论、被@不评论、不主动发消息、不排朋友圈；别人在她朋友圈下的回复先排队，醒透了再补；开关 moments_respect_sleep；重打包：0 目录条目，规避更新时 errno=21"
+      "notes": "1.8.212 聊天图片落盘后做真实解码校验（PNG 被截断时视觉模型看到的是空白图），首张表情包不再偶发空白"
     },
     {
       "id": "astrbot_plugin_lanyu_tools",
@@ -127,11 +127,11 @@
     {
       "id": "astrbot_plugin_memory_vault",
       "name": "澜雨记忆库",
-      "version": "0.8.2",
-      "url": "https://aka.doubaocdn.com/s/LCadgiU71x",
-      "size": 87468,
-      "sha256": "9d959b303ff4c5ed3f14445768fd5214a342b0a30d1ff5a3fdbef75010fe477b",
-      "notes": "0.8.2 中文名改为「澜雨记忆库」，版本号与包内对齐"
+      "version": "0.8.3",
+      "url": "https://aka.doubaocdn.com/s/exNq3KFK1l",
+      "size": 87462,
+      "sha256": "945dabe43a18573bc5ff68aa88fb529245747b1f509f8b313349bad64439fe81",
+      "notes": "0.8.3 修 on_llm_response 钩子写成同步函数导致的每轮 AssertionError 红字（`assert inspect.iscoroutinefunction`）"
     }
   ],
   "app": {
