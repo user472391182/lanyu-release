@@ -1,11 +1,11 @@
 {
   "plugin": "astrbot_plugin_lanyu_music_plus",
-  "version": "1.7.4",
-  "url": "https://aka.doubaocdn.com/s/Mq8cN2v7sD",
-  "size": 2336953,
-  "sha256": "87ac2644a4f99fec811c68e26911c37d3bbc2cc04e2c1800cec1596ee9c152b6",
+  "version": "1.7.5",
+  "url": "https://aka.doubaocdn.com/s/8rCOqIeJOA",
+  "size": 2339262,
+  "sha256": "26b569a999431272f81df4f16fd33900cd0ac6d9763596100920cc6d8819eaec",
   "layout": "flat",
-  "note": "1.7.4 修小米账号验证码短信反复下发：①401 只作废该 sid 的 serviceToken，保留 userId/passToken 走静默续期；②登录失败不再删除 mi_token.json；③后台静默续期 allow_otp=False，绝不触发短信验证码；④新增 mi_auto_login（默认关），无 token 时不再偷偷用密码重登；⑤加同账号登录文件锁 mi_login.lock，防多实例互顶 token",
+  "note": "1.7.5 后台曲库页「米家直连」卡片新增「扫码登录」按钮：弹窗出二维码、每 2 秒轮询登录状态、成功自动刷新；另加「退出登录」（二次点击确认）。同时把静态音频服务被音箱探测断开(Errno 104)按正常记 broken，不再刷 WARN。（1.7.4 内容保留）",
   "plugin_detail": {
     "version": "1.8.225",
     "url": "https://aka.doubaocdn.com/s/SO53HLqTzq",
@@ -118,11 +118,11 @@
     {
       "id": "astrbot_plugin_lanyu_music_plus",
       "name": "澜雨音乐桥·增强版",
-      "version": "1.7.4",
-      "url": "https://aka.doubaocdn.com/s/Mq8cN2v7sD",
-      "size": 2336953,
-      "sha256": "87ac2644a4f99fec811c68e26911c37d3bbc2cc04e2c1800cec1596ee9c152b6",
-      "notes": "1.7.4 修小米账号验证码短信反复下发：①401 只作废该 sid 的 serviceToken，保留 userId/passToken 走静默续期；②登录失败不再删除 mi_token.json；③后台静默续期 allow_otp=False，绝不触发短信验证码；④新增 mi_auto_login（默认关），无 token 时不再偷偷用密码重登；⑤加同账号登录文件锁 mi_login.lock，防多实例互顶 token"
+      "version": "1.7.5",
+      "url": "https://aka.doubaocdn.com/s/8rCOqIeJOA",
+      "size": 2339262,
+      "sha256": "26b569a999431272f81df4f16fd33900cd0ac6d9763596100920cc6d8819eaec",
+      "notes": "1.7.5 后台曲库页「米家直连」卡片新增「扫码登录」按钮：弹窗出二维码、每 2 秒轮询登录状态、成功自动刷新；另加「退出登录」（二次点击确认）。同时把静态音频服务被音箱探测断开(Errno 104)按正常记 broken，不再刷 WARN。（1.7.4 内容保留）"
     },
     {
       "id": "astrbot_plugin_memory_vault",
