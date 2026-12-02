@@ -109,20 +109,20 @@
     {
       "id": "astrbot_plugin_songloft_bridge",
       "name": "澜雨音乐桥",
-      "version": "1.6.12",
-      "url": "https://aka.doubaocdn.com/s/0MWgoHXsDP",
-      "size": 119602,
-      "sha256": "c85d7b83b59100660a58c8002effa969d6e8e3c45787004f6ce7014b6c6b0711",
-      "notes": "1.6.12 换版不丢设置：装回纯版时会从增强版的 config 自动搬音箱 did/米家登录态（已填过的不覆盖）；含硬互斥与情绪点歌；重打包：0 目录条目，规避更新时 errno=21"
+      "version": "1.6.13",
+      "url": "https://aka.doubaocdn.com/s/WV7fKqoN9B",
+      "size": 119971,
+      "sha256": "ed26bca382c04fe40db83980f5bb1ead2e219db736b6fd37a947daecffc45d47",
+      "notes": "1.6.13 修曲库页：标题改「澜雨音乐桥」、版本号不再写死 v1.6.8 而是读插件的真实版本；Web API 同时按旧名与新目录名注册（解决「加载失败：未找到该路由」）"
     },
     {
       "id": "astrbot_plugin_lanyu_music_plus",
       "name": "澜雨音乐桥·增强版",
-      "version": "1.7.2",
-      "url": "https://aka.doubaocdn.com/s/C5WbG2cHAl",
-      "size": 2360963,
-      "sha256": "fd53dc3f709f5aa2f11c8609d1fd946fefa842c849b3987349e3378c5c41b05c",
-      "notes": "1.7.2 从纯 Python 版卸载后首启会自动搬配置（did/account_id/米家登录态/音频端口），不用重扫；含六源音源、按风格选歌、情绪点歌与硬互斥；重打包：0 目录条目，规避更新时 errno=21"
+      "version": "1.7.3",
+      "url": "https://aka.doubaocdn.com/s/SHrDdgztNO",
+      "size": 2361329,
+      "sha256": "1e10f33dc5392a94c803e2c3f21764adc834ca35323ceb43859a89505035b280",
+      "notes": "1.7.3 修曲库页「未找到该路由」：增强版目录名(astrbot_plugin_lanyu_music_plus)与 PLUGIN_NAME 不同，原来只注册旧前缀；现在两个前缀都注册，WebUI 插件页也能正常调接口；版本徽标改为动态"
     },
     {
       "id": "astrbot_plugin_memory_vault",
