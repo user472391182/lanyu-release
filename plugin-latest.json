@@ -7,22 +7,22 @@
  "layout": "flat",
  "note": "1.8.215 表情网格按图片原始比例完整显示，竖长表情不再被方形格子裁切重叠；网格上下滑动",
  "plugin_detail": {
-  "version": "1.8.215",
-  "url": "https://aka.doubaocdn.com/s/LFw0tUL9jn",
-  "notes": "1.8.215 表情网格按图片原始比例完整显示，竖长表情不再被方形格子裁切重叠；网格上下滑动",
-  "size": 290644,
-  "sha256": "bf4164fada1c39e9280164ed17a583aea1de43adc65f13845fdc90c2957fcb92"
+  "version": "1.8.220",
+  "url": "https://aka.doubaocdn.com/s/tTljHu03Ix",
+  "notes": "1.8.220 表情查重：dHash 感知哈希分组，管理页一键筛出重复表情并自动勾选，可批量删除；阈值 5，GIF 取首帧",
+  "size": 292620,
+  "sha256": "dafc60f3514eae208d54aec847bb5b6d0e101e90b00852024004a27f197eaa7f"
  },
  "plugins": [
   {
    "id": "astrbot_plugin_self_app",
    "name": "澜雨直连",
-   "version": "1.8.215",
-   "url": "https://aka.doubaocdn.com/s/LFw0tUL9jn",
-   "size": 290644,
-   "sha256": "bf4164fada1c39e9280164ed17a583aea1de43adc65f13845fdc90c2957fcb92",
+   "version": "1.8.220",
+   "url": "https://aka.doubaocdn.com/s/tTljHu03Ix",
+   "size": 292620,
+   "sha256": "dafc60f3514eae208d54aec847bb5b6d0e101e90b00852024004a27f197eaa7f",
    "required": true,
-   "notes": "1.8.215 表情网格按图片原始比例完整显示，竖长表情不再被方形格子裁切重叠；网格上下滑动"
+   "notes": "1.8.220 表情查重：dHash 感知哈希分组，管理页一键筛出重复表情并自动勾选，可批量删除；阈值 5，GIF 取首帧"
   },
   {
    "id": "astrbot_plugin_lanyu_tools",
