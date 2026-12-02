@@ -119,9 +119,9 @@
       "id": "astrbot_plugin_lanyu_music_plus",
       "name": "澜雨音乐桥·增强版",
       "version": "1.7.0",
-      "url": "https://aka.doubaocdn.com/s/ifqGchkVnR",
-      "size": 2382880,
-      "sha256": "bb319c78d256d81689f09e6dc7eadcf85bb29f775a25905c4d262bd706baf045",
+      "url": "https://aka.doubaocdn.com/s/df9d7OIa0B",
+      "size": 2383012,
+      "sha256": "4f2247a07ea0a87b21897b30665460274fff696ea6b29cddc7091cf8083cecfa",
       "notes": "自带澜雨音源服务（MusicFree 六源：酷我/咪咕/网易云/QQ/酷狗/汽水，已打包 node_modules，需设备上有 node）；情绪联动可按风格标签选歌。与「澜雨音乐桥」二选一，共用 data/songloft_bridge_data"
     },
     {
