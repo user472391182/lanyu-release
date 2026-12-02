@@ -54,11 +54,11 @@
     {
       "id": "astrbot_plugin_life_state",
       "name": "澜雨生命状态",
-      "version": "1.0.6",
-      "url": "https://aka.doubaocdn.com/s/bS4D6xopRM",
-      "size": 38393,
-      "sha256": "f0e93410bc74b7c0201569b4023907aa73a001c10d1b11dcc410a7a5c68bd3d4",
-      "notes": "1.0.6 统一「澜雨」前缀（原名「生命状态」），只改显示名，功能不变；面板里会提示更新，可以放心升"
+      "version": "1.0.7",
+      "url": "https://aka.doubaocdn.com/s/53vFsHIHhk",
+      "size": 30358,
+      "sha256": "f6b3cb0172aa2410ab5fc558bbc57c0a958d69da7d52ac478b3db886b4196567",
+      "notes": "1.0.7 修「重载插件时出错 Is a directory, errno=21」：包内不再写目录条目（整包 0 个目录项，不会再被解压成假的 tools/ 目录），并加自愈——若插件目录里 state.json 被误建为目录，加载时自动挪成 state.json.dirbak 后重建文件；界面名澜雨生命状态"
     },
     {
       "id": "astrbot_plugin_lan_sleep",
