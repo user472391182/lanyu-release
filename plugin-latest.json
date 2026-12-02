@@ -135,11 +135,11 @@
   }
  ],
  "app": {
-  "versionCode": 141,
-  "versionName": "0.1.0-lanyu141",
-  "url": "https://aka.doubaocdn.com/s/05GARDYPOI",
-  "size": 109835590,
-  "sha256": "64350d8fdeb50e133f1f1d1856798acddd5bd54d68bd2b2a3922caeea597c2d3",
-  "notes": "v141：聊天页「我的」表情改成直接读插件表情库（data/emojis），和表情管理页同一份数据、无 40 张上限；4 列 1:1 方块、contain 完整显示，点一下直接发送，长按进表情管理。"
+  "versionCode": 142,
+  "versionName": "0.1.0-lanyu142",
+  "url": "https://aka.doubaocdn.com/s/LSpzxQ0bqC",
+  "size": 124455176,
+  "sha256": "8c8880dcc998c073f69e7e64aafa1cf7fba3f9487962a1da68b6af8ea338cac3",
+  "notes": "v142：OCR 从插件挪到 App 原生（ML Kit 中文识别）；表情查重时同组表情文字一致才自动勾选，文字不同或识别不出只标疑似、不自动勾；字节完全一致的重复图直接确认。"
  }
 }
