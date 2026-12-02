@@ -109,11 +109,11 @@
     {
       "id": "astrbot_plugin_songloft_bridge",
       "name": "小爱音乐桥",
-      "version": "1.6.8",
-      "url": "https://aka.doubaocdn.com/s/TOXJEp3hOC",
-      "size": 110234,
-      "sha256": "c4cff3365c64d1bbb3181b76e30020aadfa57095715b3f3d1f35011de5b0fa6d",
-      "notes": "1.6.8：补桌面端右键呼出队列菜单——手机左滑、电脑右键，两端都能「下一首播放/删除」；菜单在鼠标处定位、出屏自动翻边，单击推流不变"
+      "version": "1.6.9",
+      "url": "https://aka.doubaocdn.com/s/AHdabOKdoZ",
+      "size": 118742,
+      "sha256": "c112a2e8ac9072d87826b5e44f92c64f831e1a88d4eacaef249610b93a0b6a75",
+      "notes": "1.6.9：加情绪联动——澜宝生气时自己决定说什么、放什么歌（模型现挑，不预设曲库）；静默时段（默认 09:00-18:00）攒着等你回来，睡着不响，两次之间隔 25 分钟。默认关，面板里把「情绪联动」打开即生效"
     },
     {
       "id": "astrbot_plugin_memory_vault",
