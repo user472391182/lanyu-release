@@ -1,28 +1,28 @@
 {
   "plugin": "astrbot_plugin_self_app",
   "version": "1.8.214",
-  "url": "https://aka.doubaocdn.com/s/vUZwuYPV3D",
-  "size": 290609,
-  "sha256": "873986294cea110c0a943bfe724af14e3e491060d2e39ce23b88f3620ebd192e",
+  "url": "https://aka.doubaocdn.com/s/JCivHuMGJ7",
+  "size": 290650,
+  "sha256": "4a1696548b319a420dd4aa8d16594dfc56b1de135443793c422b46321e35e7b3",
   "layout": "flat",
-  "note": "1.8.214 表情管理页支持 ?embed=1 内嵌模式（App 内不再重复标题）；表情落盘 data/emojis，上限 500 张 / 220MB",
+  "note": "1.8.214 表情管理页 ?embed=1 内嵌模式（不再重复标题）；表情落盘 data/emojis，上限 500 张 / 220MB",
   "plugin_detail": {
     "version": "1.8.214",
-    "url": "https://aka.doubaocdn.com/s/vUZwuYPV3D",
-    "notes": "1.8.214 表情管理页支持 ?embed=1 内嵌模式（App 内不再重复标题）；表情落盘 data/emojis，上限 500 张 / 220MB",
-    "size": 290609,
-    "sha256": "873986294cea110c0a943bfe724af14e3e491060d2e39ce23b88f3620ebd192e"
+    "url": "https://aka.doubaocdn.com/s/JCivHuMGJ7",
+    "notes": "1.8.214 表情管理页 ?embed=1 内嵌模式（不再重复标题）；表情落盘 data/emojis，上限 500 张 / 220MB",
+    "size": 290650,
+    "sha256": "4a1696548b319a420dd4aa8d16594dfc56b1de135443793c422b46321e35e7b3"
   },
   "plugins": [
     {
       "id": "astrbot_plugin_self_app",
       "name": "澜雨直连",
       "version": "1.8.214",
-      "url": "https://aka.doubaocdn.com/s/vUZwuYPV3D",
-      "size": 290609,
-      "sha256": "873986294cea110c0a943bfe724af14e3e491060d2e39ce23b88f3620ebd192e",
+      "url": "https://aka.doubaocdn.com/s/JCivHuMGJ7",
+      "size": 290650,
+      "sha256": "4a1696548b319a420dd4aa8d16594dfc56b1de135443793c422b46321e35e7b3",
       "required": true,
-      "notes": "1.8.214 表情管理页支持 ?embed=1 内嵌模式（App 内不再重复标题）；表情落盘 data/emojis，上限 500 张 / 220MB"
+      "notes": "1.8.214 表情管理页 ?embed=1 内嵌模式（不再重复标题）；表情落盘 data/emojis，上限 500 张 / 220MB"
     },
     {
       "id": "astrbot_plugin_lanyu_tools",
