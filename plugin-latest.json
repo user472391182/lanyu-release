@@ -1,55 +1,55 @@
 {
   "plugin": "astrbot_plugin_self_app",
   "version": "1.8.211",
-  "url": "https://aka.doubaocdn.com/s/FGRVVMy0NK",
+  "url": "https://aka.doubaocdn.com/s/aY7xzhSvsD",
   "size": 283665,
-  "sha256": "6202adb3de2ddf433208b23d56fe4d9a192024a71468f0f265fce7c2ffbb4c8d",
+  "sha256": "f2ca4b48e84285dd79b795136cb8bd996045e40534837b6fb4c3525d73c12729",
   "layout": "flat",
   "note": "1.8.211：接晚安联动——她睡着时不刷朋友圈评论、被@不评论、不主动发消息、不排朋友圈；别人在她朋友圈下的回复先排队，醒透了再补；开关 moments_respect_sleep",
   "plugin_detail": {
     "version": "1.8.211",
-    "url": "https://aka.doubaocdn.com/s/FGRVVMy0NK",
+    "url": "https://aka.doubaocdn.com/s/aY7xzhSvsD",
     "notes": "1.8.211：接晚安联动——她睡着时不刷朋友圈评论、被@不评论、不主动发消息、不排朋友圈；别人在她朋友圈下的回复先排队，醒透了再补；开关 moments_respect_sleep",
     "size": 283665,
-    "sha256": "6202adb3de2ddf433208b23d56fe4d9a192024a71468f0f265fce7c2ffbb4c8d"
+    "sha256": "f2ca4b48e84285dd79b795136cb8bd996045e40534837b6fb4c3525d73c12729"
   },
   "plugins": [
     {
       "id": "astrbot_plugin_self_app",
       "name": "澜雨直连",
       "version": "1.8.211",
-      "url": "https://aka.doubaocdn.com/s/FGRVVMy0NK",
+      "url": "https://aka.doubaocdn.com/s/aY7xzhSvsD",
       "size": 283665,
-      "sha256": "6202adb3de2ddf433208b23d56fe4d9a192024a71468f0f265fce7c2ffbb4c8d",
+      "sha256": "f2ca4b48e84285dd79b795136cb8bd996045e40534837b6fb4c3525d73c12729",
       "required": true,
-      "notes": "App 后端通道，必装；1.8.211：接晚安联动——她睡着时不刷朋友圈评论、被@不评论、不主动发消息、不排朋友圈；别人在她朋友圈下的回复先排队，醒透了再补；开关 moments_respect_sleep"
+      "notes": "App 后端通道，必装；1.8.211：接晚安联动——她睡着时不刷朋友圈评论、被@不评论、不主动发消息、不排朋友圈；别人在她朋友圈下的回复先排队，醒透了再补；开关 moments_respect_sleep；重打包：0 目录条目，规避更新时 errno=21"
     },
     {
       "id": "astrbot_plugin_lanyu_tools",
       "name": "澜雨工具服务",
       "version": "1.0.34",
-      "url": "https://aka.doubaocdn.com/s/o6wGWbPVoh",
-      "size": 650262,
-      "sha256": "5a9efc4c65b11673d4ce1d1be0f80e78ef34f009d1f29ece01decf4fd1bf2a95",
-      "notes": "1.0.34 统一「澜雨」前缀（原名「澜宝工具服务」），只改显示名，功能不变；面板里会提示更新，可以放心升"
+      "url": "https://aka.doubaocdn.com/s/JNsTugtdgK",
+      "size": 649890,
+      "sha256": "18f382945ab2bb1044067d22dacbde366a63296a692d58461f44e21683c0dfb1",
+      "notes": "1.0.34 统一「澜雨」前缀（原名「澜宝工具服务」），只改显示名，功能不变；面板里会提示更新，可以放心升；重打包：0 目录条目，规避更新时 errno=21"
     },
     {
       "id": "astrbot_plugin_lanyu_context",
       "name": "澜雨上下文压缩",
       "version": "1.0.4",
-      "url": "https://aka.doubaocdn.com/s/puDYJ5xDyo",
-      "size": 10281,
-      "sha256": "53b40ae56f1c3873ab6be9e9be99c391209894e44a659d775dd99765b7391104",
-      "notes": "1.0.4 统一「澜雨」前缀（原名「澜雨上下文压缩」），只改显示名，功能不变；面板里会提示更新，可以放心升"
+      "url": "https://aka.doubaocdn.com/s/iVJRUe91KE",
+      "size": 10095,
+      "sha256": "ea4eaeaae9298f0774c7178715a322896b03b50798e5bcaf07daa78ef40e80bc",
+      "notes": "1.0.4 统一「澜雨」前缀（原名「澜雨上下文压缩」），只改显示名，功能不变；面板里会提示更新，可以放心升；重打包：0 目录条目，规避更新时 errno=21"
     },
     {
       "id": "astrbot_plugin_lanyu_schedule",
       "name": "澜雨作息表",
       "version": "1.5.5",
-      "url": "https://aka.doubaocdn.com/s/a9wGLUWDEi",
-      "size": 20698,
-      "sha256": "6bc7ba137e1847ba2b2f784cf54d7e236cfdda72a681b7d732667be5027da5b5",
-      "notes": "1.5.5 统一「澜雨」前缀（原名「澜雨作息」），只改显示名，功能不变；面板里会提示更新，可以放心升"
+      "url": "https://aka.doubaocdn.com/s/byeSLelV5R",
+      "size": 20507,
+      "sha256": "d49ac28bdc73eef8d242a2d02740b32c8c568168bbc4800914f1623f1adf7566",
+      "notes": "1.5.5 统一「澜雨」前缀（原名「澜雨作息」），只改显示名，功能不变；面板里会提示更新，可以放心升；重打包：0 目录条目，规避更新时 errno=21"
     },
     {
       "id": "astrbot_plugin_life_state",
@@ -64,74 +64,74 @@
       "id": "astrbot_plugin_lan_sleep",
       "name": "澜雨晚安联动",
       "version": "1.0.6",
-      "url": "https://aka.doubaocdn.com/s/UOffjBy51V",
-      "size": 26668,
-      "sha256": "9b73baf16f6c68ac6a7e316c67642cf1944e08da7eb4c7b5c8f733edecb31bf7",
-      "notes": "1.0.6 统一「澜雨」前缀（原名「晚安联动」），只改显示名，功能不变；面板里会提示更新，可以放心升",
+      "url": "https://aka.doubaocdn.com/s/QiY3tbUI77",
+      "size": 17600,
+      "sha256": "23c9a4e10a56d8645be63354540d4ec0022139dc16f61639f0b248d57e11b6d3",
+      "notes": "1.0.6 统一「澜雨」前缀（原名「晚安联动」），只改显示名，功能不变；面板里会提示更新，可以放心升；重打包：0 目录条目，规避更新时 errno=21",
       "required": false
     },
     {
       "id": "astrbot_plugin_lanyu_info",
       "name": "澜雨信息窗",
       "version": "1.1.1",
-      "url": "https://aka.doubaocdn.com/s/SJWDl2PMdX",
-      "size": 9677,
-      "sha256": "cbd87ddb73b15b2eb1da22a9b1168ae2b68b5399549dc59ac227778eb223b420",
-      "notes": "1.1.1 统一「澜雨」前缀（原名「澜宝的信息窗」），只改显示名，功能不变；面板里会提示更新，可以放心升"
+      "url": "https://aka.doubaocdn.com/s/yHwgKHRfSm",
+      "size": 9494,
+      "sha256": "e974d762bbaca14a0e0d662783bf292979ee94703eee238acb51e1c54750ad54",
+      "notes": "1.1.1 统一「澜雨」前缀（原名「澜宝的信息窗」），只改显示名，功能不变；面板里会提示更新，可以放心升；重打包：0 目录条目，规避更新时 errno=21"
     },
     {
       "id": "astrbot_plugin_feiyu_lanzhi",
       "name": "澜雨绘图",
       "version": "1.1.1",
-      "url": "https://aka.doubaocdn.com/s/mIjHqG8u5w",
-      "size": 9512,
-      "sha256": "a618094b17623254108ecb496e37459a7966ad5ee8560863db564d14bb9611a6",
-      "notes": "1.1.1 统一「澜雨」前缀（原名「大肥鱼澜姿绘图」），只改显示名，功能不变；面板里会提示更新，可以放心升"
+      "url": "https://aka.doubaocdn.com/s/VJvWVwmYoL",
+      "size": 9329,
+      "sha256": "74a1e0f4f5a688b85e9d8e31bb42fe26d851f10abb1c93e4fa3f5583e8418a31",
+      "notes": "1.1.1 统一「澜雨」前缀（原名「大肥鱼澜姿绘图」），只改显示名，功能不变；面板里会提示更新，可以放心升；重打包：0 目录条目，规避更新时 errno=21"
     },
     {
       "id": "astrbot_plugin_sticker_book",
       "name": "澜雨表情簿",
       "version": "1.1.11",
-      "url": "https://aka.doubaocdn.com/s/fGsGOEZuKp",
-      "size": 47410,
-      "sha256": "fdfdd6d291baf964d6c092edcadf1bfe2e1f467fb757e88190932ce01c12ae0b",
-      "notes": "1.1.11 统一「澜雨」前缀（原名「表情簿」），只改显示名，功能不变；面板里会提示更新，可以放心升"
+      "url": "https://aka.doubaocdn.com/s/Kjq2yJ7EVF",
+      "size": 46372,
+      "sha256": "edfedda753038895e76e5221b28e53a357e81db05b0e36c087be00050defba63",
+      "notes": "1.1.11 统一「澜雨」前缀（原名「表情簿」），只改显示名，功能不变；面板里会提示更新，可以放心升；重打包：0 目录条目，规避更新时 errno=21"
     },
     {
       "id": "astrbot_plugin_qwen_tts",
       "name": "澜雨语音合成",
       "version": "1.9.4",
-      "url": "https://aka.doubaocdn.com/s/1a0LhdClDq",
-      "size": 43859,
-      "sha256": "f9a79293354f18388733b9a0897a156e94d5221b4524d6e2c10029bb7158b06e",
-      "notes": "1.9.4 统一「澜雨」前缀（原名「语音合成」），只改显示名，功能不变；面板里会提示更新，可以放心升"
+      "url": "https://aka.doubaocdn.com/s/51WTKI9wmi",
+      "size": 43663,
+      "sha256": "de5f0a99e4fd635403df2a995154a9991045deb8544e09bafa43abe29885409b",
+      "notes": "1.9.4 统一「澜雨」前缀（原名「语音合成」），只改显示名，功能不变；面板里会提示更新，可以放心升；重打包：0 目录条目，规避更新时 errno=21"
     },
     {
       "id": "astrbot_plugin_songloft_bridge",
       "name": "澜雨音乐桥",
       "version": "1.6.12",
-      "url": "https://aka.doubaocdn.com/s/Sw5XMVyN7A",
-      "size": 121106,
-      "sha256": "4391633b2dd90423d36badf48b48d4e1854700f21dee87642ae6cbf1cdc6cd9f",
-      "notes": "1.6.12 换版不丢设置：装回纯版时会从增强版的 config 自动搬音箱 did/米家登录态（已填过的不覆盖）；含硬互斥与情绪点歌"
+      "url": "https://aka.doubaocdn.com/s/0MWgoHXsDP",
+      "size": 119602,
+      "sha256": "c85d7b83b59100660a58c8002effa969d6e8e3c45787004f6ce7014b6c6b0711",
+      "notes": "1.6.12 换版不丢设置：装回纯版时会从增强版的 config 自动搬音箱 did/米家登录态（已填过的不覆盖）；含硬互斥与情绪点歌；重打包：0 目录条目，规避更新时 errno=21"
     },
     {
       "id": "astrbot_plugin_lanyu_music_plus",
       "name": "澜雨音乐桥·增强版",
       "version": "1.7.2",
-      "url": "https://aka.doubaocdn.com/s/zZbWGdQMxp",
-      "size": 2385523,
-      "sha256": "1b72ef6b794894c4bf2e36274990b519764a8369c3609b3b926fdf5a035d49e3",
-      "notes": "1.7.2 从纯 Python 版卸载后首启会自动搬配置（did/account_id/米家登录态/音频端口），不用重扫；含六源音源、按风格选歌、情绪点歌与硬互斥"
+      "url": "https://aka.doubaocdn.com/s/C5WbG2cHAl",
+      "size": 2360963,
+      "sha256": "fd53dc3f709f5aa2f11c8609d1fd946fefa842c849b3987349e3378c5c41b05c",
+      "notes": "1.7.2 从纯 Python 版卸载后首启会自动搬配置（did/account_id/米家登录态/音频端口），不用重扫；含六源音源、按风格选歌、情绪点歌与硬互斥；重打包：0 目录条目，规避更新时 errno=21"
     },
     {
       "id": "astrbot_plugin_memory_vault",
       "name": "澜雨记忆库",
       "version": "0.8.2",
-      "url": "https://aka.doubaocdn.com/s/5p18aXTMHC",
-      "size": 88256,
-      "sha256": "87431730a7da4926b41de2c4cce98f0ec95215a2333ffe62124fa471136b835e",
-      "notes": "0.8.2 统一「澜雨」前缀（原名「长期记忆 · Markdown 记忆库」），只改显示名，功能不变；面板里会提示更新，可以放心升"
+      "url": "https://aka.doubaocdn.com/s/11mhKvvHWz",
+      "size": 87473,
+      "sha256": "c892947d6d6463b0eca2420577fc64c64828c9bbbafe677c81c09f8ef1466cd5",
+      "notes": "0.8.2 统一「澜雨」前缀（原名「长期记忆 · Markdown 记忆库」），只改显示名，功能不变；面板里会提示更新，可以放心升；重打包：0 目录条目，规避更新时 errno=21"
     }
   ],
   "app": {
