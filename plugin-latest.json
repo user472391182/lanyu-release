@@ -1,28 +1,28 @@
 {
   "plugin": "astrbot_plugin_self_app",
-  "version": "1.8.211",
-  "url": "https://aka.doubaocdn.com/s/aY7xzhSvsD",
-  "size": 283665,
-  "sha256": "f2ca4b48e84285dd79b795136cb8bd996045e40534837b6fb4c3525d73c12729",
+  "version": "1.8.214",
+  "url": "https://aka.doubaocdn.com/s/vUZwuYPV3D",
+  "size": 290609,
+  "sha256": "873986294cea110c0a943bfe724af14e3e491060d2e39ce23b88f3620ebd192e",
   "layout": "flat",
-  "note": "1.8.211：接晚安联动——她睡着时不刷朋友圈评论、被@不评论、不主动发消息、不排朋友圈；别人在她朋友圈下的回复先排队，醒透了再补；开关 moments_respect_sleep",
+  "note": "1.8.214 表情管理页支持 ?embed=1 内嵌模式（App 内不再重复标题）；表情落盘 data/emojis，上限 500 张 / 220MB",
   "plugin_detail": {
-    "version": "1.8.211",
-    "url": "https://aka.doubaocdn.com/s/aY7xzhSvsD",
-    "notes": "1.8.211：接晚安联动——她睡着时不刷朋友圈评论、被@不评论、不主动发消息、不排朋友圈；别人在她朋友圈下的回复先排队，醒透了再补；开关 moments_respect_sleep",
-    "size": 283665,
-    "sha256": "f2ca4b48e84285dd79b795136cb8bd996045e40534837b6fb4c3525d73c12729"
+    "version": "1.8.214",
+    "url": "https://aka.doubaocdn.com/s/vUZwuYPV3D",
+    "notes": "1.8.214 表情管理页支持 ?embed=1 内嵌模式（App 内不再重复标题）；表情落盘 data/emojis，上限 500 张 / 220MB",
+    "size": 290609,
+    "sha256": "873986294cea110c0a943bfe724af14e3e491060d2e39ce23b88f3620ebd192e"
   },
   "plugins": [
     {
       "id": "astrbot_plugin_self_app",
       "name": "澜雨直连",
-      "version": "1.8.213",
-      "url": "https://aka.doubaocdn.com/s/uRRx2veNaU",
-      "size": 290722,
-      "sha256": "ee05a139c29567f6899a6631cde410782b3235b4026209218a1b921b39b53e18",
+      "version": "1.8.214",
+      "url": "https://aka.doubaocdn.com/s/vUZwuYPV3D",
+      "size": 290609,
+      "sha256": "873986294cea110c0a943bfe724af14e3e491060d2e39ce23b88f3620ebd192e",
       "required": true,
-      "notes": "1.8.213 表情库从 WebView localStorage（约 5MB）搬到插件 data/emojis + index.json，新增 /emoji 批量管理页与增删清接口，表情生成 144→512；含 1.8.212 聊天图解码校验"
+      "notes": "1.8.214 表情管理页支持 ?embed=1 内嵌模式（App 内不再重复标题）；表情落盘 data/emojis，上限 500 张 / 220MB"
     },
     {
       "id": "astrbot_plugin_lanyu_tools",
