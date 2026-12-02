@@ -55,7 +55,7 @@
       "id": "astrbot_plugin_life_state",
       "name": "澜雨生命状态",
       "version": "1.0.7",
-      "url": "https://aka.doubaocdn.com/s/53vFsHIHhk",
+      "url": "https://aka.doubaocdn.com/s/5TpzicVEp0",
       "size": 30358,
       "sha256": "f6b3cb0172aa2410ab5fc558bbc57c0a958d69da7d52ac478b3db886b4196567",
       "notes": "1.0.7 修「重载插件时出错 Is a directory, errno=21」：包内不再写目录条目（整包 0 个目录项，不会再被解压成假的 tools/ 目录），并加自愈——若插件目录里 state.json 被误建为目录，加载时自动挪成 state.json.dirbak 后重建文件；界面名澜雨生命状态"
@@ -63,11 +63,11 @@
     {
       "id": "astrbot_plugin_lan_sleep",
       "name": "澜雨晚安联动",
-      "version": "1.0.6",
-      "url": "https://aka.doubaocdn.com/s/QiY3tbUI77",
-      "size": 17600,
-      "sha256": "23c9a4e10a56d8645be63354540d4ec0022139dc16f61639f0b248d57e11b6d3",
-      "notes": "1.0.6 统一「澜雨」前缀（原名「晚安联动」），只改显示名，功能不变；面板里会提示更新，可以放心升；重打包：0 目录条目，规避更新时 errno=21",
+      "version": "1.0.7",
+      "url": "https://aka.doubaocdn.com/s/H785CNCJ5n",
+      "size": 17605,
+      "sha256": "db3545ecc42a387601b53152d7f7348f69bbe8127048a009a916954986a7cae8",
+      "notes": "1.0.7 修「更新时 Cannot create file … /tools/ errno=21」：包内 0 目录条目、不再带 tools/ 开发目录，App 解压器不会再把这个目录条目当文件建；功能与 1.0.6 完全一致",
       "required": false
     },
     {
