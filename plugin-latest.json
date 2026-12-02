@@ -1,28 +1,28 @@
 {
   "plugin": "astrbot_plugin_self_app",
-  "version": "1.8.214",
-  "url": "https://aka.doubaocdn.com/s/JCivHuMGJ7",
-  "size": 290650,
-  "sha256": "4a1696548b319a420dd4aa8d16594dfc56b1de135443793c422b46321e35e7b3",
+  "version": "1.8.215",
+  "url": "https://aka.doubaocdn.com/s/LFw0tUL9jn",
+  "size": 290644,
+  "sha256": "bf4164fada1c39e9280164ed17a583aea1de43adc65f13845fdc90c2957fcb92",
   "layout": "flat",
-  "note": "1.8.214 表情管理页 ?embed=1 内嵌模式（不再重复标题）；表情落盘 data/emojis，上限 500 张 / 220MB",
+  "note": "1.8.215 表情网格按图片原始比例完整显示，竖长表情不再被方形格子裁切重叠；网格上下滑动",
   "plugin_detail": {
-    "version": "1.8.214",
-    "url": "https://aka.doubaocdn.com/s/JCivHuMGJ7",
-    "notes": "1.8.214 表情管理页 ?embed=1 内嵌模式（不再重复标题）；表情落盘 data/emojis，上限 500 张 / 220MB",
-    "size": 290650,
-    "sha256": "4a1696548b319a420dd4aa8d16594dfc56b1de135443793c422b46321e35e7b3"
+    "version": "1.8.215",
+    "url": "https://aka.doubaocdn.com/s/LFw0tUL9jn",
+    "notes": "1.8.215 表情网格按图片原始比例完整显示，竖长表情不再被方形格子裁切重叠；网格上下滑动",
+    "size": 290644,
+    "sha256": "bf4164fada1c39e9280164ed17a583aea1de43adc65f13845fdc90c2957fcb92"
   },
   "plugins": [
     {
       "id": "astrbot_plugin_self_app",
       "name": "澜雨直连",
-      "version": "1.8.214",
-      "url": "https://aka.doubaocdn.com/s/JCivHuMGJ7",
-      "size": 290650,
-      "sha256": "4a1696548b319a420dd4aa8d16594dfc56b1de135443793c422b46321e35e7b3",
+      "version": "1.8.215",
+      "url": "https://aka.doubaocdn.com/s/LFw0tUL9jn",
+      "size": 290644,
+      "sha256": "bf4164fada1c39e9280164ed17a583aea1de43adc65f13845fdc90c2957fcb92",
       "required": true,
-      "notes": "1.8.214 表情管理页 ?embed=1 内嵌模式（不再重复标题）；表情落盘 data/emojis，上限 500 张 / 220MB"
+      "notes": "1.8.215 表情网格按图片原始比例完整显示，竖长表情不再被方形格子裁切重叠；网格上下滑动"
     },
     {
       "id": "astrbot_plugin_lanyu_tools",
