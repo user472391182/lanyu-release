@@ -1,11 +1,11 @@
 {
   "plugin": "astrbot_plugin_self_app",
-  "version": "1.8.229",
-  "url": "https://aka.doubaocdn.com/s/7woC9lmdQO",
-  "size": 301423,
-  "sha256": "49fed0be9fcb4b0a6c79aa125b8198ed0c85ae4096eb1f229c8a0ac3ca66269d",
+  "version": "1.8.230",
+  "url": "https://aka.doubaocdn.com/s/bewujhT0WA",
+  "size": 301943,
+  "sha256": "900f0dab1c08a22ce7cd2971dfee53a7eb06486f8620639530171bd81a714225",
   "layout": "flat",
-  "note": "1.8.229 换头像门槛补拦截：问句/复述/过去式（「你今天是不是换头像了」「头像换了没」「你换过头像吗」「你头像换了挺好看的」）不再被当成指令，只回答现状；工具返回值去掉内部文件名与回执腔，改用 HIDE_INTERNAL 要求她用自己的话说",
+  "note": "1.8.230 加可验证性：启动日志打印「当前版本 vX」（一眼确认新包是否真的加载）；换头像门控每次拦下都打日志并附判定原因（问句/复述、过去式、没提头像）；被拦时给模型的提示改为「这是在问，照现状回答，别调工具」",
   "plugin_detail": {
     "version": "1.8.225",
     "url": "https://aka.doubaocdn.com/s/SO53HLqTzq",
@@ -17,12 +17,12 @@
     {
       "id": "astrbot_plugin_self_app",
       "name": "澜雨直连",
-      "version": "1.8.229",
-      "url": "https://aka.doubaocdn.com/s/7woC9lmdQO",
-      "size": 301423,
-      "sha256": "49fed0be9fcb4b0a6c79aa125b8198ed0c85ae4096eb1f229c8a0ac3ca66269d",
+      "version": "1.8.230",
+      "url": "https://aka.doubaocdn.com/s/bewujhT0WA",
+      "size": 301943,
+      "sha256": "900f0dab1c08a22ce7cd2971dfee53a7eb06486f8620639530171bd81a714225",
       "required": true,
-      "notes": "1.8.229 换头像门槛补拦截：问句/复述/过去式（「你今天是不是换头像了」「头像换了没」「你换过头像吗」「你头像换了挺好看的」）不再被当成指令，只回答现状；工具返回值去掉内部文件名与回执腔，改用 HIDE_INTERNAL 要求她用自己的话说"
+      "notes": "1.8.230 加可验证性：启动日志打印「当前版本 vX」（一眼确认新包是否真的加载）；换头像门控每次拦下都打日志并附判定原因（问句/复述、过去式、没提头像）；被拦时给模型的提示改为「这是在问，照现状回答，别调工具」"
     },
     {
       "id": "astrbot_plugin_lanyu_tools",
