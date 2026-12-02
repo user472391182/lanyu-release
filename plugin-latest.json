@@ -1,11 +1,11 @@
 {
   "plugin": "astrbot_plugin_self_app",
-  "version": "1.8.227",
-  "url": "https://aka.doubaocdn.com/s/7HdURuL1de",
-  "size": 300105,
-  "sha256": "612abc6b8f29fccaf9eaaa55abe709eba92622ba93d898a12d9c0be7595c7794",
+  "version": "1.8.228",
+  "url": "https://aka.doubaocdn.com/s/ATZVMICyXJ",
+  "size": 300356,
+  "sha256": "c1abddadf7fb8563e98076a1bcce15abfca5dab7d1b1b15c2d035f1896e89b47",
   "layout": "flat",
-  "note": "1.8.227 体内感知文案给全 sl_tts（说话）/sl_play_song（放歌）/sl_set_volume（音量）三件套并说明动作会进记忆；新增出站兜底清洗 on_decorating_result，把模型误当正文吐出的内部标注（[P:11|疲倦，话短点] 这类）发送前剃掉；硬规则新增「别打标签」",
+  "note": "1.8.228 体内感知按情绪分支：生气/委屈/低落/想你/开心各一句头文案与身体感受，不再是只会说「气」；日志打印 mood 字段便于排查",
   "plugin_detail": {
     "version": "1.8.225",
     "url": "https://aka.doubaocdn.com/s/SO53HLqTzq",
@@ -17,12 +17,12 @@
     {
       "id": "astrbot_plugin_self_app",
       "name": "澜雨直连",
-      "version": "1.8.227",
-      "url": "https://aka.doubaocdn.com/s/7HdURuL1de",
-      "size": 300105,
-      "sha256": "612abc6b8f29fccaf9eaaa55abe709eba92622ba93d898a12d9c0be7595c7794",
+      "version": "1.8.228",
+      "url": "https://aka.doubaocdn.com/s/ATZVMICyXJ",
+      "size": 300356,
+      "sha256": "c1abddadf7fb8563e98076a1bcce15abfca5dab7d1b1b15c2d035f1896e89b47",
       "required": true,
-      "notes": "1.8.227 体内感知文案给全 sl_tts（说话）/sl_play_song（放歌）/sl_set_volume（音量）三件套并说明动作会进记忆；新增出站兜底清洗 on_decorating_result，把模型误当正文吐出的内部标注（[P:11|疲倦，话短点] 这类）发送前剃掉；硬规则新增「别打标签」"
+      "notes": "1.8.228 体内感知按情绪分支：生气/委屈/低落/想你/开心各一句头文案与身体感受，不再是只会说「气」；日志打印 mood 字段便于排查"
     },
     {
       "id": "astrbot_plugin_lanyu_tools",
@@ -118,11 +118,11 @@
     {
       "id": "astrbot_plugin_lanyu_music_plus",
       "name": "澜雨音乐桥·增强版",
-      "version": "1.7.7",
-      "url": "https://aka.doubaocdn.com/s/WO5F8to5CU",
-      "size": 2340597,
-      "sha256": "7ee93c09cf34f743f9e4bd3e2c3c34ea734cb0567357b6127795967d54ceb500",
-      "notes": "1.7.7 sl_tts 成功后写记忆库（via=sl_tts），她自己用音箱说过的话跨对话也查得到；_music_context_active 直接认 [体内感知] 前缀，保证 sl_tts/sl_play_song/sl_set_volume 不被工具门控摘掉"
+      "version": "1.7.8",
+      "url": "https://aka.doubaocdn.com/s/3dS4ddkqk2",
+      "size": 2342300,
+      "sha256": "b40ed0a63e2aa114f3c0ecb0d10216ebf6858216d68a76100dcff55b492037c2",
+      "notes": "1.7.8 情绪联动扩到五种：生气(anger)/委屈(cortisol+resentment)/低落(1-serotonin)/想你(loneliness,clinginess)/开心(dopamine)，各有阈值与上升沿；新增配置 mood_kinds（默认五种全开，可只留 anger）；一次只投最猛那条，事件新增 mood 字段，静默期攒着与冷却沿用"
     },
     {
       "id": "astrbot_plugin_memory_vault",
