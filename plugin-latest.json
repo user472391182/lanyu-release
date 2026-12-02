@@ -109,20 +109,20 @@
     {
       "id": "astrbot_plugin_songloft_bridge",
       "name": "澜雨音乐桥",
-      "version": "1.6.11",
-      "url": "https://aka.doubaocdn.com/s/KXGsw7Sszz",
-      "size": 120607,
-      "sha256": "c16851c25d9c32788d24672a818f7d3a24da728c11ab8806db1bdc2c380ecd8e",
-      "notes": "1.6.11 加硬互斥：装了「澜雨音乐桥·增强版」时本插件拒绝加载（提示里写清怎么卸）；面板选项 mutex_allow_both 可强行双开（不推荐）"
+      "version": "1.6.12",
+      "url": "https://aka.doubaocdn.com/s/Sw5XMVyN7A",
+      "size": 121106,
+      "sha256": "4391633b2dd90423d36badf48b48d4e1854700f21dee87642ae6cbf1cdc6cd9f",
+      "notes": "1.6.12 换版不丢设置：装回纯版时会从增强版的 config 自动搬音箱 did/米家登录态（已填过的不覆盖）；含硬互斥与情绪点歌"
     },
     {
       "id": "astrbot_plugin_lanyu_music_plus",
       "name": "澜雨音乐桥·增强版",
-      "version": "1.7.1",
-      "url": "https://aka.doubaocdn.com/s/mDorc8dff5",
-      "size": 2384809,
-      "sha256": "3b5b8829a025c051355c9268e00fedcade4cebdb42c7e4cbd91d9cb62f96108e",
-      "notes": "1.7.1 加硬互斥：装了「澜雨音乐桥」纯 Python 版时本插件拒绝加载；其余同 1.7.0（自带六源音源、可按风格选歌）"
+      "version": "1.7.2",
+      "url": "https://aka.doubaocdn.com/s/zZbWGdQMxp",
+      "size": 2385523,
+      "sha256": "1b72ef6b794894c4bf2e36274990b519764a8369c3609b3b926fdf5a035d49e3",
+      "notes": "1.7.2 从纯 Python 版卸载后首启会自动搬配置（did/account_id/米家登录态/音频端口），不用重扫；含六源音源、按风格选歌、情绪点歌与硬互斥"
     },
     {
       "id": "astrbot_plugin_memory_vault",
