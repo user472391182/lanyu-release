@@ -1,145 +1,145 @@
 {
-  "plugin": "astrbot_plugin_self_app",
+ "plugin": "astrbot_plugin_self_app",
+ "version": "1.8.215",
+ "url": "https://aka.doubaocdn.com/s/LFw0tUL9jn",
+ "size": 290644,
+ "sha256": "bf4164fada1c39e9280164ed17a583aea1de43adc65f13845fdc90c2957fcb92",
+ "layout": "flat",
+ "note": "1.8.215 表情网格按图片原始比例完整显示，竖长表情不再被方形格子裁切重叠；网格上下滑动",
+ "plugin_detail": {
   "version": "1.8.215",
   "url": "https://aka.doubaocdn.com/s/LFw0tUL9jn",
+  "notes": "1.8.215 表情网格按图片原始比例完整显示，竖长表情不再被方形格子裁切重叠；网格上下滑动",
   "size": 290644,
-  "sha256": "bf4164fada1c39e9280164ed17a583aea1de43adc65f13845fdc90c2957fcb92",
-  "layout": "flat",
-  "note": "1.8.215 表情网格按图片原始比例完整显示，竖长表情不再被方形格子裁切重叠；网格上下滑动",
-  "plugin_detail": {
-    "version": "1.8.215",
-    "url": "https://aka.doubaocdn.com/s/LFw0tUL9jn",
-    "notes": "1.8.215 表情网格按图片原始比例完整显示，竖长表情不再被方形格子裁切重叠；网格上下滑动",
-    "size": 290644,
-    "sha256": "bf4164fada1c39e9280164ed17a583aea1de43adc65f13845fdc90c2957fcb92"
+  "sha256": "bf4164fada1c39e9280164ed17a583aea1de43adc65f13845fdc90c2957fcb92"
+ },
+ "plugins": [
+  {
+   "id": "astrbot_plugin_self_app",
+   "name": "澜雨直连",
+   "version": "1.8.215",
+   "url": "https://aka.doubaocdn.com/s/LFw0tUL9jn",
+   "size": 290644,
+   "sha256": "bf4164fada1c39e9280164ed17a583aea1de43adc65f13845fdc90c2957fcb92",
+   "required": true,
+   "notes": "1.8.215 表情网格按图片原始比例完整显示，竖长表情不再被方形格子裁切重叠；网格上下滑动"
   },
-  "plugins": [
-    {
-      "id": "astrbot_plugin_self_app",
-      "name": "澜雨直连",
-      "version": "1.8.215",
-      "url": "https://aka.doubaocdn.com/s/LFw0tUL9jn",
-      "size": 290644,
-      "sha256": "bf4164fada1c39e9280164ed17a583aea1de43adc65f13845fdc90c2957fcb92",
-      "required": true,
-      "notes": "1.8.215 表情网格按图片原始比例完整显示，竖长表情不再被方形格子裁切重叠；网格上下滑动"
-    },
-    {
-      "id": "astrbot_plugin_lanyu_tools",
-      "name": "澜雨工具服务",
-      "version": "1.0.34",
-      "url": "https://aka.doubaocdn.com/s/33sngpt6Mt",
-      "size": 649892,
-      "sha256": "312c7ec9585406115e05048581052aded40d2b2856ac74a4706ac5af0deb9b10",
-      "notes": "1.0.34 中文名改为「澜雨工具服务」，包内版本号与清单对齐（此前清单虚标、包内仍是 1.0.33）"
-    },
-    {
-      "id": "astrbot_plugin_lanyu_context",
-      "name": "澜雨上下文压缩",
-      "version": "1.0.4",
-      "url": "https://aka.doubaocdn.com/s/GUPTZWAuAC",
-      "size": 10095,
-      "sha256": "ea02270e5cb99516e79afeb613ecfe84523a6647a7669f324fe08bad10258151",
-      "notes": "1.0.4 中文名「澜雨上下文压缩」，版本号与包内对齐"
-    },
-    {
-      "id": "astrbot_plugin_lanyu_schedule",
-      "name": "澜雨作息表",
-      "version": "1.5.5",
-      "url": "https://aka.doubaocdn.com/s/ZpUL2TT6ih",
-      "size": 20510,
-      "sha256": "bb292035f829e1dc913cf61d0ec421fe60ea8210b28aefca3150c2967305c5aa",
-      "notes": "1.5.5 中文名统一为「澜雨作息表」，版本号与包内对齐"
-    },
-    {
-      "id": "astrbot_plugin_life_state",
-      "name": "澜雨生命状态",
-      "version": "1.0.7",
-      "url": "https://aka.doubaocdn.com/s/5TpzicVEp0",
-      "size": 30358,
-      "sha256": "f6b3cb0172aa2410ab5fc558bbc57c0a958d69da7d52ac478b3db886b4196567",
-      "notes": "1.0.7 修「重载插件时出错 Is a directory, errno=21」：包内不再写目录条目（整包 0 个目录项，不会再被解压成假的 tools/ 目录），并加自愈——若插件目录里 state.json 被误建为目录，加载时自动挪成 state.json.dirbak 后重建文件；界面名澜雨生命状态"
-    },
-    {
-      "id": "astrbot_plugin_lan_sleep",
-      "name": "澜雨晚安联动",
-      "version": "1.0.7",
-      "url": "https://aka.doubaocdn.com/s/H785CNCJ5n",
-      "size": 17605,
-      "sha256": "db3545ecc42a387601b53152d7f7348f69bbe8127048a009a916954986a7cae8",
-      "notes": "1.0.7 修「更新时 Cannot create file … /tools/ errno=21」：包内 0 目录条目、不再带 tools/ 开发目录，App 解压器不会再把这个目录条目当文件建；功能与 1.0.6 完全一致",
-      "required": false
-    },
-    {
-      "id": "astrbot_plugin_lanyu_info",
-      "name": "澜雨信息窗",
-      "version": "1.1.1",
-      "url": "https://aka.doubaocdn.com/s/F0t2UkhzEk",
-      "size": 9497,
-      "sha256": "759754a113ea6b93de3b2d0279974cde3567f31f8c35ccd0fa38c10f632690ca",
-      "notes": "1.1.1 中文名改为「澜雨信息窗」（此前一直是「澜宝的信息窗」且版本仍是 1.1.0，导致 App 反复提示更新）"
-    },
-    {
-      "id": "astrbot_plugin_feiyu_lanzhi",
-      "name": "澜雨绘图",
-      "version": "1.1.1",
-      "url": "https://aka.doubaocdn.com/s/xgZdN76eSj",
-      "size": 9328,
-      "sha256": "1c2e3e26ed88672c6fd3459c9dca678937d7aaf5b2849280b37c5f8737261cc1",
-      "notes": "1.1.1 中文名改为「澜雨绘图」，去掉版本号里的 v 前缀"
-    },
-    {
-      "id": "astrbot_plugin_sticker_book",
-      "name": "澜雨表情簿",
-      "version": "1.1.11",
-      "url": "https://aka.doubaocdn.com/s/2YEh8xDP66",
-      "size": 46376,
-      "sha256": "f04eb47d3994dd92311f4f0e5bcd25e1267e5061d01fde948d6e3bd38f0c6894",
-      "notes": "1.1.11 中文名改为「澜雨表情簿」，版本号与包内对齐"
-    },
-    {
-      "id": "astrbot_plugin_qwen_tts",
-      "name": "澜雨语音合成",
-      "version": "1.9.4",
-      "url": "https://aka.doubaocdn.com/s/JsLmphGU7F",
-      "size": 43683,
-      "sha256": "b25a1e62b48df648dd537d688c1c06a0bec8f9ae616f85bb324e61ebd6a4f60e",
-      "notes": "1.9.4 中文名改为「澜雨语音合成」，版本号与包内对齐"
-    },
-    {
-      "id": "astrbot_plugin_songloft_bridge",
-      "name": "澜雨音乐桥",
-      "version": "1.6.13",
-      "url": "https://aka.doubaocdn.com/s/WV7fKqoN9B",
-      "size": 119971,
-      "sha256": "ed26bca382c04fe40db83980f5bb1ead2e219db736b6fd37a947daecffc45d47",
-      "notes": "1.6.13 修曲库页：标题改「澜雨音乐桥」、版本号不再写死 v1.6.8 而是读插件的真实版本；Web API 同时按旧名与新目录名注册（解决「加载失败：未找到该路由」）"
-    },
-    {
-      "id": "astrbot_plugin_lanyu_music_plus",
-      "name": "澜雨音乐桥·增强版",
-      "version": "1.7.3",
-      "url": "https://aka.doubaocdn.com/s/SHrDdgztNO",
-      "size": 2361329,
-      "sha256": "1e10f33dc5392a94c803e2c3f21764adc834ca35323ceb43859a89505035b280",
-      "notes": "1.7.3 修曲库页「未找到该路由」：增强版目录名(astrbot_plugin_lanyu_music_plus)与 PLUGIN_NAME 不同，原来只注册旧前缀；现在两个前缀都注册，WebUI 插件页也能正常调接口；版本徽标改为动态"
-    },
-    {
-      "id": "astrbot_plugin_memory_vault",
-      "name": "澜雨记忆库",
-      "version": "0.8.3",
-      "url": "https://aka.doubaocdn.com/s/exNq3KFK1l",
-      "size": 87462,
-      "sha256": "945dabe43a18573bc5ff68aa88fb529245747b1f509f8b313349bad64439fe81",
-      "notes": "0.8.3 修 on_llm_response 钩子写成同步函数导致的每轮 AssertionError 红字（`assert inspect.iscoroutinefunction`）"
-    }
-  ],
-  "app": {
-    "versionCode": 140,
-    "versionName": "0.1.0-lanyu140",
-    "url": "https://aka.doubaocdn.com/s/YVhGQFB6US",
-    "size": 109839134,
-    "sha256": "d9abc637a151add2e2f3ae284ec83ec9ae2d4e8e560fee7c93f3894a60e9f1ca",
-    "notes": "v140：回到 v136 功能线（AstrBot 守护、启动动画都在），表情管理页支持内嵌模式不再重复标题；页面加载时用本地凭证自动补回网页身份，避免升级后再要求重新注册。"
+  {
+   "id": "astrbot_plugin_lanyu_tools",
+   "name": "澜雨工具服务",
+   "version": "1.0.34",
+   "url": "https://aka.doubaocdn.com/s/33sngpt6Mt",
+   "size": 649892,
+   "sha256": "312c7ec9585406115e05048581052aded40d2b2856ac74a4706ac5af0deb9b10",
+   "notes": "1.0.34 中文名改为「澜雨工具服务」，包内版本号与清单对齐（此前清单虚标、包内仍是 1.0.33）"
+  },
+  {
+   "id": "astrbot_plugin_lanyu_context",
+   "name": "澜雨上下文压缩",
+   "version": "1.0.4",
+   "url": "https://aka.doubaocdn.com/s/GUPTZWAuAC",
+   "size": 10095,
+   "sha256": "ea02270e5cb99516e79afeb613ecfe84523a6647a7669f324fe08bad10258151",
+   "notes": "1.0.4 中文名「澜雨上下文压缩」，版本号与包内对齐"
+  },
+  {
+   "id": "astrbot_plugin_lanyu_schedule",
+   "name": "澜雨作息表",
+   "version": "1.5.5",
+   "url": "https://aka.doubaocdn.com/s/ZpUL2TT6ih",
+   "size": 20510,
+   "sha256": "bb292035f829e1dc913cf61d0ec421fe60ea8210b28aefca3150c2967305c5aa",
+   "notes": "1.5.5 中文名统一为「澜雨作息表」，版本号与包内对齐"
+  },
+  {
+   "id": "astrbot_plugin_life_state",
+   "name": "澜雨生命状态",
+   "version": "1.0.7",
+   "url": "https://aka.doubaocdn.com/s/5TpzicVEp0",
+   "size": 30358,
+   "sha256": "f6b3cb0172aa2410ab5fc558bbc57c0a958d69da7d52ac478b3db886b4196567",
+   "notes": "1.0.7 修「重载插件时出错 Is a directory, errno=21」：包内不再写目录条目（整包 0 个目录项，不会再被解压成假的 tools/ 目录），并加自愈——若插件目录里 state.json 被误建为目录，加载时自动挪成 state.json.dirbak 后重建文件；界面名澜雨生命状态"
+  },
+  {
+   "id": "astrbot_plugin_lan_sleep",
+   "name": "澜雨晚安联动",
+   "version": "1.0.7",
+   "url": "https://aka.doubaocdn.com/s/H785CNCJ5n",
+   "size": 17605,
+   "sha256": "db3545ecc42a387601b53152d7f7348f69bbe8127048a009a916954986a7cae8",
+   "notes": "1.0.7 修「更新时 Cannot create file … /tools/ errno=21」：包内 0 目录条目、不再带 tools/ 开发目录，App 解压器不会再把这个目录条目当文件建；功能与 1.0.6 完全一致",
+   "required": false
+  },
+  {
+   "id": "astrbot_plugin_lanyu_info",
+   "name": "澜雨信息窗",
+   "version": "1.1.1",
+   "url": "https://aka.doubaocdn.com/s/F0t2UkhzEk",
+   "size": 9497,
+   "sha256": "759754a113ea6b93de3b2d0279974cde3567f31f8c35ccd0fa38c10f632690ca",
+   "notes": "1.1.1 中文名改为「澜雨信息窗」（此前一直是「澜宝的信息窗」且版本仍是 1.1.0，导致 App 反复提示更新）"
+  },
+  {
+   "id": "astrbot_plugin_feiyu_lanzhi",
+   "name": "澜雨绘图",
+   "version": "1.1.1",
+   "url": "https://aka.doubaocdn.com/s/xgZdN76eSj",
+   "size": 9328,
+   "sha256": "1c2e3e26ed88672c6fd3459c9dca678937d7aaf5b2849280b37c5f8737261cc1",
+   "notes": "1.1.1 中文名改为「澜雨绘图」，去掉版本号里的 v 前缀"
+  },
+  {
+   "id": "astrbot_plugin_sticker_book",
+   "name": "澜雨表情簿",
+   "version": "1.1.11",
+   "url": "https://aka.doubaocdn.com/s/2YEh8xDP66",
+   "size": 46376,
+   "sha256": "f04eb47d3994dd92311f4f0e5bcd25e1267e5061d01fde948d6e3bd38f0c6894",
+   "notes": "1.1.11 中文名改为「澜雨表情簿」，版本号与包内对齐"
+  },
+  {
+   "id": "astrbot_plugin_qwen_tts",
+   "name": "澜雨语音合成",
+   "version": "1.9.4",
+   "url": "https://aka.doubaocdn.com/s/JsLmphGU7F",
+   "size": 43683,
+   "sha256": "b25a1e62b48df648dd537d688c1c06a0bec8f9ae616f85bb324e61ebd6a4f60e",
+   "notes": "1.9.4 中文名改为「澜雨语音合成」，版本号与包内对齐"
+  },
+  {
+   "id": "astrbot_plugin_songloft_bridge",
+   "name": "澜雨音乐桥",
+   "version": "1.6.13",
+   "url": "https://aka.doubaocdn.com/s/WV7fKqoN9B",
+   "size": 119971,
+   "sha256": "ed26bca382c04fe40db83980f5bb1ead2e219db736b6fd37a947daecffc45d47",
+   "notes": "1.6.13 修曲库页：标题改「澜雨音乐桥」、版本号不再写死 v1.6.8 而是读插件的真实版本；Web API 同时按旧名与新目录名注册（解决「加载失败：未找到该路由」）"
+  },
+  {
+   "id": "astrbot_plugin_lanyu_music_plus",
+   "name": "澜雨音乐桥·增强版",
+   "version": "1.7.3",
+   "url": "https://aka.doubaocdn.com/s/SHrDdgztNO",
+   "size": 2361329,
+   "sha256": "1e10f33dc5392a94c803e2c3f21764adc834ca35323ceb43859a89505035b280",
+   "notes": "1.7.3 修曲库页「未找到该路由」：增强版目录名(astrbot_plugin_lanyu_music_plus)与 PLUGIN_NAME 不同，原来只注册旧前缀；现在两个前缀都注册，WebUI 插件页也能正常调接口；版本徽标改为动态"
+  },
+  {
+   "id": "astrbot_plugin_memory_vault",
+   "name": "澜雨记忆库",
+   "version": "0.8.3",
+   "url": "https://aka.doubaocdn.com/s/exNq3KFK1l",
+   "size": 87462,
+   "sha256": "945dabe43a18573bc5ff68aa88fb529245747b1f509f8b313349bad64439fe81",
+   "notes": "0.8.3 修 on_llm_response 钩子写成同步函数导致的每轮 AssertionError 红字（`assert inspect.iscoroutinefunction`）"
   }
+ ],
+ "app": {
+  "versionCode": 141,
+  "versionName": "0.1.0-lanyu141",
+  "url": "https://aka.doubaocdn.com/s/05GARDYPOI",
+  "size": 109835590,
+  "sha256": "64350d8fdeb50e133f1f1d1856798acddd5bd54d68bd2b2a3922caeea597c2d3",
+  "notes": "v141：聊天页「我的」表情改成直接读插件表情库（data/emojis），和表情管理页同一份数据、无 40 张上限；4 列 1:1 方块、contain 完整显示，点一下直接发送，长按进表情管理。"
+ }
 }
