@@ -1,11 +1,11 @@
 {
   "plugin": "astrbot_plugin_lanyu_tools",
-  "version": "1.0.35",
-  "url": "https://aka.doubaocdn.com/s/zugs6OYPdj",
-  "size": 628010,
-  "sha256": "24ba974cae7186000bdba361bee7b0a634572d61176a8ac4f0aeea7b6de95f68",
+  "version": "1.0.36",
+  "url": "https://aka.doubaocdn.com/s/3DseFf8s8Z",
+  "size": 628028,
+  "sha256": "b80edd621139f8ca39b861a88a0d3cd3ae75c584065fc44bb981307989cc10ae",
   "layout": "flat",
-  "note": "1.0.35 去掉插件自己的换头像能力（删口令/链接两个 filter 拦截、删 POST /admin/avatar 与挑图写头像，不再碰 bot_profile）；新增 llm_tool「search_avatar_images」只搜图存相册，换头像改由 self_app 的 change_avatar 执行；每日自动改为「搜图+递话给 self_app」，换不换由她决定",
+  "note": "1.0.36 修 llm_tool 参数类型：n 由 int 改成 string，避免 AstrBot 注册时报「不支持的参数类型: integer」整插件加载失败；沿用 1.0.35 去掉换头像能力、只搜图存相册、换头像交给 self_app 的改动",
   "plugin_detail": {
     "version": "1.8.225",
     "url": "https://aka.doubaocdn.com/s/SO53HLqTzq",
@@ -27,11 +27,11 @@
     {
       "id": "astrbot_plugin_lanyu_tools",
       "name": "澜雨工具服务",
-      "version": "1.0.35",
-      "url": "https://aka.doubaocdn.com/s/zugs6OYPdj",
-      "size": 628010,
-      "sha256": "24ba974cae7186000bdba361bee7b0a634572d61176a8ac4f0aeea7b6de95f68",
-      "notes": "1.0.35 去掉插件自己的换头像能力（删口令/链接两个 filter 拦截、删 POST /admin/avatar 与挑图写头像，不再碰 bot_profile）；新增 llm_tool「search_avatar_images」只搜图存相册，换头像改由 self_app 的 change_avatar 执行；每日自动改为「搜图+递话给 self_app」，换不换由她决定"
+      "version": "1.0.36",
+      "url": "https://aka.doubaocdn.com/s/3DseFf8s8Z",
+      "size": 628028,
+      "sha256": "b80edd621139f8ca39b861a88a0d3cd3ae75c584065fc44bb981307989cc10ae",
+      "notes": "1.0.36 修 llm_tool 参数类型：n 由 int 改成 string，避免 AstrBot 注册时报「不支持的参数类型: integer」整插件加载失败；沿用 1.0.35 去掉换头像能力、只搜图存相册、换头像交给 self_app 的改动"
     },
     {
       "id": "astrbot_plugin_lanyu_context",
