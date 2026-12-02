@@ -1,11 +1,11 @@
 {
-  "plugin": "astrbot_plugin_self_app",
-  "version": "1.8.230",
-  "url": "https://aka.doubaocdn.com/s/bewujhT0WA",
-  "size": 301943,
-  "sha256": "900f0dab1c08a22ce7cd2971dfee53a7eb06486f8620639530171bd81a714225",
+  "plugin": "astrbot_plugin_lanyu_tools",
+  "version": "1.0.35",
+  "url": "https://aka.doubaocdn.com/s/zugs6OYPdj",
+  "size": 628010,
+  "sha256": "24ba974cae7186000bdba361bee7b0a634572d61176a8ac4f0aeea7b6de95f68",
   "layout": "flat",
-  "note": "1.8.230 加可验证性：启动日志打印「当前版本 vX」（一眼确认新包是否真的加载）；换头像门控每次拦下都打日志并附判定原因（问句/复述、过去式、没提头像）；被拦时给模型的提示改为「这是在问，照现状回答，别调工具」",
+  "note": "1.0.35 去掉插件自己的换头像能力（删口令/链接两个 filter 拦截、删 POST /admin/avatar 与挑图写头像，不再碰 bot_profile）；新增 llm_tool「search_avatar_images」只搜图存相册，换头像改由 self_app 的 change_avatar 执行；每日自动改为「搜图+递话给 self_app」，换不换由她决定",
   "plugin_detail": {
     "version": "1.8.225",
     "url": "https://aka.doubaocdn.com/s/SO53HLqTzq",
@@ -27,11 +27,11 @@
     {
       "id": "astrbot_plugin_lanyu_tools",
       "name": "澜雨工具服务",
-      "version": "1.0.34",
-      "url": "https://aka.doubaocdn.com/s/33sngpt6Mt",
-      "size": 649892,
-      "sha256": "312c7ec9585406115e05048581052aded40d2b2856ac74a4706ac5af0deb9b10",
-      "notes": "1.0.34 中文名改为「澜雨工具服务」，包内版本号与清单对齐（此前清单虚标、包内仍是 1.0.33）"
+      "version": "1.0.35",
+      "url": "https://aka.doubaocdn.com/s/zugs6OYPdj",
+      "size": 628010,
+      "sha256": "24ba974cae7186000bdba361bee7b0a634572d61176a8ac4f0aeea7b6de95f68",
+      "notes": "1.0.35 去掉插件自己的换头像能力（删口令/链接两个 filter 拦截、删 POST /admin/avatar 与挑图写头像，不再碰 bot_profile）；新增 llm_tool「search_avatar_images」只搜图存相册，换头像改由 self_app 的 change_avatar 执行；每日自动改为「搜图+递话给 self_app」，换不换由她决定"
     },
     {
       "id": "astrbot_plugin_lanyu_context",
