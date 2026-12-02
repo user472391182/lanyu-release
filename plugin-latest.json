@@ -126,11 +126,11 @@
     }
   ],
   "app": {
-    "versionCode": 135,
-    "versionName": "0.1.0-lanyu135",
-    "url": "https://aka.doubaocdn.com/s/ZRzO5ip3FV",
-    "size": 109839954,
-    "sha256": "5b2d5b055b32246cb99a64e285eae6eeda8f5d113bc0ca799f567d487bc24ab0",
-    "notes": "v135：修 V4 卡死——proot 里 /dev/tcp 连死端口可能挂住，导致守护循环停住不写日志不拉起。V5 判活改为「pid + comm=python + cmdline含main.py」为主，端口探测降为兜底且套 timeout 1 秒；主循环加 5 分钟心跳日志；脚本时间统一 Asia/Shanghai；开守护前先 kill 掉卡死的旧守护再 setsid 启动。"
+    "versionCode": 136,
+    "versionName": "0.1.0-lanyu136",
+    "url": "https://aka.doubaocdn.com/s/5dQBY5TbDL",
+    "size": 109836190,
+    "sha256": "8dd977725a6963d10b2c78628e2c0d29ddc16262d74075bf10a9bd87e268b0f8",
+    "notes": "v136：守护搬进 App 自己（不再依赖外部 shell 看门狗，MIUI 杀脚本后不会静默失效）。开关打开后 App 每 20 秒探一次端口，掉线自动拉起（150 秒冷却防双开）；开机/重开 App 自动续上；长按开关看守护记录；用户主动点「停止」时守护一并关闭，不会被偷偷拉回来。"
   }
 }
