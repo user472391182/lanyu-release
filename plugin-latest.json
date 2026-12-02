@@ -1,11 +1,11 @@
 {
-  "plugin": "astrbot_plugin_lanyu_tools",
-  "version": "1.0.36",
-  "url": "https://aka.doubaocdn.com/s/3DseFf8s8Z",
-  "size": 628028,
-  "sha256": "b80edd621139f8ca39b861a88a0d3cd3ae75c584065fc44bb981307989cc10ae",
+  "plugin": "astrbot_plugin_lanyu_backup",
+  "version": "1.0.5",
+  "url": "https://aka.doubaocdn.com/s/yyomezpU2r",
+  "size": 10521,
+  "sha256": "319d10c2485c58a3eb419b5218666dee5aa9afb3f3fe5505ed37caf633d994c7",
   "layout": "flat",
-  "note": "1.0.36 修 llm_tool 参数类型：n 由 int 改成 string，避免 AstrBot 注册时报「不支持的参数类型: integer」整插件加载失败；沿用 1.0.35 去掉换头像能力、只搜图存相册、换头像交给 self_app 的改动",
+  "note": "1.0.5 新增「只保留最新一份」开关（默认打开）：新包上传成功后才删云端旧包，坚果云里始终只剩最新完整包；关掉则回到按份数保留",
   "plugin_detail": {
     "version": "1.8.225",
     "url": "https://aka.doubaocdn.com/s/SO53HLqTzq",
@@ -132,6 +132,15 @@
       "size": 87462,
       "sha256": "945dabe43a18573bc5ff68aa88fb529245747b1f509f8b313349bad64439fe81",
       "notes": "0.8.3 修 on_llm_response 钩子写成同步函数导致的每轮 AssertionError 红字（`assert inspect.iscoroutinefunction`）"
+    },
+    {
+      "id": "astrbot_plugin_lanyu_backup",
+      "name": "澜雨定时备份",
+      "version": "1.0.5",
+      "url": "https://aka.doubaocdn.com/s/yyomezpU2r",
+      "size": 10521,
+      "sha256": "319d10c2485c58a3eb419b5218666dee5aa9afb3f3fe5505ed37caf633d994c7",
+      "notes": "1.0.5 新增「只保留最新一份」开关（默认打开）：新包上传成功后才删云端旧包，坚果云里始终只剩最新完整包；关掉则回到按份数保留"
     }
   ],
   "app": {
