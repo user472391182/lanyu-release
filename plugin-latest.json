@@ -1,11 +1,11 @@
 {
-  "plugin": "astrbot_plugin_lanyu_backup",
-  "version": "1.0.5",
-  "url": "https://aka.doubaocdn.com/s/yyomezpU2r",
-  "size": 10521,
-  "sha256": "319d10c2485c58a3eb419b5218666dee5aa9afb3f3fe5505ed37caf633d994c7",
+  "plugin": "astrbot_plugin_self_app",
+  "version": "1.8.231",
+  "url": "https://aka.doubaocdn.com/s/c30o2ayoO2",
+  "size": 302872,
+  "sha256": "4a9298b349bff8ed791eeabb76cb3ea15f88f6d2be442e7c24f55eb9a796343b",
   "layout": "flat",
-  "note": "1.0.5 新增「只保留最新一份」开关（默认打开）：新包上传成功后才删云端旧包，坚果云里始终只剩最新完整包；关掉则回到按份数保留",
+  "note": "仅改署名：作者「义父的插件工坊」统一改为「减减」，功能与配置零改动",
   "plugin_detail": {
     "version": "1.8.225",
     "url": "https://aka.doubaocdn.com/s/SO53HLqTzq",
@@ -17,130 +17,130 @@
     {
       "id": "astrbot_plugin_self_app",
       "name": "澜雨直连",
-      "version": "1.8.230",
-      "url": "https://aka.doubaocdn.com/s/bewujhT0WA",
-      "size": 301943,
-      "sha256": "900f0dab1c08a22ce7cd2971dfee53a7eb06486f8620639530171bd81a714225",
+      "version": "1.8.231",
+      "url": "https://aka.doubaocdn.com/s/c30o2ayoO2",
+      "size": 302872,
+      "sha256": "4a9298b349bff8ed791eeabb76cb3ea15f88f6d2be442e7c24f55eb9a796343b",
       "required": true,
-      "notes": "1.8.230 加可验证性：启动日志打印「当前版本 vX」（一眼确认新包是否真的加载）；换头像门控每次拦下都打日志并附判定原因（问句/复述、过去式、没提头像）；被拦时给模型的提示改为「这是在问，照现状回答，别调工具」"
+      "notes": "仅改署名：作者「义父的插件工坊」统一改为「减减」，功能与配置零改动"
     },
     {
       "id": "astrbot_plugin_lanyu_tools",
       "name": "澜雨工具服务",
-      "version": "1.0.36",
-      "url": "https://aka.doubaocdn.com/s/3DseFf8s8Z",
-      "size": 628028,
-      "sha256": "b80edd621139f8ca39b861a88a0d3cd3ae75c584065fc44bb981307989cc10ae",
-      "notes": "1.0.36 修 llm_tool 参数类型：n 由 int 改成 string，避免 AstrBot 注册时报「不支持的参数类型: integer」整插件加载失败；沿用 1.0.35 去掉换头像能力、只搜图存相册、换头像交给 self_app 的改动"
+      "version": "1.0.37",
+      "url": "https://aka.doubaocdn.com/s/Hihtv6yOE9",
+      "size": 628730,
+      "sha256": "f6f95a8a77dd8f2e775efd16a7e282ba041d01940c73097a2598d568f94cb6c1",
+      "notes": "仅改署名：作者「义父的插件工坊」统一改为「减减」，功能与配置零改动"
     },
     {
       "id": "astrbot_plugin_lanyu_context",
       "name": "澜雨上下文压缩",
-      "version": "1.0.4",
-      "url": "https://aka.doubaocdn.com/s/GUPTZWAuAC",
-      "size": 10095,
-      "sha256": "ea02270e5cb99516e79afeb613ecfe84523a6647a7669f324fe08bad10258151",
-      "notes": "1.0.4 中文名「澜雨上下文压缩」，版本号与包内对齐"
+      "version": "1.0.5",
+      "url": "https://aka.doubaocdn.com/s/VM9Qqr57bm",
+      "size": 10203,
+      "sha256": "bb73292b2f15203dc8bfd007282ef2d367b0589bcc0cb926cce09afd6b9aaac4",
+      "notes": "仅改署名：作者「义父的插件工坊」统一改为「减减」，功能与配置零改动"
     },
     {
       "id": "astrbot_plugin_lanyu_schedule",
       "name": "澜雨作息表",
-      "version": "1.5.6",
-      "url": "https://aka.doubaocdn.com/s/3zg1HPOtk4",
-      "size": 20357,
-      "sha256": "6da71cd6f65aae88c612c6fa23b4b2de9a1a06aec505672ed12a2ee9314c40a2",
-      "notes": "1.5.6 彻底取消「过点自动判错过」，做没做由她自己记；检查点改 8/11/14/17/20/23 点，23 点那次提醒排明天的作息表"
+      "version": "1.5.7",
+      "url": "https://aka.doubaocdn.com/s/ujw2IzTarc",
+      "size": 20775,
+      "sha256": "70b3afa2fa3d69e6f25b6c05c8460ff48034d851dea6fe8c3930eabef5167568",
+      "notes": "仅改署名：作者「义父的插件工坊」统一改为「减减」，功能与配置零改动"
     },
     {
       "id": "astrbot_plugin_life_state",
       "name": "澜雨生命状态",
-      "version": "1.0.7",
-      "url": "https://aka.doubaocdn.com/s/5TpzicVEp0",
-      "size": 30358,
-      "sha256": "f6b3cb0172aa2410ab5fc558bbc57c0a958d69da7d52ac478b3db886b4196567",
-      "notes": "1.0.7 修「重载插件时出错 Is a directory, errno=21」：包内不再写目录条目（整包 0 个目录项，不会再被解压成假的 tools/ 目录），并加自愈——若插件目录里 state.json 被误建为目录，加载时自动挪成 state.json.dirbak 后重建文件；界面名澜雨生命状态"
+      "version": "1.0.8",
+      "url": "https://aka.doubaocdn.com/s/SYAPTkciOU",
+      "size": 30557,
+      "sha256": "f3bbbcff3625cef7768f0da4bf67f653897bbf1dc26019933fcf0540c8905b77",
+      "notes": "仅改署名：作者「义父的插件工坊」统一改为「减减」，功能与配置零改动"
     },
     {
       "id": "astrbot_plugin_lan_sleep",
       "name": "澜雨晚安联动",
-      "version": "1.0.7",
-      "url": "https://aka.doubaocdn.com/s/H785CNCJ5n",
-      "size": 17605,
-      "sha256": "db3545ecc42a387601b53152d7f7348f69bbe8127048a009a916954986a7cae8",
-      "notes": "1.0.7 修「更新时 Cannot create file … /tools/ errno=21」：包内 0 目录条目、不再带 tools/ 开发目录，App 解压器不会再把这个目录条目当文件建；功能与 1.0.6 完全一致",
+      "version": "1.0.8",
+      "url": "https://aka.doubaocdn.com/s/AlHhcYTfvM",
+      "size": 25829,
+      "sha256": "606d67b953024ec7f493b9242d7f83fd1990a94877bf10515d8377b63de5b716",
+      "notes": "仅改署名：作者「义父的插件工坊」统一改为「减减」，功能与配置零改动",
       "required": false
     },
     {
       "id": "astrbot_plugin_lanyu_info",
       "name": "澜雨信息窗",
-      "version": "1.1.1",
-      "url": "https://aka.doubaocdn.com/s/F0t2UkhzEk",
-      "size": 9497,
-      "sha256": "759754a113ea6b93de3b2d0279974cde3567f31f8c35ccd0fa38c10f632690ca",
-      "notes": "1.1.1 中文名改为「澜雨信息窗」（此前一直是「澜宝的信息窗」且版本仍是 1.1.0，导致 App 反复提示更新）"
+      "version": "1.1.2",
+      "url": "https://aka.doubaocdn.com/s/ehfvzR3zn2",
+      "size": 9560,
+      "sha256": "111ed5a7efe958babdfe65b134a33efa4d541e872cc1fb953383152becaa2d1b",
+      "notes": "仅改署名：作者「义父的插件工坊」统一改为「减减」，功能与配置零改动"
     },
     {
       "id": "astrbot_plugin_feiyu_lanzhi",
       "name": "澜雨绘图",
-      "version": "1.1.1",
-      "url": "https://aka.doubaocdn.com/s/xgZdN76eSj",
-      "size": 9328,
-      "sha256": "1c2e3e26ed88672c6fd3459c9dca678937d7aaf5b2849280b37c5f8737261cc1",
-      "notes": "1.1.1 中文名改为「澜雨绘图」，去掉版本号里的 v 前缀"
+      "version": "1.1.2",
+      "url": "https://aka.doubaocdn.com/s/focPUA29Q4",
+      "size": 9415,
+      "sha256": "238c3a5356fe505b8a54d98d1579328bedb4c2f88acb52692b0fb5b39d1c6363",
+      "notes": "仅改署名：作者「义父的插件工坊」统一改为「减减」，功能与配置零改动"
     },
     {
       "id": "astrbot_plugin_sticker_book",
       "name": "澜雨表情簿",
-      "version": "1.1.11",
-      "url": "https://aka.doubaocdn.com/s/2YEh8xDP66",
-      "size": 46376,
-      "sha256": "f04eb47d3994dd92311f4f0e5bcd25e1267e5061d01fde948d6e3bd38f0c6894",
-      "notes": "1.1.11 中文名改为「澜雨表情簿」，版本号与包内对齐"
+      "version": "1.1.12",
+      "url": "https://aka.doubaocdn.com/s/NO0FFL9Tr5",
+      "size": 46722,
+      "sha256": "81ffc47dbce293ad5f4e058b94001857cd8560d893286ccbc2777f90437442c7",
+      "notes": "仅改署名：作者「义父的插件工坊」统一改为「减减」，功能与配置零改动"
     },
     {
       "id": "astrbot_plugin_qwen_tts",
       "name": "澜雨语音合成",
-      "version": "1.9.4",
-      "url": "https://aka.doubaocdn.com/s/JsLmphGU7F",
-      "size": 43683,
-      "sha256": "b25a1e62b48df648dd537d688c1c06a0bec8f9ae616f85bb324e61ebd6a4f60e",
-      "notes": "1.9.4 中文名改为「澜雨语音合成」，版本号与包内对齐"
+      "version": "1.9.5",
+      "url": "https://aka.doubaocdn.com/s/BiDDpP3uea",
+      "size": 43854,
+      "sha256": "759fb1901994c67758a45a68df84dcdb2f2589b908b20ab776e2e0bf2c84bc76",
+      "notes": "仅改署名：作者「义父的插件工坊」统一改为「减减」，功能与配置零改动"
     },
     {
       "id": "astrbot_plugin_songloft_bridge",
       "name": "澜雨音乐桥",
-      "version": "1.6.13",
-      "url": "https://aka.doubaocdn.com/s/WV7fKqoN9B",
-      "size": 119971,
-      "sha256": "ed26bca382c04fe40db83980f5bb1ead2e219db736b6fd37a947daecffc45d47",
-      "notes": "1.6.13 修曲库页：标题改「澜雨音乐桥」、版本号不再写死 v1.6.8 而是读插件的真实版本；Web API 同时按旧名与新目录名注册（解决「加载失败：未找到该路由」）"
+      "version": "1.6.14",
+      "url": "https://aka.doubaocdn.com/s/fQ3dytqLvU",
+      "size": 118753,
+      "sha256": "a4e30da53d56dea82baca5072422f2f2d90bfa356b02d364c9f85457ab98c941",
+      "notes": "仅改署名：作者「义父的插件工坊」统一改为「减减」，功能与配置零改动"
     },
     {
       "id": "astrbot_plugin_lanyu_music_plus",
       "name": "澜雨音乐桥·增强版",
-      "version": "1.7.8",
-      "url": "https://aka.doubaocdn.com/s/3dS4ddkqk2",
-      "size": 2342300,
-      "sha256": "b40ed0a63e2aa114f3c0ecb0d10216ebf6858216d68a76100dcff55b492037c2",
-      "notes": "1.7.8 情绪联动扩到五种：生气(anger)/委屈(cortisol+resentment)/低落(1-serotonin)/想你(loneliness,clinginess)/开心(dopamine)，各有阈值与上升沿；新增配置 mood_kinds（默认五种全开，可只留 anger）；一次只投最猛那条，事件新增 mood 字段，静默期攒着与冷却沿用"
+      "version": "1.7.9",
+      "url": "https://aka.doubaocdn.com/s/0GlDqmWOqS",
+      "size": 2385224,
+      "sha256": "c363006734a999e39ddefef0b82fd64fafe44ddf5b7bc1931f5236761a63afea",
+      "notes": "仅改署名：作者「义父的插件工坊」统一改为「减减」，功能与配置零改动"
     },
     {
       "id": "astrbot_plugin_memory_vault",
       "name": "澜雨记忆库",
-      "version": "0.8.3",
-      "url": "https://aka.doubaocdn.com/s/exNq3KFK1l",
-      "size": 87462,
-      "sha256": "945dabe43a18573bc5ff68aa88fb529245747b1f509f8b313349bad64439fe81",
-      "notes": "0.8.3 修 on_llm_response 钩子写成同步函数导致的每轮 AssertionError 红字（`assert inspect.iscoroutinefunction`）"
+      "version": "0.8.4",
+      "url": "https://aka.doubaocdn.com/s/3RK6zr4Gs3",
+      "size": 86311,
+      "sha256": "bfe968d1c5df57bb469da653a914d2375b2fbca38ab5fd4d6e2c69123495eacd",
+      "notes": "仅改署名：作者「义父的插件工坊」统一改为「减减」，功能与配置零改动"
     },
     {
       "id": "astrbot_plugin_lanyu_backup",
       "name": "澜雨定时备份",
-      "version": "1.0.5",
-      "url": "https://aka.doubaocdn.com/s/yyomezpU2r",
-      "size": 10521,
-      "sha256": "319d10c2485c58a3eb419b5218666dee5aa9afb3f3fe5505ed37caf633d994c7",
-      "notes": "1.0.5 新增「只保留最新一份」开关（默认打开）：新包上传成功后才删云端旧包，坚果云里始终只剩最新完整包；关掉则回到按份数保留"
+      "version": "1.0.6",
+      "url": "https://aka.doubaocdn.com/s/VgjTXMXoER",
+      "size": 10910,
+      "sha256": "75ad9be512ffcf9fe54f49c190f31f930562062fa44af9fd325c1be345f68083",
+      "notes": "仅改署名：作者「义父的插件工坊」统一改为「减减」，功能与配置零改动"
     }
   ],
   "app": {
