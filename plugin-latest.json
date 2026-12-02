@@ -7,22 +7,22 @@
  "layout": "flat",
  "note": "1.8.215 表情网格按图片原始比例完整显示，竖长表情不再被方形格子裁切重叠；网格上下滑动",
  "plugin_detail": {
-  "version": "1.8.223",
-  "url": "https://aka.doubaocdn.com/s/xjHqGQOtNJ",
-  "notes": "1.8.223 查重升级：sha256 文件精确判重 + 32×32 缩略图逐像素比对（差异≤0.6% 自动勾选，0.6%~5% 只标疑似），OCR 文字继续做否决项",
-  "size": 297678,
-  "sha256": "1c07fcbcd0f85be654a182d9930aba7e6bdd80502eeff8609c50fb4f60503069"
+  "version": "1.8.224",
+  "url": "https://aka.doubaocdn.com/s/ECNbkenPdP",
+  "notes": "1.8.224 安全联锁：OCR 未启用时查重只分组预览、不自动勾选任何表情；移除 onnxruntime 自动安装；修复表情占用显示 0KB",
+  "size": 297036,
+  "sha256": "681f8cf905332d8b37e38281dbb333d33a05585b71b16dc1f636e4a467672898"
  },
  "plugins": [
   {
    "id": "astrbot_plugin_self_app",
    "name": "澜雨直连",
-   "version": "1.8.223",
-   "url": "https://aka.doubaocdn.com/s/xjHqGQOtNJ",
-   "size": 297678,
-   "sha256": "1c07fcbcd0f85be654a182d9930aba7e6bdd80502eeff8609c50fb4f60503069",
+   "version": "1.8.224",
+   "url": "https://aka.doubaocdn.com/s/ECNbkenPdP",
+   "size": 297036,
+   "sha256": "681f8cf905332d8b37e38281dbb333d33a05585b71b16dc1f636e4a467672898",
    "required": true,
-   "notes": "1.8.223 查重升级：sha256 文件精确判重 + 32×32 缩略图逐像素比对（差异≤0.6% 自动勾选，0.6%~5% 只标疑似），OCR 文字继续做否决项"
+   "notes": "1.8.224 安全联锁：OCR 未启用时查重只分组预览、不自动勾选任何表情；移除 onnxruntime 自动安装；修复表情占用显示 0KB"
   },
   {
    "id": "astrbot_plugin_lanyu_tools",
