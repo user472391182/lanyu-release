@@ -1,11 +1,11 @@
 {
   "plugin": "astrbot_plugin_self_app",
-  "version": "1.8.226",
-  "url": "https://aka.doubaocdn.com/s/tl6fJ2odqK",
-  "size": 299138,
-  "sha256": "577abdc08d14664d1e6ae08ea9c6c5e50461776d1316d533e40b6451be1ad010",
+  "version": "1.8.227",
+  "url": "https://aka.doubaocdn.com/s/7HdURuL1de",
+  "size": 300105,
+  "sha256": "612abc6b8f29fccaf9eaaa55abe709eba92622ba93d898a12d9c0be7595c7794",
   "layout": "flat",
-  "note": "1.8.226 新增身体感知投递：后台每 20 秒读 music_plus 写的 lanyu_body_events.jsonl（从文件末尾起算，不重放历史），转成一条「[体内感知] 怒气值 0.86，胸口发闷…要不要开口/放歌由你定」投进她的对话流，走完整 agent pipeline（她有记忆、有全部工具）；积压多条只投最新一条",
+  "note": "1.8.227 体内感知文案给全 sl_tts（说话）/sl_play_song（放歌）/sl_set_volume（音量）三件套并说明动作会进记忆；新增出站兜底清洗 on_decorating_result，把模型误当正文吐出的内部标注（[P:11|疲倦，话短点] 这类）发送前剃掉；硬规则新增「别打标签」",
   "plugin_detail": {
     "version": "1.8.225",
     "url": "https://aka.doubaocdn.com/s/SO53HLqTzq",
@@ -17,12 +17,12 @@
     {
       "id": "astrbot_plugin_self_app",
       "name": "澜雨直连",
-      "version": "1.8.226",
-      "url": "https://aka.doubaocdn.com/s/tl6fJ2odqK",
-      "size": 299138,
-      "sha256": "577abdc08d14664d1e6ae08ea9c6c5e50461776d1316d533e40b6451be1ad010",
+      "version": "1.8.227",
+      "url": "https://aka.doubaocdn.com/s/7HdURuL1de",
+      "size": 300105,
+      "sha256": "612abc6b8f29fccaf9eaaa55abe709eba92622ba93d898a12d9c0be7595c7794",
       "required": true,
-      "notes": "1.8.226 新增身体感知投递：后台每 20 秒读 music_plus 写的 lanyu_body_events.jsonl（从文件末尾起算，不重放历史），转成一条「[体内感知] 怒气值 0.86，胸口发闷…要不要开口/放歌由你定」投进她的对话流，走完整 agent pipeline（她有记忆、有全部工具）；积压多条只投最新一条"
+      "notes": "1.8.227 体内感知文案给全 sl_tts（说话）/sl_play_song（放歌）/sl_set_volume（音量）三件套并说明动作会进记忆；新增出站兜底清洗 on_decorating_result，把模型误当正文吐出的内部标注（[P:11|疲倦，话短点] 这类）发送前剃掉；硬规则新增「别打标签」"
     },
     {
       "id": "astrbot_plugin_lanyu_tools",
@@ -118,11 +118,11 @@
     {
       "id": "astrbot_plugin_lanyu_music_plus",
       "name": "澜雨音乐桥·增强版",
-      "version": "1.7.6",
-      "url": "https://aka.doubaocdn.com/s/cY5WYXiRpm",
-      "size": 2340308,
-      "sha256": "00de5ae5dc68513ec6f4186d8b71b7aae3876564fd87e2658be158d285e1616f",
-      "notes": "1.7.6 情绪联动改「只感知、不代劳」：新增 mood_mode（默认 inform），触发时只把 anger/胸腔感受写成事件投给她，不再用独立会话调模型、不再直接打小爱 TTS、不再直接推音箱；auto 保留旧行为。修掉「音箱自己出声、她完全不知情」"
+      "version": "1.7.7",
+      "url": "https://aka.doubaocdn.com/s/WO5F8to5CU",
+      "size": 2340597,
+      "sha256": "7ee93c09cf34f743f9e4bd3e2c3c34ea734cb0567357b6127795967d54ceb500",
+      "notes": "1.7.7 sl_tts 成功后写记忆库（via=sl_tts），她自己用音箱说过的话跨对话也查得到；_music_context_active 直接认 [体内感知] 前缀，保证 sl_tts/sl_play_song/sl_set_volume 不被工具门控摘掉"
     },
     {
       "id": "astrbot_plugin_memory_vault",
