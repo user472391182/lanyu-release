@@ -109,20 +109,20 @@
     {
       "id": "astrbot_plugin_songloft_bridge",
       "name": "澜雨音乐桥",
-      "version": "1.6.10",
-      "url": "https://aka.doubaocdn.com/s/ZIUJRyzsnH",
-      "size": 118796,
-      "sha256": "152cb6a1c157318b7c6353c6e453ce0f846cbe6ec41885cae8c3f81db919dc99",
-      "notes": "纯 Python 版，不依赖 Node；1.6.10 更名「澜雨音乐桥」；含情绪联动（默认关，面板开）"
+      "version": "1.6.11",
+      "url": "https://aka.doubaocdn.com/s/KXGsw7Sszz",
+      "size": 120607,
+      "sha256": "c16851c25d9c32788d24672a818f7d3a24da728c11ab8806db1bdc2c380ecd8e",
+      "notes": "1.6.11 加硬互斥：装了「澜雨音乐桥·增强版」时本插件拒绝加载（提示里写清怎么卸）；面板选项 mutex_allow_both 可强行双开（不推荐）"
     },
     {
       "id": "astrbot_plugin_lanyu_music_plus",
       "name": "澜雨音乐桥·增强版",
-      "version": "1.7.0",
-      "url": "https://aka.doubaocdn.com/s/df9d7OIa0B",
-      "size": 2383012,
-      "sha256": "4f2247a07ea0a87b21897b30665460274fff696ea6b29cddc7091cf8083cecfa",
-      "notes": "自带澜雨音源服务（MusicFree 六源：酷我/咪咕/网易云/QQ/酷狗/汽水，已打包 node_modules，需设备上有 node）；情绪联动可按风格标签选歌。与「澜雨音乐桥」二选一，共用 data/songloft_bridge_data"
+      "version": "1.7.1",
+      "url": "https://aka.doubaocdn.com/s/mDorc8dff5",
+      "size": 2384809,
+      "sha256": "3b5b8829a025c051355c9268e00fedcade4cebdb42c7e4cbd91d9cb62f96108e",
+      "notes": "1.7.1 加硬互斥：装了「澜雨音乐桥」纯 Python 版时本插件拒绝加载；其余同 1.7.0（自带六源音源、可按风格选歌）"
     },
     {
       "id": "astrbot_plugin_memory_vault",
