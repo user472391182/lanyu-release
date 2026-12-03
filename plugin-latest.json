@@ -118,11 +118,11 @@
     {
       "id": "astrbot_plugin_lanyu_music_plus",
       "name": "澜雨音乐桥·增强版",
-      "version": "1.7.9",
-      "url": "https://aka.doubaocdn.com/s/0GlDqmWOqS",
-      "size": 2385224,
-      "sha256": "c363006734a999e39ddefef0b82fd64fafe44ddf5b7bc1931f5236761a63afea",
-      "notes": "仅改署名：作者「义父的插件工坊」统一改为「减减」，功能与配置零改动"
+      "version": "1.7.10",
+      "url": "https://aka.doubaocdn.com/s/qtyLDKVUF1",
+      "size": 2338744,
+      "sha256": "9362a05d4d12b3e083847851459293df9d152568a4fa38276ee279c3d0f52a75",
+      "notes": "新增听书源（懒人听书）：sl_search_book / sl_play_book，搜书→取章节→下 m4a→推音箱；关键词自动分流，带「有声书/听书/评书/广播剧/演播/第几集」走书、带「歌/音乐/唱/伴奏」走歌，书优先；新增 ab_enable / ab_auto_route / 三个接口地址配置"
     },
     {
       "id": "astrbot_plugin_memory_vault",
