@@ -91,10 +91,10 @@
     {
       "id": "astrbot_plugin_sticker_book",
       "name": "澜雨表情簿",
-      "version": "1.1.12",
-      "url": "https://aka.doubaocdn.com/s/xowabNRv2S",
-      "size": 45922,
-      "sha256": "7a326fa1b0e10b5afb61513e12605b7332846db5300225b0b2f8dc4b26519ccb",
+      "version": "1.1.13",
+      "url": "https://aka.doubaocdn.com/s/VUjnyPGhgY",
+      "size": 46065,
+      "sha256": "dcf309c7ac89c1327fb8907f449966863bddee88178be9ca5a2914513596231a",
       "notes": "仅改署名：作者「义父的插件工坊」统一改为「减减」，功能与配置零改动"
     },
     {
@@ -118,19 +118,19 @@
     {
       "id": "astrbot_plugin_lanyu_music_plus",
       "name": "澜雨音乐桥·增强版",
-      "version": "1.7.10",
-      "url": "https://aka.doubaocdn.com/s/qtyLDKVUF1",
-      "size": 2338744,
-      "sha256": "9362a05d4d12b3e083847851459293df9d152568a4fa38276ee279c3d0f52a75",
+      "version": "1.7.11",
+      "url": "https://aka.doubaocdn.com/s/fJhsGrbSWN",
+      "size": 2351234,
+      "sha256": "c75aeb5a35e91277113dacce10d9946fb21e93d999400901940ead620790f062",
       "notes": "新增听书源（懒人听书）：sl_search_book / sl_play_book，搜书→取章节→下 m4a→推音箱；关键词自动分流，带「有声书/听书/评书/广播剧/演播/第几集」走书、带「歌/音乐/唱/伴奏」走歌，书优先；新增 ab_enable / ab_auto_route / 三个接口地址配置"
     },
     {
       "id": "astrbot_plugin_memory_vault",
       "name": "澜雨记忆库",
-      "version": "0.8.4",
-      "url": "https://aka.doubaocdn.com/s/3RK6zr4Gs3",
-      "size": 86311,
-      "sha256": "bfe968d1c5df57bb469da653a914d2375b2fbca38ab5fd4d6e2c69123495eacd",
+      "version": "0.8.5",
+      "url": "https://aka.doubaocdn.com/s/YHVfSN9UgP",
+      "size": 86457,
+      "sha256": "3e0d4686a3c090c667e886bec1331db8b67a2f1840ff244f89695549287b26ce",
       "notes": "仅改署名：作者「义父的插件工坊」统一改为「减减」，功能与配置零改动"
     },
     {
