@@ -1,0 +1,8 @@
+{
+  "versionCode": 12,
+  "versionName": "1.7.2",
+  "url": "https://aka.doubaocdn.com/s/ALUhM9UNFg",
+  "size": 1480928,
+  "sha256": "acf52c072709bd200c6a90603d30d6d3332618e3ec1fa36663424742af3ba294",
+  "notes": "1.7.2：暂停/播放图标改成自绘矢量（不再出现黄色 emoji 色块）；音乐播放页新增下载按钮（存到 音乐/澜音）；新增在线更新，启动静默检查、设置页可手动检查"
+}
