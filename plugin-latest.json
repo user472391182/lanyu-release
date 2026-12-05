@@ -118,11 +118,11 @@
     {
       "id": "astrbot_plugin_lanyu_music_plus",
       "name": "澜雨音乐桥·增强版",
-      "version": "1.7.20",
-      "url": "https://aka.doubaocdn.com/s/Wa12N1lWrU",
-      "size": 2397090,
-      "sha256": "931edb8aae2f5d83b8eaef507203c34175eb8360bb653687cff064632bbf9115",
-      "notes": "1.7.20 手机窄屏曲库标题不再一字一行（收起歌手/大小列）；含 1.7.19 续播 + 播完就停 + 澜宝挑歌"
+      "version": "1.7.21",
+      "url": "https://aka.doubaocdn.com/s/q6nG3O58Vw",
+      "size": 2401758,
+      "sha256": "ecec64e211f29a31b8a044bdce419fbf9a240e1a09b48ed186e85e0d9e251a60",
+      "notes": "1.7.21 澜宝用自己的声音讲故事：复用澜雨语音音色合成音频推音箱，讲完收进「澜宝讲故事」歌单，推送后不回话"
     },
     {
       "id": "astrbot_plugin_memory_vault",
