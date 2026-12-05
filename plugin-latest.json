@@ -119,10 +119,10 @@
       "id": "astrbot_plugin_lanyu_music_plus",
       "name": "澜雨音乐桥·增强版",
       "version": "1.7.19",
-      "url": "https://aka.doubaocdn.com/s/xQZx2wWf9i",
-      "size": 2396715,
-      "sha256": "5951037bfe48ac68f0d393054253f816321a46f1c51e1ef4144f7b3dec5c81c3",
-      "notes": "1.7.19 点歌续播 + 播完就停开关；澜宝挑歌支持随机 N 首/指定序号"
+      "url": "https://aka.doubaocdn.com/s/dF7LpZyofD",
+      "size": 2396972,
+      "sha256": "c8ad9c1aafde2bd4e409dbc5fa3cb853b98d4ba7681e6c921b6a0c1bf78699b1",
+      "notes": "1.7.19 点歌从点击位置续播 + 曲库「播完就停」开关（记住选择）；澜宝挑歌支持随机 N 首(count)与指定序号(picks)；窄屏曲库按钮改单字不竖排"
     },
     {
       "id": "astrbot_plugin_memory_vault",
