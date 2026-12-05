@@ -118,11 +118,11 @@
     {
       "id": "astrbot_plugin_lanyu_music_plus",
       "name": "澜雨音乐桥·增强版",
-      "version": "1.7.17",
-      "url": "https://aka.doubaocdn.com/s/n6JqCa8nPU",
-      "size": 2393192,
-      "sha256": "0f142720304e88c026035f64b616463446f8d06d96bd2cd962d05fdc2a3d4c56",
-      "notes": "新增「批量加歌」：贴一段多行文本一行一首整批记进歌单，自动去序号、跳过 # 注释与重复项；歌单贴链接导入（网易云）与后台按钮修复一并包含"
+      "version": "1.7.18",
+      "url": "https://aka.doubaocdn.com/s/w8b9TN9jgE",
+      "size": 2394651,
+      "sha256": "4f5166588393d0301f2898aa662ac851cc488a943bf759b194beeb1eee131fcb",
+      "notes": "歌单支持勾选曲目：全选/单选后「选中入队」只把勾中的放进播放队列，「选中移出」批量移出（曲库文件不删）；手机窄屏自动收起序号列"
     },
     {
       "id": "astrbot_plugin_memory_vault",
