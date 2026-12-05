@@ -118,11 +118,11 @@
     {
       "id": "astrbot_plugin_lanyu_music_plus",
       "name": "澜雨音乐桥·增强版",
-      "version": "1.7.14",
-      "url": "https://aka.doubaocdn.com/s/cC7jbRbWJm",
-      "size": 2360067,
-      "sha256": "eb53933b65d8e7e96cdac5fc0e2ff90fad28acb37709cc2bda9a698ccd2ba5d4",
-      "notes": "新增听书源（懒人听书）：sl_search_book / sl_play_book，搜书→取章节→下 m4a→推音箱；关键词自动分流，带「有声书/听书/评书/广播剧/演播/第几集」走书、带「歌/音乐/唱/伴奏」走歌，书优先；新增 ab_enable / ab_auto_route / 三个接口地址配置"
+      "version": "1.7.15",
+      "url": "https://aka.doubaocdn.com/s/O0ZgSfVZ3Z",
+      "size": 2389878,
+      "sha256": "e435807cff014bde7cbd89a4b550de5681acec07771706fcfffba4c5e510302e",
+      "notes": "歌单支持贴链接导入：网易云公开歌单链接整单解析后记进本地歌单（只存索引，播放时才下载），后台「曲库-歌单」新增「贴链接导入」按钮；QQ 音乐/汽水等平台暂不支持"
     },
     {
       "id": "astrbot_plugin_memory_vault",
