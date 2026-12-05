@@ -54,11 +54,11 @@
     {
       "id": "astrbot_plugin_life_state",
       "name": "澜雨生命状态",
-      "version": "1.0.8",
-      "url": "https://aka.doubaocdn.com/s/lzMXKYVm61",
-      "size": 30101,
-      "sha256": "8ab1c097076edbb01f76162da81f3643cf48b43c2977f0fad4cdc354ac3cd9f7",
-      "notes": "仅改署名：作者「义父的插件工坊」统一改为「减减」，功能与配置零改动"
+      "version": "1.0.9",
+      "url": "https://aka.doubaocdn.com/s/UBXAdMXGfW",
+      "size": 32768,
+      "sha256": "f2c291f8d926a85b21b173ed77a04be096b1305958a642dc3852c60cd67af016",
+      "notes": "新增「心情不好不太想配合」（默认关）：愤怒/怨气/烦躁过阈值后可先顶一句再决定做不做；阈值、参与情绪、提示文案均可配；顺手清掉 README 里已废弃的 terse_reply 条目"
     },
     {
       "id": "astrbot_plugin_lan_sleep",
