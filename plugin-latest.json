@@ -118,11 +118,11 @@
     {
       "id": "astrbot_plugin_lanyu_music_plus",
       "name": "澜雨音乐桥·增强版",
-      "version": "1.7.16",
-      "url": "https://aka.doubaocdn.com/s/Use3673DdR",
-      "size": 2391412,
-      "sha256": "f4d2117910d4cde718ef2551fb8e33e92daa2ee7caab4ec1250713431b9d30a6",
-      "notes": "修后台「新建歌单 / 改名 / 贴链接导入」点了没反应：原生 prompt 在 iframe 里被静默拦掉，改用页面内自建弹层；歌单贴链接导入（网易云）已在 1.7.15 提供"
+      "version": "1.7.17",
+      "url": "https://aka.doubaocdn.com/s/n6JqCa8nPU",
+      "size": 2393192,
+      "sha256": "0f142720304e88c026035f64b616463446f8d06d96bd2cd962d05fdc2a3d4c56",
+      "notes": "新增「批量加歌」：贴一段多行文本一行一首整批记进歌单，自动去序号、跳过 # 注释与重复项；歌单贴链接导入（网易云）与后台按钮修复一并包含"
     },
     {
       "id": "astrbot_plugin_memory_vault",
