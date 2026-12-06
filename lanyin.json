@@ -1,8 +1,8 @@
 {
-  "versionCode": 12,
-  "versionName": "1.7.2",
-  "url": "https://aka.doubaocdn.com/s/ALUhM9UNFg",
-  "size": 1480928,
-  "sha256": "acf52c072709bd200c6a90603d30d6d3332618e3ec1fa36663424742af3ba294",
-  "notes": "1.7.2：暂停/播放图标改成自绘矢量（不再出现黄色 emoji 色块）；音乐播放页新增下载按钮（存到 音乐/澜音）；新增在线更新，启动静默检查、设置页可手动检查"
+  "versionCode": 15,
+  "versionName": "1.7.5",
+  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/user472391182/lanyu-release/main/apk/lanyin-1.7.5.apk",
+  "size": 1649359,
+  "sha256": "e7cc7353d6aee8e9ec22cde848b68fffd32f91a37b4332337cd3fcd5b3d38251",
+  "notes": "1.7.5：投屏改前台服务，切后台/锁屏不再断流；新增投屏控制页（自动进入，可遥控电视播放暂停、拖进度、调音量）；修 1.7.4 在部分盒子上搜不到设备的问题，加手动输入 IP"
 }
