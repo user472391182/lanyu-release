@@ -54,11 +54,11 @@
     {
       "id": "astrbot_plugin_life_state",
       "name": "澜雨生命状态",
-      "version": "1.1.1",
-      "url": "https://aka.doubaocdn.com/s/EUKzOH2mUS",
-      "size": 36659,
-      "sha256": "810bbfda830c624c790f5992724e2ba463ecaa011a3bfc138c5836d9d1afd9ee",
-      "notes": "1.1.1 亲密度等级机制：等级=1+亲密度÷每级经验（可配），称号初识→熟悉→亲近→依赖→亲密→羁绊→挚爱；新增管理员指令 /set_birth 改在一起起点（陪伴天数重算）、/add_exp 直接增减亲密度；摸头/喂食/喂水奖励、每日上限、每级经验均可面板配置"
+      "version": "1.1.2",
+      "url": "https://aka.doubaocdn.com/s/ow42kszRL6",
+      "size": 37264,
+      "sha256": "c75b97617fc820c6b1125c5bd882c86deed2e7179c1e2b64a16a606c126bf4b8",
+      "notes": "1.1.2 面板新增「在一起起始日期」选择框，仅首次生效一次（写入后锁定，之后保存配置不覆盖）；保留 1.1.1 亲密度等级机制、/set_birth 改起点、/add_exp 增减亲密度，摸头/喂食/喂水奖励、每日上限、每级经验均可面板配置"
     },
     {
       "id": "astrbot_plugin_lan_sleep",
