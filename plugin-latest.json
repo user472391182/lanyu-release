@@ -54,11 +54,11 @@
     {
       "id": "astrbot_plugin_life_state",
       "name": "澜雨生命状态",
-      "version": "1.1.0",
-      "url": "https://aka.doubaocdn.com/s/hebnmj4fm3",
-      "size": 34768,
-      "sha256": "1b519f93edec85301b0a6af4cf06e4063e613975718f415d948551ce0365a398",
-      "notes": "1.1.0 新增亲密度与相伴天数（摸头+2/喂食+3/喂水+1，每日上限 40，等级=1+亲密度//50）；新增面板互动动作与状态快照 lanbao_ui.json，供澜雨 App「澜宝状态」页读取"
+      "version": "1.1.1",
+      "url": "https://aka.doubaocdn.com/s/EUKzOH2mUS",
+      "size": 36659,
+      "sha256": "810bbfda830c624c790f5992724e2ba463ecaa011a3bfc138c5836d9d1afd9ee",
+      "notes": "1.1.1 亲密度等级机制：等级=1+亲密度÷每级经验（可配），称号初识→熟悉→亲近→依赖→亲密→羁绊→挚爱；新增管理员指令 /set_birth 改在一起起点（陪伴天数重算）、/add_exp 直接增减亲密度；摸头/喂食/喂水奖励、每日上限、每级经验均可面板配置"
     },
     {
       "id": "astrbot_plugin_lan_sleep",
