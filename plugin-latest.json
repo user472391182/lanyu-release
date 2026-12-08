@@ -45,11 +45,11 @@
     {
       "id": "astrbot_plugin_lanyu_schedule",
       "name": "澜雨作息表",
-      "version": "1.5.7",
-      "url": "https://aka.doubaocdn.com/s/mUfvsEhwsb",
-      "size": 20355,
-      "sha256": "9c8c131fdb289d7a3f85c0cd2480631eb3f676855968780f67a289e657473326",
-      "notes": "仅改署名：作者「义父的插件工坊」统一改为「减减」，功能与配置零改动"
+      "version": "1.5.8",
+      "url": "https://aka.doubaocdn.com/s/Iw4ExI5Dnf",
+      "size": 21387,
+      "sha256": "b8ab1a5993a41fc563024f2a89c15111fb947ba003d99d87f3aff8a330a96350",
+      "notes": "1.5.8 方案C：作息表不再干预日常聊天——默认不把当前作息阶段注入对话、不再拦截改写模型回复（不再生成「还差X分钟」固定句）；后台记账、定点检查、到点催办照常保留。新增 inject_chat_state、block_premature_reply 面板开关，默认均关"
     },
     {
       "id": "astrbot_plugin_life_state",
