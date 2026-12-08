@@ -22,7 +22,7 @@
       "size": 307773,
       "sha256": "ec5a0d3b4f64bb765c9b7eabc4e00d053536cc9bed4e435698a8cd3c50988958",
       "required": true,
-      "notes": "仅改署名：作者「义父的插件工坊」统一改为「减减」，功能与配置零改动"
+      "notes": "1.8.236 新增「澜宝状态」页后端：GET /api/lanbao/state 读生命状态插件快照、POST /api/lanbao/act 投递摸头/喂食/喂水/哄睡/唤醒（需 life_state 1.1.0）"
     },
     {
       "id": "astrbot_plugin_lanyu_tools",
@@ -144,11 +144,11 @@
     }
   ],
   "app": {
-    "versionCode": 160,
-    "versionName": "3.1.1-lanyu160",
-    "url": "https://aka.doubaocdn.com/s/OxqJWXJlkb",
-    "size": 101502867,
-    "sha256": "e64285096170cf96aea2c5a2cfa064aff7b18b730490558ac462e7c36cb19c78",
-    "notes": "3.1.1：新增「澜宝状态」页并设为默认首页，底部导航 5 项（澜宝/主页/澜雨/WebUI/终端）；展示心情、体力、睡意、亲密度与今日互动，可摸摸头/喂食/喂水/哄睡/唤醒（需 life_state 1.1.0 与 澜雨直连 1.8.236）；立绘与动画待后续版本"
+    "versionCode": 161,
+    "versionName": "3.1.1-lanyu161",
+    "url": "https://aka.doubaocdn.com/s/4RCYAOuSUl",
+    "size": 106183865,
+    "sha256": "472f93c14d35c1cb70ebb10a370aedd59e63ae95a9547733621dbc24a5c941da",
+    "notes": "3.1.1-lanyu161：澜宝状态页接入 Q 版鲸鱼娘立绘——八种状态对应表情变体（犯困/睡着/饥饿/口渴/生气/低落/开心/元气），摸头/喂食/喂水/唤醒显示动作回应立绘，待机呼吸三帧轮播并上下轻浮动，睡觉显示 💤；需 life_state 1.1.0 与 澜雨直连 1.8.236"
   }
 }
