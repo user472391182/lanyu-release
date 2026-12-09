@@ -54,11 +54,11 @@
     {
       "id": "astrbot_plugin_life_state",
       "name": "澜雨生命状态",
-      "version": "1.1.2",
-      "url": "https://aka.doubaocdn.com/s/ow42kszRL6",
-      "size": 37264,
-      "sha256": "c75b97617fc820c6b1125c5bd882c86deed2e7179c1e2b64a16a606c126bf4b8",
-      "notes": "1.1.2 面板新增「在一起起始日期」选择框，仅首次生效一次（写入后锁定，之后保存配置不覆盖）；保留 1.1.1 亲密度等级机制、/set_birth 改起点、/add_exp 增减亲密度，摸头/喂食/喂水奖励、每日上限、每级经验均可面板配置"
+      "version": "1.2.0",
+      "url": "https://aka.doubaocdn.com/s/tC90AIGSFt",
+      "size": 38306,
+      "sha256": "520d218cdfe12d8af522d50420bab8e94d91ccf36fa3af2c2bc7f250c36cb767",
+      "notes": "1.2.0 修复澜宝把「自己的状态/动作」说成对方做的（如自己抱被子却说「你接着抱你的被子吧」）：状态注入块整体从第二人称改为第一人称（我现在的状态/我感觉/我的身体/我身体的感受/我心里的感受/我今天已经吃过/我现在在哪儿/我刚被吵醒），并在块首加边界说明、块尾加硬约束——本块写的是「我」，对话里的「你」指用户；不碰记忆库。沿用 1.1.2 全部功能（出生日期、亲密度等级、/set_birth、/add_exp、面板首次日期选择框）"
     },
     {
       "id": "astrbot_plugin_lan_sleep",
