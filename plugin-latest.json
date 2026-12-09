@@ -1,11 +1,11 @@
 {
   "plugin": "astrbot_plugin_self_app",
-  "version": "1.8.236",
-  "url": "https://aka.doubaocdn.com/s/p4drSEaNSe",
-  "size": 307773,
-  "sha256": "ec5a0d3b4f64bb765c9b7eabc4e00d053536cc9bed4e435698a8cd3c50988958",
+  "version": "1.8.237",
+  "url": "https://aka.doubaocdn.com/s/B5gm7wUhPX",
+  "size": 310651,
+  "sha256": "0c58dae670b0bda9c8ae3d850a3db530ba70caeeadab0a201b0739fe9d6dac80",
   "layout": "flat",
-  "note": "1.8.236 新增「澜宝状态」页后端：GET /api/lanbao/state 读生命状态插件快照、POST /api/lanbao/act 投递摸头/喂食/喂水/哄睡/唤醒（需 life_state 1.1.0）",
+  "note": "1.8.237 新增 GET /api/lanbao/balance：桌宠右键「查余额」的静默后端，实时查 DeepSeek 余额（60 秒缓存，失败退回用量插件最后一笔快照）＋ 读 astrbot_plugin_deepseek_usage 账本给今日 token 与缓存命中率",
   "plugin_detail": {
     "version": "1.8.225",
     "url": "https://aka.doubaocdn.com/s/SO53HLqTzq",
@@ -17,12 +17,12 @@
     {
       "id": "astrbot_plugin_self_app",
       "name": "澜雨直连",
-      "version": "1.8.236",
-      "url": "https://aka.doubaocdn.com/s/p4drSEaNSe",
-      "size": 307773,
-      "sha256": "ec5a0d3b4f64bb765c9b7eabc4e00d053536cc9bed4e435698a8cd3c50988958",
+      "version": "1.8.237",
+      "url": "https://aka.doubaocdn.com/s/B5gm7wUhPX",
+      "size": 310651,
+      "sha256": "0c58dae670b0bda9c8ae3d850a3db530ba70caeeadab0a201b0739fe9d6dac80",
       "required": true,
-      "notes": "1.8.236 新增「澜宝状态」页后端：GET /api/lanbao/state 读生命状态插件快照、POST /api/lanbao/act 投递摸头/喂食/喂水/哄睡/唤醒（需 life_state 1.1.0）"
+      "notes": "1.8.237 新增 GET /api/lanbao/balance：桌宠右键「查余额」的静默后端，实时查 DeepSeek 余额（60 秒缓存，失败退回用量插件最后一笔快照）＋ 读 astrbot_plugin_deepseek_usage 账本给今日 token 与缓存命中率"
     },
     {
       "id": "astrbot_plugin_lanyu_tools",
@@ -45,20 +45,20 @@
     {
       "id": "astrbot_plugin_lanyu_schedule",
       "name": "澜雨作息表",
-      "version": "1.5.8",
-      "url": "https://aka.doubaocdn.com/s/Iw4ExI5Dnf",
-      "size": 21387,
-      "sha256": "b8ab1a5993a41fc563024f2a89c15111fb947ba003d99d87f3aff8a330a96350",
-      "notes": "1.5.8 方案C：作息表不再干预日常聊天——默认不把当前作息阶段注入对话、不再拦截改写模型回复（不再生成「还差X分钟」固定句）；后台记账、定点检查、到点催办照常保留。新增 inject_chat_state、block_premature_reply 面板开关，默认均关"
+      "version": "1.5.7",
+      "url": "https://aka.doubaocdn.com/s/mUfvsEhwsb",
+      "size": 20355,
+      "sha256": "9c8c131fdb289d7a3f85c0cd2480631eb3f676855968780f67a289e657473326",
+      "notes": "仅改署名：作者「义父的插件工坊」统一改为「减减」，功能与配置零改动"
     },
     {
       "id": "astrbot_plugin_life_state",
       "name": "澜雨生命状态",
-      "version": "1.2.0",
-      "url": "https://aka.doubaocdn.com/s/tC90AIGSFt",
-      "size": 38306,
-      "sha256": "520d218cdfe12d8af522d50420bab8e94d91ccf36fa3af2c2bc7f250c36cb767",
-      "notes": "1.2.0 修复澜宝把「自己的状态/动作」说成对方做的（如自己抱被子却说「你接着抱你的被子吧」）：状态注入块整体从第二人称改为第一人称（我现在的状态/我感觉/我的身体/我身体的感受/我心里的感受/我今天已经吃过/我现在在哪儿/我刚被吵醒），并在块首加边界说明、块尾加硬约束——本块写的是「我」，对话里的「你」指用户；不碰记忆库。沿用 1.1.2 全部功能（出生日期、亲密度等级、/set_birth、/add_exp、面板首次日期选择框）"
+      "version": "1.1.2",
+      "url": "https://aka.doubaocdn.com/s/ow42kszRL6",
+      "size": 37264,
+      "sha256": "c75b97617fc820c6b1125c5bd882c86deed2e7179c1e2b64a16a606c126bf4b8",
+      "notes": "1.1.2 面板新增「在一起起始日期」选择框，仅首次生效一次（写入后锁定，之后保存配置不覆盖）；保留 1.1.1 亲密度等级机制、/set_birth 改起点、/add_exp 增减亲密度，摸头/喂食/喂水奖励、每日上限、每级经验均可面板配置"
     },
     {
       "id": "astrbot_plugin_lan_sleep",
