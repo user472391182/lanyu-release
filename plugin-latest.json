@@ -1,28 +1,29 @@
 {
   "plugin": "astrbot_plugin_self_app",
-  "version": "1.8.237",
-  "url": "https://aka.doubaocdn.com/s/B5gm7wUhPX",
-  "size": 310651,
-  "sha256": "0c58dae670b0bda9c8ae3d850a3db530ba70caeeadab0a201b0739fe9d6dac80",
+  "version": "1.8.238",
+  "url": "https://aka.doubaocdn.com/s/y9Fa4etocG",
+  "size": 314671,
+  "sha256": "e68191a8b81a1ea76908d6e573399a4d6f0262bf3a2ed1fc1b0d5d1094da7724",
   "layout": "flat",
-  "note": "1.8.237 新增 GET /api/lanbao/balance：桌宠右键「查余额」的静默后端，实时查 DeepSeek 余额（60 秒缓存，失败退回用量插件最后一笔快照）＋ 读 astrbot_plugin_deepseek_usage 账本给今日 token 与缓存命中率",
+  "note": "1.8.238 桌宠接上聊天指令：reply 新增 act 字段（字符串或 {name,loop,ms}），后端按用户原话确定性识别（动作名直命中＋五十多条关键词规则：跳个舞/睡觉/起床/吃汤圆/小提琴/摸摸头/想想…）；只随实时回复下发，不进补拉缓存，回前台不会重演动作",
   "plugin_detail": {
-    "version": "1.8.225",
-    "url": "https://aka.doubaocdn.com/s/SO53HLqTzq",
-    "notes": "1.8.225 表情查重 OCR 改走 App 原生 ML Kit（需澜雨 App v142+）：文字一致才自动勾选；OCR 未接入时只分组预览、不自动勾选；修复占用显示 0KB",
-    "size": 297709,
-    "sha256": "000dc1f651decbb7370e1ee08981a59539a0736dbaa41ac3667e9ceb2f124729"
+    "version": "1.8.237",
+    "url": "https://aka.doubaocdn.com/s/B5gm7wUhPX",
+    "size": 310651,
+    "sha256": "0c58dae670b0bda9c8ae3d850a3db530ba70caeeadab0a201b0739fe9d6dac80",
+    "note": "1.8.237 新增 GET /api/lanbao/balance：桌宠右键「查余额」的静默后端，实时查 DeepSeek 余额（60 秒缓存，失败退回用量插件最后一笔快照）＋ 读 astrbot_plugin_deepseek_usag"
   },
   "plugins": [
     {
       "id": "astrbot_plugin_self_app",
       "name": "澜雨直连",
-      "version": "1.8.237",
-      "url": "https://aka.doubaocdn.com/s/B5gm7wUhPX",
-      "size": 310651,
-      "sha256": "0c58dae670b0bda9c8ae3d850a3db530ba70caeeadab0a201b0739fe9d6dac80",
+      "version": "1.8.238",
+      "url": "https://aka.doubaocdn.com/s/y9Fa4etocG",
+      "size": 314671,
+      "sha256": "e68191a8b81a1ea76908d6e573399a4d6f0262bf3a2ed1fc1b0d5d1094da7724",
       "required": true,
-      "notes": "1.8.237 新增 GET /api/lanbao/balance：桌宠右键「查余额」的静默后端，实时查 DeepSeek 余额（60 秒缓存，失败退回用量插件最后一笔快照）＋ 读 astrbot_plugin_deepseek_usage 账本给今日 token 与缓存命中率"
+      "notes": "1.8.237 新增 GET /api/lanbao/balance：桌宠右键「查余额」的静默后端，实时查 DeepSeek 余额（60 秒缓存，失败退回用量插件最后一笔快照）＋ 读 astrbot_plugin_deepseek_usage 账本给今日 token 与缓存命中率",
+      "note": "1.8.238 桌宠接上聊天指令：reply 新增 act 字段（字符串或 {name,loop,ms}），后端按用户原话确定性识别（动作名直命中＋五十多条关键词规则：跳个舞/睡觉/起床/吃汤圆/小提琴/摸摸头/想想…）；只随实时回复下发，不进补拉缓存，回前台不会重演动作"
     },
     {
       "id": "astrbot_plugin_lanyu_tools",
