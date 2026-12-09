@@ -17,12 +17,12 @@
     {
       "id": "astrbot_plugin_self_app",
       "name": "澜雨直连",
-      "version": "1.8.236",
-      "url": "https://aka.doubaocdn.com/s/tQ9gVsPYlZ",
-      "size": 307068,
-      "sha256": "f4c78d11ce2015a69d99f48602af43cd04bb665466c5a0e5eb1dae6abae05b0d",
+      "version": "1.8.238",
+      "url": "https://aka.doubaocdn.com/s/LIrXtEMy0U",
+      "size": 236791,
+      "sha256": "6102da85b64cb0e96f32fec835faab7ed70f3044e5ea1e66461689b408aa8199",
       "required": true,
-      "notes": "1.8.236 新增「澜宝状态」页后端：GET /api/lanbao/state 读生命状态插件快照、POST /api/lanbao/act 投递摸头/喂食/喂水/哄睡/唤醒（需 life_state 1.1.0）"
+      "notes": "1.8.238 彻底移除「澜宝的家」房间服务：删掉 room.py 与 room/ 静态页，以及 /room、/room/、/room/{name}、/api/home/state、/api/home/act、/api/home/item、/api/garden/state、/api/tv/opinion、/api/room/chat 共 9 条路由，包体从 307 KB 降到 237 KB。同时包含 1.8.237 的 /api/lanbao/balance（桌宠查余额）与桌宠动作指令 reply.act 字段"
     },
     {
       "id": "astrbot_plugin_lanyu_tools",
@@ -144,11 +144,11 @@
     }
   ],
   "app": {
-    "versionCode": 161,
-    "versionName": "3.1.1-lanyu161",
-    "url": "https://aka.doubaocdn.com/s/4RCYAOuSUl",
-    "size": 106183865,
-    "sha256": "472f93c14d35c1cb70ebb10a370aedd59e63ae95a9547733621dbc24a5c941da",
-    "notes": "3.1.1-lanyu161：澜宝状态页接入 Q 版鲸鱼娘立绘——八种状态对应表情变体（犯困/睡着/饥饿/口渴/生气/低落/开心/元气），摸头/喂食/喂水/唤醒显示动作回应立绘，待机呼吸三帧轮播并上下轻浮动，睡觉显示 💤；需 life_state 1.1.0 与 澜雨直连 1.8.236"
+    "versionCode": 162,
+    "versionName": "3.1.1-lanyu162",
+    "url": "https://aka.doubaocdn.com/s/wtfMmeHGVu",
+    "size": 101441219,
+    "sha256": "51db1a87945bffe37980081a96f1ac581332bc01d9311ee60093f850267ce129",
+    "notes": "3.1.1-lanyu162：删除手机端「澜宝的家」入口——聊天页顶栏、资料页右上角的房子按钮与 /lanyu_room 路由全部移除（桌面端入口此前已换成「澜宝状态」，不受影响）；顺带修好状态页 AnimationController 缺 TickerProvider 的编译错误；需配合 self_app 1.8.238（房间后端服务已删）"
   }
 }
