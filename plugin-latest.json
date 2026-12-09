@@ -1,29 +1,28 @@
 {
   "plugin": "astrbot_plugin_self_app",
-  "version": "1.8.238",
-  "url": "https://aka.doubaocdn.com/s/y9Fa4etocG",
-  "size": 314671,
-  "sha256": "e68191a8b81a1ea76908d6e573399a4d6f0262bf3a2ed1fc1b0d5d1094da7724",
+  "version": "1.8.236",
+  "url": "https://aka.doubaocdn.com/s/p4drSEaNSe",
+  "size": 307773,
+  "sha256": "ec5a0d3b4f64bb765c9b7eabc4e00d053536cc9bed4e435698a8cd3c50988958",
   "layout": "flat",
-  "note": "1.8.238 桌宠接上聊天指令：reply 新增 act 字段（字符串或 {name,loop,ms}），后端按用户原话确定性识别（动作名直命中＋五十多条关键词规则：跳个舞/睡觉/起床/吃汤圆/小提琴/摸摸头/想想…）；只随实时回复下发，不进补拉缓存，回前台不会重演动作",
+  "note": "1.8.236 新增「澜宝状态」页后端：GET /api/lanbao/state 读生命状态插件快照、POST /api/lanbao/act 投递摸头/喂食/喂水/哄睡/唤醒（需 life_state 1.1.0）",
   "plugin_detail": {
-    "version": "1.8.237",
-    "url": "https://aka.doubaocdn.com/s/B5gm7wUhPX",
-    "size": 310651,
-    "sha256": "0c58dae670b0bda9c8ae3d850a3db530ba70caeeadab0a201b0739fe9d6dac80",
-    "note": "1.8.237 新增 GET /api/lanbao/balance：桌宠右键「查余额」的静默后端，实时查 DeepSeek 余额（60 秒缓存，失败退回用量插件最后一笔快照）＋ 读 astrbot_plugin_deepseek_usag"
+    "version": "1.8.225",
+    "url": "https://aka.doubaocdn.com/s/SO53HLqTzq",
+    "notes": "1.8.225 表情查重 OCR 改走 App 原生 ML Kit（需澜雨 App v142+）：文字一致才自动勾选；OCR 未接入时只分组预览、不自动勾选；修复占用显示 0KB",
+    "size": 297709,
+    "sha256": "000dc1f651decbb7370e1ee08981a59539a0736dbaa41ac3667e9ceb2f124729"
   },
   "plugins": [
     {
       "id": "astrbot_plugin_self_app",
       "name": "澜雨直连",
-      "version": "1.8.238",
-      "url": "https://aka.doubaocdn.com/s/y9Fa4etocG",
-      "size": 314671,
-      "sha256": "e68191a8b81a1ea76908d6e573399a4d6f0262bf3a2ed1fc1b0d5d1094da7724",
+      "version": "1.8.236",
+      "url": "https://aka.doubaocdn.com/s/tQ9gVsPYlZ",
+      "size": 307068,
+      "sha256": "f4c78d11ce2015a69d99f48602af43cd04bb665466c5a0e5eb1dae6abae05b0d",
       "required": true,
-      "notes": "1.8.237 新增 GET /api/lanbao/balance：桌宠右键「查余额」的静默后端，实时查 DeepSeek 余额（60 秒缓存，失败退回用量插件最后一笔快照）＋ 读 astrbot_plugin_deepseek_usage 账本给今日 token 与缓存命中率",
-      "note": "1.8.238 桌宠接上聊天指令：reply 新增 act 字段（字符串或 {name,loop,ms}），后端按用户原话确定性识别（动作名直命中＋五十多条关键词规则：跳个舞/睡觉/起床/吃汤圆/小提琴/摸摸头/想想…）；只随实时回复下发，不进补拉缓存，回前台不会重演动作"
+      "notes": "1.8.236 新增「澜宝状态」页后端：GET /api/lanbao/state 读生命状态插件快照、POST /api/lanbao/act 投递摸头/喂食/喂水/哄睡/唤醒（需 life_state 1.1.0）"
     },
     {
       "id": "astrbot_plugin_lanyu_tools",
@@ -46,20 +45,20 @@
     {
       "id": "astrbot_plugin_lanyu_schedule",
       "name": "澜雨作息表",
-      "version": "1.5.7",
-      "url": "https://aka.doubaocdn.com/s/mUfvsEhwsb",
-      "size": 20355,
-      "sha256": "9c8c131fdb289d7a3f85c0cd2480631eb3f676855968780f67a289e657473326",
-      "notes": "仅改署名：作者「义父的插件工坊」统一改为「减减」，功能与配置零改动"
+      "version": "1.5.8",
+      "url": "https://aka.doubaocdn.com/s/B5R3KCmRKV",
+      "size": 20990,
+      "sha256": "c9aa215a723b5dc425a357a84cc8f4ccb6f813b090d6f00e83fc69235b632558",
+      "notes": "1.5.8 方案C：作息表不再干预日常聊天——默认不把当前作息阶段注入对话、不再拦截改写模型回复（不再生成「还差X分钟」固定句）；后台记账、定点检查、到点催办照常保留。新增 inject_chat_state、block_premature_reply 面板开关，默认均关"
     },
     {
       "id": "astrbot_plugin_life_state",
       "name": "澜雨生命状态",
-      "version": "1.1.2",
-      "url": "https://aka.doubaocdn.com/s/ow42kszRL6",
-      "size": 37264,
-      "sha256": "c75b97617fc820c6b1125c5bd882c86deed2e7179c1e2b64a16a606c126bf4b8",
-      "notes": "1.1.2 面板新增「在一起起始日期」选择框，仅首次生效一次（写入后锁定，之后保存配置不覆盖）；保留 1.1.1 亲密度等级机制、/set_birth 改起点、/add_exp 增减亲密度，摸头/喂食/喂水奖励、每日上限、每级经验均可面板配置"
+      "version": "1.2.1",
+      "url": "https://aka.doubaocdn.com/s/9uw7ffeCIY",
+      "size": 38544,
+      "sha256": "bb5311daeaa18f7890c08667a0d44bf00b605fe1453d9e0c8522e085d2079e63",
+      "notes": "1.2.1 修心情长期贴地：愉悦度基础分 0.12→0.32，放大多巴胺/血清素/内啡肽正项、削弱皮质醇与恐惧负项；经期由「扣固定 0.12」改为按痛经程度比例下调（第1天降35%、第5天降12%），不再一进经期就归零；新增「被陪伴」加成——今日亲密度收益最多 +0.18、最近30分钟内摸头喂食再 +0.10；加心情下限 0.08 与软上限 0.88。实测非经期静息 20%→42%，摸满 60%，激素好时 86%。沿用 1.2.0 全部功能（状态注入块第一人称、1.1.2 出生日期与亲密度等级）"
     },
     {
       "id": "astrbot_plugin_lan_sleep",
