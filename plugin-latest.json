@@ -1,15 +1,14 @@
 {
   "plugin": "astrbot_plugin_self_app",
-  "version": "1.8.249",
-  "url": "https://aka.doubaocdn.com/s/gjUpo2ZGVU",
-  "size": 243946,
-  "sha256": "ab0195477f0559f0f2a25cd7bcb4b22318c16ca80f4f53fa422cc28da12a531c",
+  "version": "1.8.250",
+  "url": "https://aka.doubaocdn.com/s/ZJeMQdwuPK",
+  "size": 244294,
+  "sha256": "0a1a800ae109611025ae4364c4b27a27bd972836488b2e10b79b7b4e39c1755b",
   "layout": "flat",
-  "note": "1.8.240 删图标一律算电脑：桌面指令不再限定 client，澜雨桌面 App（pc-chat）和手机（phone-app）说「把豆包删了」也认，任务只投给在线的电脑桌宠连接（client=pc-pet）；对象词可省，「把豆包删了／删掉豆包／把桌面上的豆包扔进回收站」都能取到 kw，只报类型不点名（那个安装包）、或删的是 App 内数据（聊天记录/消息/朋友圈/表情包）一律不动；出话前先看桌宠在不在，在线注入「指令已发出别推辞」，离线注入「直说电脑没开着」",
+  "note": "1.8.250 桌面工具的错误细节只进日志，不再贴进聊天：248 会把 desk_trash 的原始回执连同一段「调试」前缀拼到回复里，模型就照着念出来（减减看到的那条「🖊 桌面工具调试（临时）：desk_trash 没@执 {'ok': False, 'error': 'offline'}」）。现在电脑没开着时只给模型一句「电脑没开着，桌面上的东西碰不到」，诊断信息（连接表/端类型）只写日志；工具自崩也只说「出了个错」；另加出站兜底，正文里出现工具 JSON 或调试前缀会被剃掉。",
   "plugin_detail": {
-    "version": "1.8.249",
-    "url": "https://aka.doubaocdn.com/s/gjUpo2ZGVU",
-    "notes": "1.8.225 表情查重 OCR 改走 App 原生 ML Kit（需澜雨 App v142+）：文字一致才自动勾选；OCR 未接入时只分组预览、不自动勾选；修复占用显示 0KB",
+    "version": "1.8.250",
+    "url": "https://aka.doubaocdn.com/s/ZJeMQdwuPK",
     "size": 243946,
     "sha256": "ab0195477f0559f0f2a25cd7bcb4b22318c16ca80f4f53fa422cc28da12a531c"
   },
