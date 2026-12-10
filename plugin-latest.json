@@ -1,11 +1,11 @@
 {
   "plugin": "astrbot_plugin_self_app",
-  "version": "1.8.239",
-  "url": "https://aka.doubaocdn.com/s/o2Gg4O5lQM",
-  "size": 239598,
-  "sha256": "969c96596e04b7831c6ac1676f3d18224463e7f5d13478c0340516340ee3db9d",
+  "version": "1.8.240",
+  "url": "https://aka.doubaocdn.com/s/Z3vOnlU8s1",
+  "size": 239534,
+  "sha256": "a4cd9246adb3cec8e7683eda0ab98fecb0566b5bcbcc2d8056f9a5feb2976408",
   "layout": "flat",
-  "note": "1.8.239 桌宠会听懂「删掉电脑桌面上的某个图标」：/ws 握手新增 client 参数（桌宠页面报 pc-pet，App 默认 phone-app），reply 新增 desk 字段（{op:list|trash, kw}）只在 pc-pet 通道下发，手机端结构上不可能触发（不靠二次确认，靠通道硬隔离）；识别按用户原话确定性判断：删掉桌面上的X／把桌面上的X扔进回收站／看看桌面上有什么；提到手机、App、微信、聊天记录一律不认，没动词、没对象、指代不明也都不认；同一 UID 双端聊天时按通道给模型补一句背景（电脑桌宠能动桌面、手机端动不了），同一通道半小时才注一次",
+  "note": "1.8.240 删图标一律算电脑：桌面指令不再限定 client，澜雨桌面 App（pc-chat）和手机（phone-app）说「把豆包删了」也认，任务只投给在线的电脑桌宠连接（client=pc-pet）；对象词可省，「把豆包删了／删掉豆包／把桌面上的豆包扔进回收站」都能取到 kw，只报类型不点名（那个安装包）、或删的是 App 内数据（聊天记录/消息/朋友圈/表情包）一律不动；出话前先看桌宠在不在，在线注入「指令已发出别推辞」，离线注入「直说电脑没开着」",
   "plugin_detail": {
     "version": "1.8.225",
     "url": "https://aka.doubaocdn.com/s/SO53HLqTzq",
@@ -17,12 +17,12 @@
     {
       "id": "astrbot_plugin_self_app",
       "name": "澜雨直连",
-      "version": "1.8.239",
-      "url": "https://aka.doubaocdn.com/s/o2Gg4O5lQM",
-      "size": 239598,
-      "sha256": "969c96596e04b7831c6ac1676f3d18224463e7f5d13478c0340516340ee3db9d",
+      "version": "1.8.240",
+      "url": "https://aka.doubaocdn.com/s/Z3vOnlU8s1",
+      "size": 239534,
+      "sha256": "a4cd9246adb3cec8e7683eda0ab98fecb0566b5bcbcc2d8056f9a5feb2976408",
       "required": true,
-      "notes": "1.8.239 桌宠会听懂「删掉电脑桌面上的某个图标」：/ws 握手新增 client 参数（桌宠页面报 pc-pet，App 默认 phone-app），reply 新增 desk 字段（{op:list|trash, kw}）只在 pc-pet 通道下发，手机端结构上不可能触发（不靠二次确认，靠通道硬隔离）；识别按用户原话确定性判断：删掉桌面上的X／把桌面上的X扔进回收站／看看桌面上有什么；提到手机、App、微信、聊天记录一律不认，没动词、没对象、指代不明也都不认；同一 UID 双端聊天时按通道给模型补一句背景（电脑桌宠能动桌面、手机端动不了），同一通道半小时才注一次"
+      "notes": "1.8.240 删图标一律算电脑：桌面指令不再限定 client，澜雨桌面 App（pc-chat）和手机（phone-app）说「把豆包删了」也认，任务只投给在线的电脑桌宠连接（client=pc-pet）；对象词可省，「把豆包删了／删掉豆包／把桌面上的豆包扔进回收站」都能取到 kw，只报类型不点名（那个安装包）、或删的是 App 内数据（聊天记录/消息/朋友圈/表情包）一律不动；出话前先看桌宠在不在，在线注入「指令已发出别推辞」，离线注入「直说电脑没开着」"
     },
     {
       "id": "astrbot_plugin_lanyu_tools",
