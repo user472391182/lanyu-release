@@ -144,11 +144,11 @@
   }
  ],
  "app": {
-  "versionCode": 162,
-  "versionName": "3.1.1-lanyu162",
-  "url": "https://aka.doubaocdn.com/s/wtfMmeHGVu",
-  "size": 101441219,
-  "sha256": "51db1a87945bffe37980081a96f1ac581332bc01d9311ee60093f850267ce129",
-  "notes": "3.1.1-lanyu162：删除手机端「澜宝的家」入口——聊天页顶栏、资料页右上角的房子按钮与 /lanyu_room 路由全部移除（桌面端入口此前已换成「澜宝状态」，不受影响）；顺带修好状态页 AnimationController 缺 TickerProvider 的编译错误；需配合 self_app 1.8.238（房间后端服务已删）"
+  "versionCode": 163,
+  "versionName": "3.1.1-lanyu163",
+  "url": "https://aka.doubaocdn.com/s/1PUmFKjz9h",
+  "size": 101444599,
+  "sha256": "8fa3a983d3fcfbaf219fdfc130afd791f257abb08fd7d607031485f98f8e95d2",
+  "notes": "3.1.1-lanyu163：修正包名——162 错用 chat flavor（com.lanyu.app.chat，应用名「澜雨聊天」），装上去只是多出一个应用、覆盖不了 com.lanyu.app 的 161；163 回到 normal flavor（com.lanyu.app／澜雨），同签名同包名，能原地覆盖 161。内容沿用 162：删掉手机端「澜宝的家」入口（聊天页顶栏、资料页右上角房子按钮、/lanyu_room 路由），修好状态页 AnimationController 缺 TickerProvider 的编译错误；需配合 self_app 1.8.238+"
  }
 }
