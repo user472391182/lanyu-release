@@ -1,26 +1,26 @@
 {
   "plugin": "astrbot_plugin_self_app",
-  "version": "1.8.240",
-  "url": "https://aka.doubaocdn.com/s/Z3vOnlU8s1",
-  "size": 239534,
-  "sha256": "a4cd9246adb3cec8e7683eda0ab98fecb0566b5bcbcc2d8056f9a5feb2976408",
+  "version": "1.8.241",
+  "url": "https://aka.doubaocdn.com/s/UooQAHO6pz",
+  "size": 241965,
+  "sha256": "ef7169c18771660463f008b991c2c2ebb55dd75eeedce51386b4c4442c1aa028",
   "layout": "flat",
   "note": "1.8.240 删图标一律算电脑：桌面指令不再限定 client，澜雨桌面 App（pc-chat）和手机（phone-app）说「把豆包删了」也认，任务只投给在线的电脑桌宠连接（client=pc-pet）；对象词可省，「把豆包删了／删掉豆包／把桌面上的豆包扔进回收站」都能取到 kw，只报类型不点名（那个安装包）、或删的是 App 内数据（聊天记录/消息/朋友圈/表情包）一律不动；出话前先看桌宠在不在，在线注入「指令已发出别推辞」，离线注入「直说电脑没开着」",
   "plugin_detail": {
-    "version": "1.8.225",
-    "url": "https://aka.doubaocdn.com/s/SO53HLqTzq",
+    "version": "1.8.241",
+    "url": "https://aka.doubaocdn.com/s/UooQAHO6pz",
     "notes": "1.8.225 表情查重 OCR 改走 App 原生 ML Kit（需澜雨 App v142+）：文字一致才自动勾选；OCR 未接入时只分组预览、不自动勾选；修复占用显示 0KB",
-    "size": 297709,
-    "sha256": "000dc1f651decbb7370e1ee08981a59539a0736dbaa41ac3667e9ceb2f124729"
+    "size": 241965,
+    "sha256": "ef7169c18771660463f008b991c2c2ebb55dd75eeedce51386b4c4442c1aa028"
   },
   "plugins": [
     {
       "id": "astrbot_plugin_self_app",
       "name": "澜雨直连",
-      "version": "1.8.240",
-      "url": "https://aka.doubaocdn.com/s/Z3vOnlU8s1",
-      "size": 239534,
-      "sha256": "a4cd9246adb3cec8e7683eda0ab98fecb0566b5bcbcc2d8056f9a5feb2976408",
+      "version": "1.8.241",
+      "url": "https://aka.doubaocdn.com/s/UooQAHO6pz",
+      "size": 241965,
+      "sha256": "ef7169c18771660463f008b991c2c2ebb55dd75eeedce51386b4c4442c1aa028",
       "required": true,
       "notes": "1.8.240 删图标一律算电脑：桌面指令不再限定 client，澜雨桌面 App（pc-chat）和手机（phone-app）说「把豆包删了」也认，任务只投给在线的电脑桌宠连接（client=pc-pet）；对象词可省，「把豆包删了／删掉豆包／把桌面上的豆包扔进回收站」都能取到 kw，只报类型不点名（那个安装包）、或删的是 App 内数据（聊天记录/消息/朋友圈/表情包）一律不动；出话前先看桌宠在不在，在线注入「指令已发出别推辞」，离线注入「直说电脑没开着」"
     },
