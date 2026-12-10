@@ -1,8 +1,14 @@
 {
-  "versionCode": 16,
-  "versionName": "1.7.6",
-  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/user472391182/lanyu-release/main/apk/lanyin-1.7.6.apk",
-  "size": 1658472,
-  "sha256": "5a251f25e10199dbf17518b9fa947f20a113d43e909e2ba59b8d6ff482d05eb9",
-  "notes": "1.7.6：影视源改成云端列表（内置 10 个源兜底），源挂了自动换下一个，不用再等发版；设置里可手动填接口地址、重拉列表。修的是这次创享源站挂了导致影视区全空"
+  "versionCode": 17,
+  "versionName": "1.7.7",
+  "url": "https://aka.doubaocdn.com/s/86bp60GU58",
+  "urls": [
+    "https://aka.doubaocdn.com/s/86bp60GU58",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/user472391182/lanyu-release/main/apk/lanyin-1.7.7.apk",
+    "https://cdn.jsdelivr.net/gh/user472391182/lanyu-release@main/apk/lanyin-1.7.7.apk",
+    "https://ghproxy.net/https://raw.githubusercontent.com/user472391182/lanyu-release/main/apk/lanyin-1.7.7.apk"
+  ],
+  "size": 1661817,
+  "sha256": "e61183094e933d0201aca9f4e2b1e8562171701486c74c314e76b5609001e79d",
+  "notes": "1.7.7：① 下载改成一条进度条（原来每 1% 弹一个 Toast，排队闪屏，下完还在刷）；② 每次冷启动都查更新（以前查过一次就静默 24 小时，所以你觉得没提示）；③ 下载前先给几个镜像测速，挑最快的下，断了自动换源；④ 老「金鹰/创享」线路自动迁移到可用源。"
 }
