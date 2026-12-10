@@ -1,0 +1,27 @@
+{
+  "version": 2,
+  "updated": "2026-12-10",
+  "plugins": [
+    {
+      "id": "qq",
+      "name": "QQ 音乐",
+      "desc": "原版曲库，周杰伦/华语主流最全",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/user472391182/lanyu-release/main/lanyin-music/qq.js",
+      "size": 935150
+    },
+    {
+      "id": "kuwo",
+      "name": "酷我音乐",
+      "desc": "老歌、冷门歌补位",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/user472391182/lanyu-release/main/lanyin-music/kuwo.js",
+      "size": 736142
+    },
+    {
+      "id": "kugou",
+      "name": "酷狗音乐",
+      "desc": "多音质，伴奏/翻唱较多",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/user472391182/lanyu-release/main/lanyin-music/kugou.js",
+      "size": 893348
+    }
+  ]
+}

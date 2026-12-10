@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "updated": "2026-12-10",
+  "sites": [
+    {
+      "name": "懒人听书",
+      "api": "https://fm.12311111.xyz/api/lrts/index.php",
+      "menu": "https://m.lrts.me/ajax/getBookMenu"
+    }
+  ]
+}
