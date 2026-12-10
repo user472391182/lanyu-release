@@ -143,11 +143,11 @@
     }
   ],
   "app": {
-    "versionCode": 165,
-    "versionName": "3.1.1-lanyu165",
-    "url": "https://aka.doubaocdn.com/s/TmBP9DJtHK",
-    "size": 114612705,
-    "sha256": "14b940a1b92c462f0c2dbaa27b2fb32b0ef3a30087b494f71dad79fa7c19116e",
-    "notes": "3.1.1-lanyu165：睡眠状态彻底锁死——睡着后只显示原版内置 asleep.png 神态 + 💤（带「浅睡/深睡」标签），不播任何待机动作、点她不响应，摸头/喂食/喂水/哄睡按钮禁用只留「唤醒」，醒来才恢复 dsh-pet 待机动作；修掉「睡着了还在东张西望」。需配合 life_state 1.3.0（睡意 75/85/95 分档、睡眠深度与唤醒难度）"
+    "versionCode": 168,
+    "versionName": "3.1.1-lanyu168",
+    "url": "https://aka.doubaocdn.com/s/pUD3HUiNcJ",
+    "size": 116143728,
+    "sha256": "4a8c1b8ba56d66d13bbfd013d4437fea068f0f4ccdcc1f44e32f4a59df39457c",
+    "notes": "3.1.1-lanyu168：主页「远程访问」卡片下新增滑动开关「悬浮桌宠」——打开后澜宝浮在其他应用上层（dsh-pet 原版动态立绘），单击摸头随机播一条点击回应、双击回澜雨、拖动自动贴边；首次打开会引导授予「显示在其他应用的上层」，桌面图标常驻前台服务通知里可随时收起。同时含 167 的摸头随机化，以及 166 的立绘全面统一为 dsh-pet 原版（睡着/喂食/喂水/唤醒都换成原版动画，删掉早期生成的静态图）。"
   }
 }
