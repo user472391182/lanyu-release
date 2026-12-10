@@ -1,8 +1,8 @@
 {
-  "versionCode": 15,
-  "versionName": "1.7.5",
-  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/user472391182/lanyu-release/main/apk/lanyin-1.7.5.apk",
-  "size": 1649359,
-  "sha256": "e7cc7353d6aee8e9ec22cde848b68fffd32f91a37b4332337cd3fcd5b3d38251",
-  "notes": "1.7.5：投屏改前台服务，切后台/锁屏不再断流；新增投屏控制页（自动进入，可遥控电视播放暂停、拖进度、调音量）；修 1.7.4 在部分盒子上搜不到设备的问题，加手动输入 IP"
+  "versionCode": 16,
+  "versionName": "1.7.6",
+  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/user472391182/lanyu-release/main/apk/lanyin-1.7.6.apk",
+  "size": 1658472,
+  "sha256": "5a251f25e10199dbf17518b9fa947f20a113d43e909e2ba59b8d6ff482d05eb9",
+  "notes": "1.7.6：影视源改成云端列表（内置 10 个源兜底），源挂了自动换下一个，不用再等发版；设置里可手动填接口地址、重拉列表。修的是这次创享源站挂了导致影视区全空"
 }
