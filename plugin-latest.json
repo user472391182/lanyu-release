@@ -1,154 +1,154 @@
 {
-  "plugin": "astrbot_plugin_self_app",
-  "version": "1.8.236",
-  "url": "https://aka.doubaocdn.com/s/p4drSEaNSe",
-  "size": 307773,
-  "sha256": "ec5a0d3b4f64bb765c9b7eabc4e00d053536cc9bed4e435698a8cd3c50988958",
-  "layout": "flat",
-  "note": "1.8.236 新增「澜宝状态」页后端：GET /api/lanbao/state 读生命状态插件快照、POST /api/lanbao/act 投递摸头/喂食/喂水/哄睡/唤醒（需 life_state 1.1.0）",
-  "plugin_detail": {
-    "version": "1.8.225",
-    "url": "https://aka.doubaocdn.com/s/SO53HLqTzq",
-    "notes": "1.8.225 表情查重 OCR 改走 App 原生 ML Kit（需澜雨 App v142+）：文字一致才自动勾选；OCR 未接入时只分组预览、不自动勾选；修复占用显示 0KB",
-    "size": 297709,
-    "sha256": "000dc1f651decbb7370e1ee08981a59539a0736dbaa41ac3667e9ceb2f124729"
+ "plugin": "astrbot_plugin_self_app",
+ "version": "1.8.239",
+ "url": "https://aka.doubaocdn.com/s/o2Gg4O5lQM",
+ "size": 239598,
+ "sha256": "969c96596e04b7831c6ac1676f3d18224463e7f5d13478c0340516340ee3db9d",
+ "layout": "flat",
+ "note": "1.8.239 桌宠会听懂「删掉电脑桌面上的某个图标」：/ws 握手新增 client 参数（桌宠页面报 pc-pet，App 默认 phone-app），reply 新增 desk 字段（{op:list|trash, kw}）只在 pc-pet 通道下发，手机端结构上不可能触发（不靠二次确认，靠通道硬隔离）；识别按用户原话确定性判断：删掉桌面上的X／把桌面上的X扔进回收站／看看桌面上有什么；提到手机、App、微信、聊天记录一律不认，没动词、没对象、指代不明也都不认；同一 UID 双端聊天时按通道给模型补一句背景（电脑桌宠能动桌面、手机端动不了），同一通道半小时才注一次",
+ "plugin_detail": {
+  "version": "1.8.225",
+  "url": "https://aka.doubaocdn.com/s/SO53HLqTzq",
+  "notes": "1.8.225 表情查重 OCR 改走 App 原生 ML Kit（需澜雨 App v142+）：文字一致才自动勾选；OCR 未接入时只分组预览、不自动勾选；修复占用显示 0KB",
+  "size": 297709,
+  "sha256": "000dc1f651decbb7370e1ee08981a59539a0736dbaa41ac3667e9ceb2f124729"
+ },
+ "plugins": [
+  {
+   "id": "astrbot_plugin_self_app",
+   "name": "澜雨直连",
+   "version": "1.8.239",
+   "url": "https://aka.doubaocdn.com/s/o2Gg4O5lQM",
+   "size": 239598,
+   "sha256": "969c96596e04b7831c6ac1676f3d18224463e7f5d13478c0340516340ee3db9d",
+   "required": true,
+   "notes": "1.8.239 桌宠会听懂「删掉电脑桌面上的某个图标」：/ws 握手新增 client 参数（桌宠页面报 pc-pet，App 默认 phone-app），reply 新增 desk 字段（{op:list|trash, kw}）只在 pc-pet 通道下发，手机端结构上不可能触发（不靠二次确认，靠通道硬隔离）；识别按用户原话确定性判断：删掉桌面上的X／把桌面上的X扔进回收站／看看桌面上有什么；提到手机、App、微信、聊天记录一律不认，没动词、没对象、指代不明也都不认；同一 UID 双端聊天时按通道给模型补一句背景（电脑桌宠能动桌面、手机端动不了），同一通道半小时才注一次"
   },
-  "plugins": [
-    {
-      "id": "astrbot_plugin_self_app",
-      "name": "澜雨直连",
-      "version": "1.8.238",
-      "url": "https://aka.doubaocdn.com/s/LIrXtEMy0U",
-      "size": 236791,
-      "sha256": "6102da85b64cb0e96f32fec835faab7ed70f3044e5ea1e66461689b408aa8199",
-      "required": true,
-      "notes": "1.8.238 彻底移除「澜宝的家」房间服务：删掉 room.py 与 room/ 静态页，以及 /room、/room/、/room/{name}、/api/home/state、/api/home/act、/api/home/item、/api/garden/state、/api/tv/opinion、/api/room/chat 共 9 条路由，包体从 307 KB 降到 237 KB。同时包含 1.8.237 的 /api/lanbao/balance（桌宠查余额）与桌宠动作指令 reply.act 字段"
-    },
-    {
-      "id": "astrbot_plugin_lanyu_tools",
-      "name": "澜雨工具服务",
-      "version": "1.0.37",
-      "url": "https://aka.doubaocdn.com/s/Cd0MTVSPQ4",
-      "size": 628028,
-      "sha256": "999583e9ea8257e1de0a8c12d95d4a0ad2c8bc6d9d51d5af64f32885efcb6c09",
-      "notes": "仅改署名：作者「义父的插件工坊」统一改为「减减」，功能与配置零改动"
-    },
-    {
-      "id": "astrbot_plugin_lanyu_context",
-      "name": "澜雨上下文压缩",
-      "version": "1.0.5",
-      "url": "https://aka.doubaocdn.com/s/zw4wDKZlMl",
-      "size": 9875,
-      "sha256": "a42502d9ba4aeb3584c15e837a7129a60a5a484c195256068812c35229e6608f",
-      "notes": "仅改署名：作者「义父的插件工坊」统一改为「减减」，功能与配置零改动"
-    },
-    {
-      "id": "astrbot_plugin_lanyu_schedule",
-      "name": "澜雨作息表",
-      "version": "1.5.8",
-      "url": "https://aka.doubaocdn.com/s/B5R3KCmRKV",
-      "size": 20990,
-      "sha256": "c9aa215a723b5dc425a357a84cc8f4ccb6f813b090d6f00e83fc69235b632558",
-      "notes": "1.5.8 方案C：作息表不再干预日常聊天——默认不把当前作息阶段注入对话、不再拦截改写模型回复（不再生成「还差X分钟」固定句）；后台记账、定点检查、到点催办照常保留。新增 inject_chat_state、block_premature_reply 面板开关，默认均关"
-    },
-    {
-      "id": "astrbot_plugin_life_state",
-      "name": "澜雨生命状态",
-      "version": "1.2.1",
-      "url": "https://aka.doubaocdn.com/s/9uw7ffeCIY",
-      "size": 38544,
-      "sha256": "bb5311daeaa18f7890c08667a0d44bf00b605fe1453d9e0c8522e085d2079e63",
-      "notes": "1.2.1 修心情长期贴地：愉悦度基础分 0.12→0.32，放大多巴胺/血清素/内啡肽正项、削弱皮质醇与恐惧负项；经期由「扣固定 0.12」改为按痛经程度比例下调（第1天降35%、第5天降12%），不再一进经期就归零；新增「被陪伴」加成——今日亲密度收益最多 +0.18、最近30分钟内摸头喂食再 +0.10；加心情下限 0.08 与软上限 0.88。实测非经期静息 20%→42%，摸满 60%，激素好时 86%。沿用 1.2.0 全部功能（状态注入块第一人称、1.1.2 出生日期与亲密度等级）"
-    },
-    {
-      "id": "astrbot_plugin_lan_sleep",
-      "name": "澜雨晚安联动",
-      "version": "1.0.8",
-      "url": "https://aka.doubaocdn.com/s/AlHhcYTfvM",
-      "size": 25829,
-      "sha256": "606d67b953024ec7f493b9242d7f83fd1990a94877bf10515d8377b63de5b716",
-      "notes": "仅改署名：作者「义父的插件工坊」统一改为「减减」，功能与配置零改动",
-      "required": false
-    },
-    {
-      "id": "astrbot_plugin_lanyu_info",
-      "name": "澜雨信息窗",
-      "version": "1.1.2",
-      "url": "https://aka.doubaocdn.com/s/UtjjiD6mOR",
-      "size": 9256,
-      "sha256": "b5d79149373c02d3f122a64f9e392f210390820123b53ef627f17b169500f2db",
-      "notes": "仅改署名：作者「义父的插件工坊」统一改为「减减」，功能与配置零改动"
-    },
-    {
-      "id": "astrbot_plugin_feiyu_lanzhi",
-      "name": "澜雨绘图",
-      "version": "1.1.2",
-      "url": "https://aka.doubaocdn.com/s/nCbfegeaVn",
-      "size": 9095,
-      "sha256": "c574ed09160e0efbfb529a6fac3f2f35c3a62c1f6987dc669e3ae98ad1d55af9",
-      "notes": "仅改署名：作者「义父的插件工坊」统一改为「减减」，功能与配置零改动"
-    },
-    {
-      "id": "astrbot_plugin_sticker_book",
-      "name": "澜雨表情簿",
-      "version": "1.1.13",
-      "url": "https://aka.doubaocdn.com/s/VUjnyPGhgY",
-      "size": 46065,
-      "sha256": "dcf309c7ac89c1327fb8907f449966863bddee88178be9ca5a2914513596231a",
-      "notes": "仅改署名：作者「义父的插件工坊」统一改为「减减」，功能与配置零改动"
-    },
-    {
-      "id": "astrbot_plugin_qwen_tts",
-      "name": "澜雨语音合成",
-      "version": "1.9.5",
-      "url": "https://aka.doubaocdn.com/s/cYuSUKbsUf",
-      "size": 43566,
-      "sha256": "6feb44bcc72b9e41caf750a60f12d8ae5ab0044e20848625c9fe32745d2747e6",
-      "notes": "仅改署名：作者「义父的插件工坊」统一改为「减减」，功能与配置零改动"
-    },
-    {
-      "id": "astrbot_plugin_songloft_bridge",
-      "name": "澜雨音乐桥",
-      "version": "1.6.14",
-      "url": "https://aka.doubaocdn.com/s/fQ3dytqLvU",
-      "size": 118753,
-      "sha256": "a4e30da53d56dea82baca5072422f2f2d90bfa356b02d364c9f85457ab98c941",
-      "notes": "仅改署名：作者「义父的插件工坊」统一改为「减减」，功能与配置零改动"
-    },
-    {
-      "id": "astrbot_plugin_lanyu_music_plus",
-      "name": "澜雨音乐桥·增强版",
-      "version": "1.7.21",
-      "url": "https://aka.doubaocdn.com/s/q6nG3O58Vw",
-      "size": 2401758,
-      "sha256": "ecec64e211f29a31b8a044bdce419fbf9a240e1a09b48ed186e85e0d9e251a60",
-      "notes": "1.7.21 澜宝用自己的声音讲故事：复用澜雨语音音色合成音频推音箱，讲完收进「澜宝讲故事」歌单，推送后不回话"
-    },
-    {
-      "id": "astrbot_plugin_memory_vault",
-      "name": "澜雨记忆库",
-      "version": "0.8.5",
-      "url": "https://aka.doubaocdn.com/s/YHVfSN9UgP",
-      "size": 86457,
-      "sha256": "3e0d4686a3c090c667e886bec1331db8b67a2f1840ff244f89695549287b26ce",
-      "notes": "仅改署名：作者「义父的插件工坊」统一改为「减减」，功能与配置零改动"
-    },
-    {
-      "id": "astrbot_plugin_lanyu_backup",
-      "name": "澜雨定时备份",
-      "version": "1.0.6",
-      "url": "https://aka.doubaocdn.com/s/XX1CyJYIbB",
-      "size": 10510,
-      "sha256": "8cd76eca9a9f90cf3e1683a03a27d6564923273e8d8dd23c12bbdec490b46402",
-      "notes": "仅改署名：作者「义父的插件工坊」统一改为「减减」，功能与配置零改动"
-    }
-  ],
-  "app": {
-    "versionCode": 162,
-    "versionName": "3.1.1-lanyu162",
-    "url": "https://aka.doubaocdn.com/s/wtfMmeHGVu",
-    "size": 101441219,
-    "sha256": "51db1a87945bffe37980081a96f1ac581332bc01d9311ee60093f850267ce129",
-    "notes": "3.1.1-lanyu162：删除手机端「澜宝的家」入口——聊天页顶栏、资料页右上角的房子按钮与 /lanyu_room 路由全部移除（桌面端入口此前已换成「澜宝状态」，不受影响）；顺带修好状态页 AnimationController 缺 TickerProvider 的编译错误；需配合 self_app 1.8.238（房间后端服务已删）"
+  {
+   "id": "astrbot_plugin_lanyu_tools",
+   "name": "澜雨工具服务",
+   "version": "1.0.37",
+   "url": "https://aka.doubaocdn.com/s/Cd0MTVSPQ4",
+   "size": 628028,
+   "sha256": "999583e9ea8257e1de0a8c12d95d4a0ad2c8bc6d9d51d5af64f32885efcb6c09",
+   "notes": "仅改署名：作者「义父的插件工坊」统一改为「减减」，功能与配置零改动"
+  },
+  {
+   "id": "astrbot_plugin_lanyu_context",
+   "name": "澜雨上下文压缩",
+   "version": "1.0.5",
+   "url": "https://aka.doubaocdn.com/s/zw4wDKZlMl",
+   "size": 9875,
+   "sha256": "a42502d9ba4aeb3584c15e837a7129a60a5a484c195256068812c35229e6608f",
+   "notes": "仅改署名：作者「义父的插件工坊」统一改为「减减」，功能与配置零改动"
+  },
+  {
+   "id": "astrbot_plugin_lanyu_schedule",
+   "name": "澜雨作息表",
+   "version": "1.5.8",
+   "url": "https://aka.doubaocdn.com/s/B5R3KCmRKV",
+   "size": 20990,
+   "sha256": "c9aa215a723b5dc425a357a84cc8f4ccb6f813b090d6f00e83fc69235b632558",
+   "notes": "1.5.8 方案C：作息表不再干预日常聊天——默认不把当前作息阶段注入对话、不再拦截改写模型回复（不再生成「还差X分钟」固定句）；后台记账、定点检查、到点催办照常保留。新增 inject_chat_state、block_premature_reply 面板开关，默认均关"
+  },
+  {
+   "id": "astrbot_plugin_life_state",
+   "name": "澜雨生命状态",
+   "version": "1.2.1",
+   "url": "https://aka.doubaocdn.com/s/9uw7ffeCIY",
+   "size": 38544,
+   "sha256": "bb5311daeaa18f7890c08667a0d44bf00b605fe1453d9e0c8522e085d2079e63",
+   "notes": "1.2.1 修心情长期贴地：愉悦度基础分 0.12→0.32，放大多巴胺/血清素/内啡肽正项、削弱皮质醇与恐惧负项；经期由「扣固定 0.12」改为按痛经程度比例下调（第1天降35%、第5天降12%），不再一进经期就归零；新增「被陪伴」加成——今日亲密度收益最多 +0.18、最近30分钟内摸头喂食再 +0.10；加心情下限 0.08 与软上限 0.88。实测非经期静息 20%→42%，摸满 60%，激素好时 86%。沿用 1.2.0 全部功能（状态注入块第一人称、1.1.2 出生日期与亲密度等级）"
+  },
+  {
+   "id": "astrbot_plugin_lan_sleep",
+   "name": "澜雨晚安联动",
+   "version": "1.0.8",
+   "url": "https://aka.doubaocdn.com/s/odFC3uzwHU",
+   "size": 25829,
+   "sha256": "606d67b953024ec7f493b9242d7f83fd1990a94877bf10515d8377b63de5b716",
+   "notes": "仅改署名：作者「义父的插件工坊」统一改为「减减」，功能与配置零改动",
+   "required": false
+  },
+  {
+   "id": "astrbot_plugin_lanyu_info",
+   "name": "澜雨信息窗",
+   "version": "1.1.2",
+   "url": "https://aka.doubaocdn.com/s/UtjjiD6mOR",
+   "size": 9256,
+   "sha256": "b5d79149373c02d3f122a64f9e392f210390820123b53ef627f17b169500f2db",
+   "notes": "仅改署名：作者「义父的插件工坊」统一改为「减减」，功能与配置零改动"
+  },
+  {
+   "id": "astrbot_plugin_feiyu_lanzhi",
+   "name": "澜雨绘图",
+   "version": "1.1.2",
+   "url": "https://aka.doubaocdn.com/s/nCbfegeaVn",
+   "size": 9095,
+   "sha256": "c574ed09160e0efbfb529a6fac3f2f35c3a62c1f6987dc669e3ae98ad1d55af9",
+   "notes": "仅改署名：作者「义父的插件工坊」统一改为「减减」，功能与配置零改动"
+  },
+  {
+   "id": "astrbot_plugin_sticker_book",
+   "name": "澜雨表情簿",
+   "version": "1.1.13",
+   "url": "https://aka.doubaocdn.com/s/VUjnyPGhgY",
+   "size": 46065,
+   "sha256": "dcf309c7ac89c1327fb8907f449966863bddee88178be9ca5a2914513596231a",
+   "notes": "仅改署名：作者「义父的插件工坊」统一改为「减减」，功能与配置零改动"
+  },
+  {
+   "id": "astrbot_plugin_qwen_tts",
+   "name": "澜雨语音合成",
+   "version": "1.9.5",
+   "url": "https://aka.doubaocdn.com/s/cYuSUKbsUf",
+   "size": 43566,
+   "sha256": "6feb44bcc72b9e41caf750a60f12d8ae5ab0044e20848625c9fe32745d2747e6",
+   "notes": "仅改署名：作者「义父的插件工坊」统一改为「减减」，功能与配置零改动"
+  },
+  {
+   "id": "astrbot_plugin_songloft_bridge",
+   "name": "澜雨音乐桥",
+   "version": "1.6.14",
+   "url": "https://aka.doubaocdn.com/s/JLoTr2vl5G",
+   "size": 118753,
+   "sha256": "a4e30da53d56dea82baca5072422f2f2d90bfa356b02d364c9f85457ab98c941",
+   "notes": "仅改署名：作者「义父的插件工坊」统一改为「减减」，功能与配置零改动"
+  },
+  {
+   "id": "astrbot_plugin_lanyu_music_plus",
+   "name": "澜雨音乐桥·增强版",
+   "version": "1.7.21",
+   "url": "https://aka.doubaocdn.com/s/q6nG3O58Vw",
+   "size": 2401758,
+   "sha256": "ecec64e211f29a31b8a044bdce419fbf9a240e1a09b48ed186e85e0d9e251a60",
+   "notes": "1.7.21 澜宝用自己的声音讲故事：复用澜雨语音音色合成音频推音箱，讲完收进「澜宝讲故事」歌单，推送后不回话"
+  },
+  {
+   "id": "astrbot_plugin_memory_vault",
+   "name": "澜雨记忆库",
+   "version": "0.8.5",
+   "url": "https://aka.doubaocdn.com/s/YHVfSN9UgP",
+   "size": 86457,
+   "sha256": "3e0d4686a3c090c667e886bec1331db8b67a2f1840ff244f89695549287b26ce",
+   "notes": "仅改署名：作者「义父的插件工坊」统一改为「减减」，功能与配置零改动"
+  },
+  {
+   "id": "astrbot_plugin_lanyu_backup",
+   "name": "澜雨定时备份",
+   "version": "1.0.6",
+   "url": "https://aka.doubaocdn.com/s/XX1CyJYIbB",
+   "size": 10510,
+   "sha256": "8cd76eca9a9f90cf3e1683a03a27d6564923273e8d8dd23c12bbdec490b46402",
+   "notes": "仅改署名：作者「义父的插件工坊」统一改为「减减」，功能与配置零改动"
   }
+ ],
+ "app": {
+  "versionCode": 162,
+  "versionName": "3.1.1-lanyu162",
+  "url": "https://aka.doubaocdn.com/s/wtfMmeHGVu",
+  "size": 101441219,
+  "sha256": "51db1a87945bffe37980081a96f1ac581332bc01d9311ee60093f850267ce129",
+  "notes": "3.1.1-lanyu162：删除手机端「澜宝的家」入口——聊天页顶栏、资料页右上角的房子按钮与 /lanyu_room 路由全部移除（桌面端入口此前已换成「澜宝状态」，不受影响）；顺带修好状态页 AnimationController 缺 TickerProvider 的编译错误；需配合 self_app 1.8.238（房间后端服务已删）"
+ }
 }
