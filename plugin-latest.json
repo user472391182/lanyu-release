@@ -37,9 +37,9 @@
    "id": "astrbot_plugin_lanyu_context",
    "name": "澜雨上下文压缩",
    "version": "1.0.5",
-   "url": "https://aka.doubaocdn.com/s/RqXV5nFrFV",
-   "size": 10203,
-   "sha256": "bb73292b2f15203dc8bfd007282ef2d367b0589bcc0cb926cce09afd6b9aaac4",
+   "url": "https://aka.doubaocdn.com/s/bOp3v0K7Qe",
+   "size": 9875,
+   "sha256": "ed550b314eb8371e9e82cfcadc42242e48943918edb544359b598ad3a1d6c72b",
    "notes": "仅改署名：作者「义父的插件工坊」统一改为「减减」，功能与配置零改动"
   },
   {
@@ -74,18 +74,18 @@
    "id": "astrbot_plugin_lanyu_info",
    "name": "澜雨信息窗",
    "version": "1.1.2",
-   "url": "https://aka.doubaocdn.com/s/pgb98vFvQr",
-   "size": 9560,
-   "sha256": "111ed5a7efe958babdfe65b134a33efa4d541e872cc1fb953383152becaa2d1b",
+   "url": "https://aka.doubaocdn.com/s/0WpFJTGcjk",
+   "size": 9256,
+   "sha256": "031adfe76ba61c1e34ab4ff44cea882a0fb167b068231d3fbf82c973b2c4f293",
    "notes": "仅改署名：作者「义父的插件工坊」统一改为「减减」，功能与配置零改动"
   },
   {
    "id": "astrbot_plugin_feiyu_lanzhi",
    "name": "澜雨绘图",
    "version": "1.1.2",
-   "url": "https://aka.doubaocdn.com/s/KNQ3kgjMHb",
-   "size": 9415,
-   "sha256": "238c3a5356fe505b8a54d98d1579328bedb4c2f88acb52692b0fb5b39d1c6363",
+   "url": "https://aka.doubaocdn.com/s/vuWxY1z6WV",
+   "size": 9095,
+   "sha256": "575e17159f6fb5b99ddb4bd52f9ebc8f450f76a75591663696c25637acde195f",
    "notes": "仅改署名：作者「义父的插件工坊」统一改为「减减」，功能与配置零改动"
   },
   {
@@ -101,9 +101,9 @@
    "id": "astrbot_plugin_qwen_tts",
    "name": "澜雨语音合成",
    "version": "1.9.5",
-   "url": "https://aka.doubaocdn.com/s/mi4a84UNs9",
-   "size": 43854,
-   "sha256": "759fb1901994c67758a45a68df84dcdb2f2589b908b20ab776e2e0bf2c84bc76",
+   "url": "https://aka.doubaocdn.com/s/6VDPZTnHf9",
+   "size": 43566,
+   "sha256": "f91b21dbd2b1bb46c68c4031c0d596025a9d535c75a78be9e99bedbf2c873bf6",
    "notes": "仅改署名：作者「义父的插件工坊」统一改为「减减」，功能与配置零改动"
   },
   {
@@ -137,9 +137,9 @@
    "id": "astrbot_plugin_lanyu_backup",
    "name": "澜雨定时备份",
    "version": "1.0.6",
-   "url": "https://aka.doubaocdn.com/s/CNaAhPOEdM",
-   "size": 10910,
-   "sha256": "75ad9be512ffcf9fe54f49c190f31f930562062fa44af9fd325c1be345f68083",
+   "url": "https://aka.doubaocdn.com/s/VPVzCGg53U",
+   "size": 10510,
+   "sha256": "05855d141aff5f4c1cc63a21edc6e4622ec84281bf83d1acbe0971a7ae79ef49",
    "notes": "仅改署名：作者「义父的插件工坊」统一改为「减减」，功能与配置零改动"
   }
  ],
