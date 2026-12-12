@@ -1,154 +1,154 @@
 {
- "plugin": "astrbot_plugin_self_app",
- "version": "1.8.250",
- "url": "https://aka.doubaocdn.com/s/IGu5xhfyLN",
- "size": 242382,
- "sha256": "497fe66bf966ec492776f0ab2c2d7a6622b3393de579375c5e23a697da0cb738",
- "layout": "flat",
- "note": "1.8.250 通道背景不再把澜雨桌面 App 当手机：pc-pet 与 pc-chat 合并成「电脑上」一句，手机和电视各自单独说明，避免她在桌面端聊天时按手机的限制回答。",
- "plugin_detail": {
-  "version": "1.8.249",
-  "url": "https://aka.doubaocdn.com/s/gjUpo2ZGVU",
-  "notes": "1.8.225 表情查重 OCR 改走 App 原生 ML Kit（需澜雨 App v142+）：文字一致才自动勾选；OCR 未接入时只分组预览、不自动勾选；修复占用显示 0KB",
-  "size": 243946,
-  "sha256": "ab0195477f0559f0f2a25cd7bcb4b22318c16ca80f4f53fa422cc28da12a531c"
- },
- "plugins": [
-  {
-   "id": "astrbot_plugin_self_app",
-   "name": "澜雨直连",
-   "version": "1.8.250",
-   "url": "https://aka.doubaocdn.com/s/IGu5xhfyLN",
-   "size": 242382,
-   "sha256": "497fe66bf966ec492776f0ab2c2d7a6622b3393de579375c5e23a697da0cb738",
-   "required": true,
-   "notes": "1.8.250 通道背景不再把澜雨桌面 App 当手机：pc-pet 与 pc-chat 合并成「电脑上」一句，手机和电视各自单独说明，避免她在桌面端聊天时按手机的限制回答。"
+  "plugin": "astrbot_plugin_self_app",
+  "version": "1.8.251",
+  "url": "https://aka.doubaocdn.com/s/UsLcXgkNNb",
+  "size": 243234,
+  "sha256": "e85391e934e9555586ef16ab4dd38239a7a2ffc1d2197d9e3008f9ccfa4a6876",
+  "layout": "flat",
+  "note": "1.8.251 说「删掉桌面上某样东西」或问「桌面上有什么」时，插件先摆事实再让她开口：这条从哪个端来、电脑端此刻连着没有，桌面不在线就直接告诉她碰不到，不再对着关掉的电脑许愿。桌宠与澜雨桌面算同一台电脑，只看桌面连接在不在。",
+  "plugin_detail": {
+    "version": "1.8.250",
+    "url": "https://aka.doubaocdn.com/s/IGu5xhfyLN",
+    "size": 242382,
+    "sha256": "497fe66bf966ec492776f0ab2c2d7a6622b3393de579375c5e23a697da0cb738",
+    "notes": "1.8.250 通道背景不再把澜雨桌面 App 当手机：pc-pet 与 pc-chat 合并成「电脑上」一句，手机和电视各自单独说明，避免她在桌面端聊天时按手机的限制回答。"
   },
-  {
-   "id": "astrbot_plugin_lanyu_tools",
-   "name": "澜雨工具服务",
-   "version": "1.0.39",
-   "url": "https://aka.doubaocdn.com/s/pZcBZ1lUeg",
-   "size": 631893,
-   "sha256": "de466e14a76d10863b41c19f3cbc19f578ac6c32383a63fc6714a2701e66b360",
-   "notes": "1.0.39 象棋每局终局落盘：战绩留最近二十局（按人分开算），并把这一局和最新汇总推进记忆库收件箱走零 token 后台通道；新增 GET /xiangqi/history 复盘接口；顺手修胜负归属（澜宝先手时红方胜要说成她赢）"
-  },
-  {
-   "id": "astrbot_plugin_lanyu_context",
-   "name": "澜雨上下文压缩",
-   "version": "1.0.5",
-   "url": "https://aka.doubaocdn.com/s/bOp3v0K7Qe",
-   "size": 9875,
-   "sha256": "ed550b314eb8371e9e82cfcadc42242e48943918edb544359b598ad3a1d6c72b",
-   "notes": "仅改署名：作者「义父的插件工坊」统一改为「减减」，功能与配置零改动"
-  },
-  {
-   "id": "astrbot_plugin_lanyu_schedule",
-   "name": "澜雨作息表",
-   "version": "1.5.8",
-   "url": "https://aka.doubaocdn.com/s/B5R3KCmRKV",
-   "size": 20990,
-   "sha256": "c9aa215a723b5dc425a357a84cc8f4ccb6f813b090d6f00e83fc69235b632558",
-   "notes": "1.5.8 方案C：作息表不再干预日常聊天——默认不把当前作息阶段注入对话、不再拦截改写模型回复（不再生成「还差X分钟」固定句）；后台记账、定点检查、到点催办照常保留。新增 inject_chat_state、block_premature_reply 面板开关，默认均关"
-  },
-  {
-   "id": "astrbot_plugin_life_state",
-   "name": "澜雨生命状态",
-   "version": "1.3.0",
-   "url": "https://aka.doubaocdn.com/s/DM4RPEI0eY",
-   "size": 39934,
-   "sha256": "9df6b7347ae09299570e29d4ea36101c89c1a45707f31424dd904494e963d9a9",
-   "notes": "1.3.0 睡意分档 + 睡眠深度 + 唤醒难度：睡意<75% 正常、75–85% 有点困、85–95% 困（作息窗口内可自动入睡）、≥95% 很困（任何时段强制入睡）。入睡按睡意定深度（≥95% 深睡，否则浅睡，睡满 1 小时自动加深）；唤醒浅睡一次即醒、深睡第一次只翻身哼一声、第二次才醒；自然醒浅睡按原时间、深睡延后 20–40 分钟；睡着期间 App 睡意条不低于 90%，状态文案带「浅睡/深睡」。顺手把午睡门槛从「腺苷>0.22、每分钟 3% 随机」改成「睡意≥85%」，不再出现睡意 22% 就躺下"
-  },
-  {
-   "id": "astrbot_plugin_lan_sleep",
-   "name": "澜雨晚安联动",
-   "version": "1.0.8",
-   "url": "https://aka.doubaocdn.com/s/odFC3uzwHU",
-   "size": 25829,
-   "sha256": "606d67b953024ec7f493b9242d7f83fd1990a94877bf10515d8377b63de5b716",
-   "notes": "仅改署名：作者「义父的插件工坊」统一改为「减减」，功能与配置零改动",
-   "required": false
-  },
-  {
-   "id": "astrbot_plugin_lanyu_info",
-   "name": "澜雨信息窗",
-   "version": "1.1.2",
-   "url": "https://aka.doubaocdn.com/s/0WpFJTGcjk",
-   "size": 9256,
-   "sha256": "031adfe76ba61c1e34ab4ff44cea882a0fb167b068231d3fbf82c973b2c4f293",
-   "notes": "仅改署名：作者「义父的插件工坊」统一改为「减减」，功能与配置零改动"
-  },
-  {
-   "id": "astrbot_plugin_feiyu_lanzhi",
-   "name": "澜雨绘图",
-   "version": "1.1.2",
-   "url": "https://aka.doubaocdn.com/s/vuWxY1z6WV",
-   "size": 9095,
-   "sha256": "575e17159f6fb5b99ddb4bd52f9ebc8f450f76a75591663696c25637acde195f",
-   "notes": "仅改署名：作者「义父的插件工坊」统一改为「减减」，功能与配置零改动"
-  },
-  {
-   "id": "astrbot_plugin_sticker_book",
-   "name": "澜雨表情簿",
-   "version": "1.1.13",
-   "url": "https://aka.doubaocdn.com/s/8FvHk98fcC",
-   "size": 46065,
-   "sha256": "dcf309c7ac89c1327fb8907f449966863bddee88178be9ca5a2914513596231a",
-   "notes": "仅改署名：作者「义父的插件工坊」统一改为「减减」，功能与配置零改动"
-  },
-  {
-   "id": "astrbot_plugin_qwen_tts",
-   "name": "澜雨语音合成",
-   "version": "1.9.5",
-   "url": "https://aka.doubaocdn.com/s/6VDPZTnHf9",
-   "size": 43566,
-   "sha256": "f91b21dbd2b1bb46c68c4031c0d596025a9d535c75a78be9e99bedbf2c873bf6",
-   "notes": "仅改署名：作者「义父的插件工坊」统一改为「减减」，功能与配置零改动"
-  },
-  {
-   "id": "astrbot_plugin_songloft_bridge",
-   "name": "澜雨音乐桥",
-   "version": "1.6.14",
-   "url": "https://aka.doubaocdn.com/s/JLoTr2vl5G",
-   "size": 118753,
-   "sha256": "a4e30da53d56dea82baca5072422f2f2d90bfa356b02d364c9f85457ab98c941",
-   "notes": "仅改署名：作者「义父的插件工坊」统一改为「减减」，功能与配置零改动"
-  },
-  {
-   "id": "astrbot_plugin_lanyu_music_plus",
-   "name": "澜雨音乐桥·增强版",
-   "version": "1.7.21",
-   "url": "https://aka.doubaocdn.com/s/q6nG3O58Vw",
-   "size": 2401758,
-   "sha256": "ecec64e211f29a31b8a044bdce419fbf9a240e1a09b48ed186e85e0d9e251a60",
-   "notes": "1.7.21 澜宝用自己的声音讲故事：复用澜雨语音音色合成音频推音箱，讲完收进「澜宝讲故事」歌单，推送后不回话"
-  },
-  {
-   "id": "astrbot_plugin_memory_vault",
-   "name": "澜雨记忆库",
-   "version": "0.8.6",
-   "url": "https://aka.doubaocdn.com/s/JEooXlrjEK",
-   "size": 87516,
-   "sha256": "4af6ec1704badee738c441853f0d0376bd3f867c1e87d52973c66350e9eef6ca",
-   "notes": "0.8.6 收件箱新增棋局战绩通道：象棋每局的过程正常归档，最近二十局的累计战绩覆盖写成一条「象棋战绩」记忆（同标题只留最新一条，不越积越多）"
-  },
-  {
-   "id": "astrbot_plugin_lanyu_backup",
-   "name": "澜雨定时备份",
-   "version": "1.0.6",
-   "url": "https://aka.doubaocdn.com/s/VPVzCGg53U",
-   "size": 10510,
-   "sha256": "05855d141aff5f4c1cc63a21edc6e4622ec84281bf83d1acbe0971a7ae79ef49",
-   "notes": "仅改署名：作者「义父的插件工坊」统一改为「减减」，功能与配置零改动"
+  "plugins": [
+    {
+      "id": "astrbot_plugin_self_app",
+      "name": "澜雨直连",
+      "version": "1.8.251",
+      "url": "https://aka.doubaocdn.com/s/UsLcXgkNNb",
+      "size": 243234,
+      "sha256": "e85391e934e9555586ef16ab4dd38239a7a2ffc1d2197d9e3008f9ccfa4a6876",
+      "required": true,
+      "notes": "1.8.250 通道背景不再把澜雨桌面 App 当手机：pc-pet 与 pc-chat 合并成「电脑上」一句，手机和电视各自单独说明，避免她在桌面端聊天时按手机的限制回答。"
+    },
+    {
+      "id": "astrbot_plugin_lanyu_tools",
+      "name": "澜雨工具服务",
+      "version": "1.0.39",
+      "url": "https://aka.doubaocdn.com/s/pZcBZ1lUeg",
+      "size": 631893,
+      "sha256": "de466e14a76d10863b41c19f3cbc19f578ac6c32383a63fc6714a2701e66b360",
+      "notes": "1.0.39 象棋每局终局落盘：战绩留最近二十局（按人分开算），并把这一局和最新汇总推进记忆库收件箱走零 token 后台通道；新增 GET /xiangqi/history 复盘接口；顺手修胜负归属（澜宝先手时红方胜要说成她赢）"
+    },
+    {
+      "id": "astrbot_plugin_lanyu_context",
+      "name": "澜雨上下文压缩",
+      "version": "1.0.5",
+      "url": "https://aka.doubaocdn.com/s/bOp3v0K7Qe",
+      "size": 9875,
+      "sha256": "ed550b314eb8371e9e82cfcadc42242e48943918edb544359b598ad3a1d6c72b",
+      "notes": "仅改署名：作者「义父的插件工坊」统一改为「减减」，功能与配置零改动"
+    },
+    {
+      "id": "astrbot_plugin_lanyu_schedule",
+      "name": "澜雨作息表",
+      "version": "1.5.8",
+      "url": "https://aka.doubaocdn.com/s/B5R3KCmRKV",
+      "size": 20990,
+      "sha256": "c9aa215a723b5dc425a357a84cc8f4ccb6f813b090d6f00e83fc69235b632558",
+      "notes": "1.5.8 方案C：作息表不再干预日常聊天——默认不把当前作息阶段注入对话、不再拦截改写模型回复（不再生成「还差X分钟」固定句）；后台记账、定点检查、到点催办照常保留。新增 inject_chat_state、block_premature_reply 面板开关，默认均关"
+    },
+    {
+      "id": "astrbot_plugin_life_state",
+      "name": "澜雨生命状态",
+      "version": "1.3.0",
+      "url": "https://aka.doubaocdn.com/s/DM4RPEI0eY",
+      "size": 39934,
+      "sha256": "9df6b7347ae09299570e29d4ea36101c89c1a45707f31424dd904494e963d9a9",
+      "notes": "1.3.0 睡意分档 + 睡眠深度 + 唤醒难度：睡意<75% 正常、75–85% 有点困、85–95% 困（作息窗口内可自动入睡）、≥95% 很困（任何时段强制入睡）。入睡按睡意定深度（≥95% 深睡，否则浅睡，睡满 1 小时自动加深）；唤醒浅睡一次即醒、深睡第一次只翻身哼一声、第二次才醒；自然醒浅睡按原时间、深睡延后 20–40 分钟；睡着期间 App 睡意条不低于 90%，状态文案带「浅睡/深睡」。顺手把午睡门槛从「腺苷>0.22、每分钟 3% 随机」改成「睡意≥85%」，不再出现睡意 22% 就躺下"
+    },
+    {
+      "id": "astrbot_plugin_lan_sleep",
+      "name": "澜雨晚安联动",
+      "version": "1.0.8",
+      "url": "https://aka.doubaocdn.com/s/odFC3uzwHU",
+      "size": 25829,
+      "sha256": "606d67b953024ec7f493b9242d7f83fd1990a94877bf10515d8377b63de5b716",
+      "notes": "仅改署名：作者「义父的插件工坊」统一改为「减减」，功能与配置零改动",
+      "required": false
+    },
+    {
+      "id": "astrbot_plugin_lanyu_info",
+      "name": "澜雨信息窗",
+      "version": "1.1.2",
+      "url": "https://aka.doubaocdn.com/s/0WpFJTGcjk",
+      "size": 9256,
+      "sha256": "031adfe76ba61c1e34ab4ff44cea882a0fb167b068231d3fbf82c973b2c4f293",
+      "notes": "仅改署名：作者「义父的插件工坊」统一改为「减减」，功能与配置零改动"
+    },
+    {
+      "id": "astrbot_plugin_feiyu_lanzhi",
+      "name": "澜雨绘图",
+      "version": "1.1.2",
+      "url": "https://aka.doubaocdn.com/s/vuWxY1z6WV",
+      "size": 9095,
+      "sha256": "575e17159f6fb5b99ddb4bd52f9ebc8f450f76a75591663696c25637acde195f",
+      "notes": "仅改署名：作者「义父的插件工坊」统一改为「减减」，功能与配置零改动"
+    },
+    {
+      "id": "astrbot_plugin_sticker_book",
+      "name": "澜雨表情簿",
+      "version": "1.1.13",
+      "url": "https://aka.doubaocdn.com/s/8FvHk98fcC",
+      "size": 46065,
+      "sha256": "dcf309c7ac89c1327fb8907f449966863bddee88178be9ca5a2914513596231a",
+      "notes": "仅改署名：作者「义父的插件工坊」统一改为「减减」，功能与配置零改动"
+    },
+    {
+      "id": "astrbot_plugin_qwen_tts",
+      "name": "澜雨语音合成",
+      "version": "1.9.5",
+      "url": "https://aka.doubaocdn.com/s/6VDPZTnHf9",
+      "size": 43566,
+      "sha256": "f91b21dbd2b1bb46c68c4031c0d596025a9d535c75a78be9e99bedbf2c873bf6",
+      "notes": "仅改署名：作者「义父的插件工坊」统一改为「减减」，功能与配置零改动"
+    },
+    {
+      "id": "astrbot_plugin_songloft_bridge",
+      "name": "澜雨音乐桥",
+      "version": "1.6.14",
+      "url": "https://aka.doubaocdn.com/s/JLoTr2vl5G",
+      "size": 118753,
+      "sha256": "a4e30da53d56dea82baca5072422f2f2d90bfa356b02d364c9f85457ab98c941",
+      "notes": "仅改署名：作者「义父的插件工坊」统一改为「减减」，功能与配置零改动"
+    },
+    {
+      "id": "astrbot_plugin_lanyu_music_plus",
+      "name": "澜雨音乐桥·增强版",
+      "version": "1.7.21",
+      "url": "https://aka.doubaocdn.com/s/q6nG3O58Vw",
+      "size": 2401758,
+      "sha256": "ecec64e211f29a31b8a044bdce419fbf9a240e1a09b48ed186e85e0d9e251a60",
+      "notes": "1.7.21 澜宝用自己的声音讲故事：复用澜雨语音音色合成音频推音箱，讲完收进「澜宝讲故事」歌单，推送后不回话"
+    },
+    {
+      "id": "astrbot_plugin_memory_vault",
+      "name": "澜雨记忆库",
+      "version": "0.8.6",
+      "url": "https://aka.doubaocdn.com/s/JEooXlrjEK",
+      "size": 87516,
+      "sha256": "4af6ec1704badee738c441853f0d0376bd3f867c1e87d52973c66350e9eef6ca",
+      "notes": "0.8.6 收件箱新增棋局战绩通道：象棋每局的过程正常归档，最近二十局的累计战绩覆盖写成一条「象棋战绩」记忆（同标题只留最新一条，不越积越多）"
+    },
+    {
+      "id": "astrbot_plugin_lanyu_backup",
+      "name": "澜雨定时备份",
+      "version": "1.0.6",
+      "url": "https://aka.doubaocdn.com/s/VPVzCGg53U",
+      "size": 10510,
+      "sha256": "05855d141aff5f4c1cc63a21edc6e4622ec84281bf83d1acbe0971a7ae79ef49",
+      "notes": "仅改署名：作者「义父的插件工坊」统一改为「减减」，功能与配置零改动"
+    }
+  ],
+  "app": {
+    "versionCode": 165,
+    "versionName": "3.1.1-lanyu165",
+    "url": "https://aka.doubaocdn.com/s/TmBP9DJtHK",
+    "size": 114612705,
+    "sha256": "14b940a1b92c462f0c2dbaa27b2fb32b0ef3a30087b494f71dad79fa7c19116e",
+    "notes": "3.1.1-lanyu165：睡眠状态彻底锁死——睡着后只显示原版内置 asleep.png 神态 + 💤（带「浅睡/深睡」标签），不播任何待机动作、点她不响应，摸头/喂食/喂水/哄睡按钮禁用只留「唤醒」，醒来才恢复 dsh-pet 待机动作；修掉「睡着了还在东张西望」。需配合 life_state 1.3.0（睡意 75/85/95 分档、睡眠深度与唤醒难度）"
   }
- ],
- "app": {
-  "versionCode": 165,
-  "versionName": "3.1.1-lanyu165",
-  "url": "https://aka.doubaocdn.com/s/TmBP9DJtHK",
-  "size": 114612705,
-  "sha256": "14b940a1b92c462f0c2dbaa27b2fb32b0ef3a30087b494f71dad79fa7c19116e",
-  "notes": "3.1.1-lanyu165：睡眠状态彻底锁死——睡着后只显示原版内置 asleep.png 神态 + 💤（带「浅睡/深睡」标签），不播任何待机动作、点她不响应，摸头/喂食/喂水/哄睡按钮禁用只留「唤醒」，醒来才恢复 dsh-pet 待机动作；修掉「睡着了还在东张西望」。需配合 life_state 1.3.0（睡意 75/85/95 分档、睡眠深度与唤醒难度）"
- }
 }
