@@ -1,11 +1,11 @@
 {
  "plugin": "astrbot_plugin_self_app",
- "version": "1.8.249",
- "url": "https://aka.doubaocdn.com/s/gjUpo2ZGVU",
- "size": 243946,
- "sha256": "ab0195477f0559f0f2a25cd7bcb4b22318c16ca80f4f53fa422cc28da12a531c",
+ "version": "1.8.250",
+ "url": "https://aka.doubaocdn.com/s/IGu5xhfyLN",
+ "size": 242382,
+ "sha256": "497fe66bf966ec492776f0ab2c2d7a6622b3393de579375c5e23a697da0cb738",
  "layout": "flat",
- "note": "1.8.240 删图标一律算电脑：桌面指令不再限定 client，澜雨桌面 App（pc-chat）和手机（phone-app）说「把豆包删了」也认，任务只投给在线的电脑桌宠连接（client=pc-pet）；对象词可省，「把豆包删了／删掉豆包／把桌面上的豆包扔进回收站」都能取到 kw，只报类型不点名（那个安装包）、或删的是 App 内数据（聊天记录/消息/朋友圈/表情包）一律不动；出话前先看桌宠在不在，在线注入「指令已发出别推辞」，离线注入「直说电脑没开着」",
+ "note": "1.8.250 通道背景不再把澜雨桌面 App 当手机：pc-pet 与 pc-chat 合并成「电脑上」一句，手机和电视各自单独说明，避免她在桌面端聊天时按手机的限制回答。",
  "plugin_detail": {
   "version": "1.8.249",
   "url": "https://aka.doubaocdn.com/s/gjUpo2ZGVU",
@@ -17,12 +17,12 @@
   {
    "id": "astrbot_plugin_self_app",
    "name": "澜雨直连",
-   "version": "1.8.249",
-   "url": "https://aka.doubaocdn.com/s/gjUpo2ZGVU",
-   "size": 243946,
-   "sha256": "ab0195477f0559f0f2a25cd7bcb4b22318c16ca80f4f53fa422cc28da12a531c",
+   "version": "1.8.250",
+   "url": "https://aka.doubaocdn.com/s/IGu5xhfyLN",
+   "size": 242382,
+   "sha256": "497fe66bf966ec492776f0ab2c2d7a6622b3393de579375c5e23a697da0cb738",
    "required": true,
-   "notes": "1.8.240 删图标一律算电脑：桌面指令不再限定 client，澜雨桌面 App（pc-chat）和手机（phone-app）说「把豆包删了」也认，任务只投给在线的电脑桌宠连接（client=pc-pet）；对象词可省，「把豆包删了／删掉豆包／把桌面上的豆包扔进回收站」都能取到 kw，只报类型不点名（那个安装包）、或删的是 App 内数据（聊天记录/消息/朋友圈/表情包）一律不动；出话前先看桌宠在不在，在线注入「指令已发出别推辞」，离线注入「直说电脑没开着」"
+   "notes": "1.8.250 通道背景不再把澜雨桌面 App 当手机：pc-pet 与 pc-chat 合并成「电脑上」一句，手机和电视各自单独说明，避免她在桌面端聊天时按手机的限制回答。"
   },
   {
    "id": "astrbot_plugin_lanyu_tools",
