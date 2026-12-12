@@ -1,14 +1,14 @@
 {
-  "versionCode": 18,
-  "versionName": "1.7.8",
-  "url": "https://aka.doubaocdn.com/s/tWDsVg1xuv",
+  "versionCode": 19,
+  "versionName": "1.7.9",
+  "url": "https://aka.doubaocdn.com/s/KaH8IEssYI",
   "urls": [
-    "https://aka.doubaocdn.com/s/tWDsVg1xuv",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/user472391182/lanyu-release/main/apk/lanyin-1.7.8.apk",
-    "https://cdn.jsdelivr.net/gh/user472391182/lanyu-release@main/apk/lanyin-1.7.8.apk",
-    "https://ghproxy.net/https://raw.githubusercontent.com/user472391182/lanyu-release/main/apk/lanyin-1.7.8.apk"
+    "https://aka.doubaocdn.com/s/KaH8IEssYI",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/user472391182/lanyu-release/main/apk/lanyin-1.7.9.apk",
+    "https://cdn.jsdelivr.net/gh/user472391182/lanyu-release@main/apk/lanyin-1.7.9.apk",
+    "https://ghproxy.net/https://raw.githubusercontent.com/user472391182/lanyu-release/main/apk/lanyin-1.7.9.apk"
   ],
-  "size": 1526648,
-  "sha256": "dfe759a1ebed21285c1c70f33c3efe77882f33fce61a3a16f450cc147dda1cc4",
-  "notes": "1.7.8：影视源、音源插件、听书源现在全部走云端列表。哪个平台接口挂了，改仓库里的 json/js 就行，App 不用再发版。\n\n同时修了：① 下载时一闪一闪的提示改成一条进度条；② 每次冷启动都查更新（之前查过一次就静默一天）；③ 下载前先测速挑最快镜像，断了自动换源。"
+  "size": 1367123,
+  "sha256": "0256b364b7168a3a97887717de97ea9814e9e907f2917c5c1f97bfd6919c4d41",
+  "notes": "1.7.9：新增「剧场TV」源，走它的 JSON 接口，自带线路健康度排序和「无广告」标记，取流失败会自动提示换线路。影视源列表改成带类型的格式，以后换源只改云端 json，不用再发版。"
 }

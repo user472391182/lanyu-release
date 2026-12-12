@@ -1,47 +1,62 @@
 {
-  "version": 2,
-  "updated": "2026-12-10",
-  "note": "澜音影视源列表。改这里就生效，App 会自动拉这份；拉不到就用内置兜底。sites 里 name 是显示名，api 是苹果CMS采集接口地址。",
+  "version": 3,
+  "updated": "2026-12-12",
+  "note": "澜音影视源列表。改这里就生效，App 会自动拉这份；拉不到就用内置兜底。name 是显示名，api 是接口地址，type 缺省为 maccms（苹果CMS四件套），填 juchang 走剧场TV专用接口。",
   "sites": [
     {
+      "name": "剧场TV",
+      "api": "https://www.juchangtv.cc",
+      "type": "juchang"
+    },
+    {
       "name": "百度资源",
-      "api": "https://api.apibdzy.com/api.php/provide/vod"
+      "api": "https://api.apibdzy.com/api.php/provide/vod",
+      "type": "maccms"
     },
     {
       "name": "统一资源",
-      "api": "https://tyyszy.com/api.php/provide/vod"
+      "api": "https://tyyszy.com/api.php/provide/vod",
+      "type": "maccms"
     },
     {
       "name": "鸿海资源",
-      "api": "https://hhzyapi.com/api.php/provide/vod"
+      "api": "https://hhzyapi.com/api.php/provide/vod",
+      "type": "maccms"
     },
     {
       "name": "闪电资源",
-      "api": "https://sdzyapi.com/api.php/provide/vod"
+      "api": "https://sdzyapi.com/api.php/provide/vod",
+      "type": "maccms"
     },
     {
       "name": "魔都资源",
-      "api": "https://caiji.moduapi.cc/api.php/provide/vod"
+      "api": "https://caiji.moduapi.cc/api.php/provide/vod",
+      "type": "maccms"
     },
     {
       "name": "光速资源",
-      "api": "https://api.guangsuapi.com/api.php/provide/vod"
+      "api": "https://api.guangsuapi.com/api.php/provide/vod",
+      "type": "maccms"
     },
     {
       "name": "红牛资源",
-      "api": "https://www.hongniuzy2.com/api.php/provide/vod"
+      "api": "https://www.hongniuzy2.com/api.php/provide/vod",
+      "type": "maccms"
     },
     {
       "name": "素博资源",
-      "api": "https://subocaiji.com/api.php/provide/vod"
+      "api": "https://subocaiji.com/api.php/provide/vod",
+      "type": "maccms"
     },
     {
       "name": "非凡资源",
-      "api": "https://api.ffzyapi.com/api.php/provide/vod"
+      "api": "https://api.ffzyapi.com/api.php/provide/vod",
+      "type": "maccms"
     },
     {
       "name": "量子资源",
-      "api": "https://cj.lziapi.com/api.php/provide/vod"
+      "api": "https://cj.lziapi.com/api.php/provide/vod",
+      "type": "maccms"
     }
   ]
 }
