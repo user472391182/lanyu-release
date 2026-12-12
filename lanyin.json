@@ -1,14 +1,14 @@
 {
-  "versionCode": 19,
-  "versionName": "1.7.9",
-  "url": "https://aka.doubaocdn.com/s/KaH8IEssYI",
+  "versionCode": 20,
+  "versionName": "1.7.10",
+  "url": "https://aka.doubaocdn.com/s/3efX6UMZv2",
   "urls": [
-    "https://aka.doubaocdn.com/s/KaH8IEssYI",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/user472391182/lanyu-release/main/apk/lanyin-1.7.9.apk",
-    "https://cdn.jsdelivr.net/gh/user472391182/lanyu-release@main/apk/lanyin-1.7.9.apk",
-    "https://ghproxy.net/https://raw.githubusercontent.com/user472391182/lanyu-release/main/apk/lanyin-1.7.9.apk"
+    "https://aka.doubaocdn.com/s/3efX6UMZv2",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/user472391182/lanyu-release/main/apk/lanyin-1.7.10.apk",
+    "https://cdn.jsdelivr.net/gh/user472391182/lanyu-release@main/apk/lanyin-1.7.10.apk",
+    "https://ghproxy.net/https://raw.githubusercontent.com/user472391182/lanyu-release/main/apk/lanyin-1.7.10.apk"
   ],
-  "size": 1367123,
-  "sha256": "0256b364b7168a3a97887717de97ea9814e9e907f2917c5c1f97bfd6919c4d41",
-  "notes": "1.7.9：新增「剧场TV」源，走它的 JSON 接口，自带线路健康度排序和「无广告」标记，取流失败会自动提示换线路。影视源列表改成带类型的格式，以后换源只改云端 json，不用再发版。"
+  "size": 1367583,
+  "sha256": "181a4cc603f8b4e546e6f935206338734df37cf43fc7c5cb3181f0dfcd6ce5d6",
+  "notes": "1.7.10：修两个毛病——① 切栏目时高亮块不动，现在点哪个亮哪个；② 用剧场TV 源时「电视剧」里出的是电影，栏目 id 已按源类型区分（电影/电视剧/综艺/动漫/纪录片/短剧都对上了）。"
 }
