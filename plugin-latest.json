@@ -1,26 +1,26 @@
 {
   "plugin": "astrbot_plugin_self_app",
-  "version": "1.8.252",
-  "url": "https://aka.doubaocdn.com/s/gB1t77VqjW",
-  "size": 243377,
-  "sha256": "e69eb0112a6a789ff7449582e771969fa73a14663b04fa06a3f79acc007c18e5",
+  "version": "1.8.253",
+  "url": "https://aka.doubaocdn.com/s/RMEtjV0t4b",
+  "size": 243349,
+  "sha256": "132cd2811fc844ed67c64586e418ab5c659c12e4a8bd40ea5a4d6e54012890e8",
   "layout": "flat",
-  "note": "1.8.252 删桌面图标必须点到「桌面／图标／快捷方式／回收站」才算，平常聊到「把豆包删了」「这个回答删了重发」不再误触发去动桌面；动手前还会先告诉她这条从哪个端来、电脑端在不在线。",
+  "note": "1.8.253 认桌面指令只看删除字眼：说了删／扔／清／搬就动手，没说的（「你觉得豆包怎么样」）一句都不碰；动手前还会先告诉她这条从哪个端来、电脑端在不在线。",
   "plugin_detail": {
-    "version": "1.8.251",
-    "url": "https://aka.doubaocdn.com/s/UsLcXgkNNb",
-    "size": 243234,
-    "sha256": "e85391e934e9555586ef16ab4dd38239a7a2ffc1d2197d9e3008f9ccfa4a6876",
-    "notes": "1.8.251 说「删掉桌面上某样东西」或问「桌面上有什么」时，插件先摆事实再让她开口：这条从哪个端来、电脑端此刻连着没有，桌面不在线就直接告诉她碰不到，不再对着关掉的电脑许愿。桌宠与澜雨桌面算同一台电脑，只看桌面连接在不在。"
+    "version": "1.8.252",
+    "url": "https://aka.doubaocdn.com/s/gB1t77VqjW",
+    "size": 243377,
+    "sha256": "e69eb0112a6a789ff7449582e771969fa73a14663b04fa06a3f79acc007c18e5",
+    "notes": "1.8.252 删桌面图标必须点到「桌面／图标／快捷方式／回收站」才算，平常聊到「把豆包删了」「这个回答删了重发」不再误触发去动桌面；动手前还会先告诉她这条从哪个端来、电脑端在不在线。"
   },
   "plugins": [
     {
       "id": "astrbot_plugin_self_app",
       "name": "澜雨直连",
-      "version": "1.8.252",
-      "url": "https://aka.doubaocdn.com/s/gB1t77VqjW",
-      "size": 243377,
-      "sha256": "e69eb0112a6a789ff7449582e771969fa73a14663b04fa06a3f79acc007c18e5",
+      "version": "1.8.253",
+      "url": "https://aka.doubaocdn.com/s/RMEtjV0t4b",
+      "size": 243349,
+      "sha256": "132cd2811fc844ed67c64586e418ab5c659c12e4a8bd40ea5a4d6e54012890e8",
       "required": true,
       "notes": "1.8.250 通道背景不再把澜雨桌面 App 当手机：pc-pet 与 pc-chat 合并成「电脑上」一句，手机和电视各自单独说明，避免她在桌面端聊天时按手机的限制回答。"
     },
