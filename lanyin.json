@@ -1,14 +1,14 @@
 {
-  "versionCode": 20,
-  "versionName": "1.7.10",
-  "url": "https://aka.doubaocdn.com/s/3efX6UMZv2",
+  "versionCode": 21,
+  "versionName": "1.7.11",
+  "url": "https://aka.doubaocdn.com/s/ARaHgTsWQ1",
   "urls": [
-    "https://aka.doubaocdn.com/s/3efX6UMZv2",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/user472391182/lanyu-release/main/apk/lanyin-1.7.10.apk",
-    "https://cdn.jsdelivr.net/gh/user472391182/lanyu-release@main/apk/lanyin-1.7.10.apk",
-    "https://ghproxy.net/https://raw.githubusercontent.com/user472391182/lanyu-release/main/apk/lanyin-1.7.10.apk"
+    "https://aka.doubaocdn.com/s/ARaHgTsWQ1",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/user472391182/lanyu-release/main/apk/lanyin-1.7.11.apk",
+    "https://cdn.jsdelivr.net/gh/user472391182/lanyu-release@main/apk/lanyin-1.7.11.apk",
+    "https://ghproxy.net/https://raw.githubusercontent.com/user472391182/lanyu-release/main/apk/lanyin-1.7.11.apk"
   ],
-  "size": 1367583,
-  "sha256": "181a4cc603f8b4e546e6f935206338734df37cf43fc7c5cb3181f0dfcd6ce5d6",
-  "notes": "1.7.10：修两个毛病——① 切栏目时高亮块不动，现在点哪个亮哪个；② 用剧场TV 源时「电视剧」里出的是电影，栏目 id 已按源类型区分（电影/电视剧/综艺/动漫/纪录片/短剧都对上了）。"
+  "size": 1385848,
+  "sha256": "b29f7471177e47bf2041f7a406e302d40b779cb3e9a60101a1c68f007805ff76",
+  "notes": "1.7.11：新增电子书（文字小说）板块——接入 legado 书源，支持书籍搜索、章节目录、正文阅读，书源从云端 JSON 拉取，可在设置里刷新/恢复内置。"
 }
