@@ -1,28 +1,28 @@
 {
   "plugin": "astrbot_plugin_self_app",
-  "version": "1.8.256",
-  "url": "https://aka.doubaocdn.com/s/yDUJ53mFnx",
-  "size": 251997,
-  "sha256": "7db2c9a05457cbfbdd591489505295ac1a0f5b29f7970d999bdc2e3fafec8a8d",
+  "version": "1.8.257",
+  "url": "https://aka.doubaocdn.com/s/whnQpnCDN6",
+  "size": 253379,
+  "sha256": "58c13d4654a17ec1f44886944636ff10820247eef8af82b026f77de4979b9267",
   "layout": "flat",
-  "note": "1.8.256 主动发言补上对方那一侧：新记「他」的入站原话，主动上下文按时间线摆出我/他双方对白，并明确「我：」都是自己说过的话、不许拿自己的话去追问对方；只在他没开口时提示换新话题。",
+  "note": "1.8.257 从电脑下指令换头像也能成：相册路径统一折到手机相册（C:/Users/.../Pictures、桌面、图片、相册、相机、下载都认，盘符和反斜杠剥掉），硬规则写死「相册只在手机上，电脑上的图让他发」；换她自己的头像权限改成和改资料卡同一套判定（先框架管理员再插件名单）；换用户自己的头像补写头像索引；拿不到图时说明改成「相册在手机上，电脑里的图够不着」。",
   "plugin_detail": {
-    "version": "1.8.255",
-    "url": "https://aka.doubaocdn.com/s/F6UXvC1k5Z",
-    "size": 251387,
-    "sha256": "07f881547c8de874b012f9312440d81e7aa547d48b693a5597ae79f6bbe2ef41",
+    "version": "1.8.256",
+    "url": "https://aka.doubaocdn.com/s/yDUJ53mFnx",
+    "size": 251997,
+    "sha256": "7db2c9a05457cbfbdd591489505295ac1a0f5b29f7970d999bdc2e3fafec8a8d",
     "notes": "1.8.255 识屏改用面板指定的图片转述模型（现指向百炼 qwen3.8-omni-flash，并关掉深度思考，单张约 1.2 秒），挑不到再退回名字带 omni/vl 的、最后退回当前对话模型；新增 /api/desk/who 诊断，能一眼看出识图挑了谁。"
   },
   "plugins": [
     {
       "id": "astrbot_plugin_self_app",
       "name": "澜雨直连",
-      "version": "1.8.256",
-      "url": "https://aka.doubaocdn.com/s/yDUJ53mFnx",
-      "size": 251997,
-      "sha256": "7db2c9a05457cbfbdd591489505295ac1a0f5b29f7970d999bdc2e3fafec8a8d",
+      "version": "1.8.257",
+      "url": "https://aka.doubaocdn.com/s/whnQpnCDN6",
+      "size": 253379,
+      "sha256": "58c13d4654a17ec1f44886944636ff10820247eef8af82b026f77de4979b9267",
       "required": true,
-      "notes": "1.8.256 主动发言补上对方那一侧：新记「他」的入站原话，主动上下文按时间线摆出我/他双方对白，并明确「我：」都是自己说过的话、不许拿自己的话去追问对方；只在他没开口时提示换新话题。"
+      "notes": "1.8.257 从电脑下指令换头像也能成：相册路径统一折到手机相册（C:/Users/.../Pictures、桌面、图片、相册、相机、下载都认，盘符和反斜杠剥掉），硬规则写死「相册只在手机上，电脑上的图让他发」；换她自己的头像权限改成和改资料卡同一套判定（先框架管理员再插件名单）；换用户自己的头像补写头像索引；拿不到图时说明改成「相册在手机上，电脑里的图够不着」。"
     },
     {
       "id": "astrbot_plugin_lanyu_tools",
