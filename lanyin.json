@@ -1,13 +1,13 @@
 {
-  "versionCode": 22,
-  "versionName": "1.7.12",
-  "url": "https://cdn.jsdelivr.net/gh/user472391182/lanyu-release@main/apk/lanyin-1.7.12.apk",
+  "versionCode": 23,
+  "versionName": "1.7.13",
+  "url": "https://cdn.jsdelivr.net/gh/user472391182/lanyu-release@main/apk/lanyin-1.7.13.apk",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/user472391182/lanyu-release@main/apk/lanyin-1.7.12.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/user472391182/lanyu-release/main/apk/lanyin-1.7.12.apk",
-    "https://raw.githubusercontent.com/user472391182/lanyu-release/main/apk/lanyin-1.7.12.apk"
+    "https://cdn.jsdelivr.net/gh/user472391182/lanyu-release@main/apk/lanyin-1.7.13.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/user472391182/lanyu-release/main/apk/lanyin-1.7.13.apk",
+    "https://raw.githubusercontent.com/user472391182/lanyu-release/main/apk/lanyin-1.7.13.apk"
   ],
-  "size": 1389564,
-  "sha256": "3b8b3949570bebadb899265e65cb2bc985b4af788c76315439eac9c9e3334af5",
-  "notes": "1.7.12：电子书板块——新增加入书架、章节离线缓存（前20/前50/全书，断网可读已缓存章节）、阅读页四套主题与行距调节、目录正/倒序切换。"
+  "size": 1395752,
+  "sha256": "11a9b706a6c272ce42797cacca961882aab2dfcbd32fc3d5cbee0784d714194d",
+  "notes": "1.7.13：新增全书 TXT 导出（未缓存章节联网补齐后拼接，落到 Download 根目录，带进度条）；阅读页章节内关键词检索（高亮、计数、上下跳转）；正文开头推广语自动清洗。"
 }
