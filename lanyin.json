@@ -1,14 +1,13 @@
 {
-  "versionCode": 21,
-  "versionName": "1.7.11",
-  "url": "https://aka.doubaocdn.com/s/ARaHgTsWQ1",
+  "versionCode": 22,
+  "versionName": "1.7.12",
+  "url": "https://cdn.jsdelivr.net/gh/user472391182/lanyu-release@main/apk/lanyin-1.7.12.apk",
   "urls": [
-    "https://aka.doubaocdn.com/s/ARaHgTsWQ1",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/user472391182/lanyu-release/main/apk/lanyin-1.7.11.apk",
-    "https://cdn.jsdelivr.net/gh/user472391182/lanyu-release@main/apk/lanyin-1.7.11.apk",
-    "https://ghproxy.net/https://raw.githubusercontent.com/user472391182/lanyu-release/main/apk/lanyin-1.7.11.apk"
+    "https://cdn.jsdelivr.net/gh/user472391182/lanyu-release@main/apk/lanyin-1.7.12.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/user472391182/lanyu-release/main/apk/lanyin-1.7.12.apk",
+    "https://raw.githubusercontent.com/user472391182/lanyu-release/main/apk/lanyin-1.7.12.apk"
   ],
-  "size": 1385848,
-  "sha256": "b29f7471177e47bf2041f7a406e302d40b779cb3e9a60101a1c68f007805ff76",
-  "notes": "1.7.11：新增电子书（文字小说）板块——接入 legado 书源，支持书籍搜索、章节目录、正文阅读，书源从云端 JSON 拉取，可在设置里刷新/恢复内置。"
+  "size": 1389564,
+  "sha256": "3b8b3949570bebadb899265e65cb2bc985b4af788c76315439eac9c9e3334af5",
+  "notes": "1.7.12：电子书板块——新增加入书架、章节离线缓存（前20/前50/全书，断网可读已缓存章节）、阅读页四套主题与行距调节、目录正/倒序切换。"
 }
