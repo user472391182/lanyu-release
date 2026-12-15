@@ -1,13 +1,13 @@
 {
-  "versionCode": 23,
-  "versionName": "1.7.13",
-  "url": "https://cdn.jsdelivr.net/gh/user472391182/lanyu-release@main/apk/lanyin-1.7.13.apk",
+  "versionCode": 24,
+  "versionName": "1.7.14",
+  "url": "https://cdn.jsdelivr.net/gh/user472391182/lanyu-release@main/apk/lanyin-1.7.14.apk",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/user472391182/lanyu-release@main/apk/lanyin-1.7.13.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/user472391182/lanyu-release/main/apk/lanyin-1.7.13.apk",
-    "https://raw.githubusercontent.com/user472391182/lanyu-release/main/apk/lanyin-1.7.13.apk"
+    "https://cdn.jsdelivr.net/gh/user472391182/lanyu-release@main/apk/lanyin-1.7.14.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/user472391182/lanyu-release/main/apk/lanyin-1.7.14.apk",
+    "https://raw.githubusercontent.com/user472391182/lanyu-release/main/apk/lanyin-1.7.14.apk"
   ],
-  "size": 1395752,
-  "sha256": "11a9b706a6c272ce42797cacca961882aab2dfcbd32fc3d5cbee0784d714194d",
-  "notes": "1.7.13：新增全书 TXT 导出（未缓存章节联网补齐后拼接，落到 Download 根目录，带进度条）；阅读页章节内关键词检索（高亮、计数、上下跳转）；正文开头推广语自动清洗。"
+  "size": 1396056,
+  "sha256": "f9b0bdecbf4b60d356bccc71a30754c428dd121c499581beecea3b0a7ba9eee2",
+  "notes": "1.7.14：音乐板块优化——搜索前置 QQ 官方曲库（原版优先），插件与网易云代理兜底；取链分层 yyk→gd→落雪，出口统一可播校验与异常大包保护（>60MB 判坏串回落）；修复 gd 音质参数兼容（档位传整数）；落雪后端超时缩短、502 快速容错。"
 }
