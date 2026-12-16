@@ -1,13 +1,13 @@
 {
-  "versionCode": 24,
-  "versionName": "1.7.14",
-  "url": "https://cdn.jsdelivr.net/gh/user472391182/lanyu-release@main/apk/lanyin-1.7.14.apk",
+  "versionCode": 25,
+  "versionName": "1.7.15",
+  "url": "https://cdn.jsdelivr.net/gh/user472391182/lanyu-release@main/apk/lanyin-1.7.15.apk",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/user472391182/lanyu-release@main/apk/lanyin-1.7.14.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/user472391182/lanyu-release/main/apk/lanyin-1.7.14.apk",
-    "https://raw.githubusercontent.com/user472391182/lanyu-release/main/apk/lanyin-1.7.14.apk"
+    "https://cdn.jsdelivr.net/gh/user472391182/lanyu-release@main/apk/lanyin-1.7.15.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/user472391182/lanyu-release/main/apk/lanyin-1.7.15.apk",
+    "https://raw.githubusercontent.com/user472391182/lanyu-release/main/apk/lanyin-1.7.15.apk"
   ],
-  "size": 1396056,
-  "sha256": "f9b0bdecbf4b60d356bccc71a30754c428dd121c499581beecea3b0a7ba9eee2",
-  "notes": "1.7.14：音乐板块优化——搜索前置 QQ 官方曲库（原版优先），插件与网易云代理兜底；取链分层 yyk→gd→落雪，出口统一可播校验与异常大包保护（>60MB 判坏串回落）；修复 gd 音质参数兼容（档位传整数）；落雪后端超时缩短、502 快速容错。"
+  "size": 1399276,
+  "sha256": "eeb01f0261e0d39174df9bc7464db44214e0767c0521f888910d85aef44ab07d",
+  "notes": "1.7.15：首页补内容——音乐首页加载 QQ 音乐热歌榜推荐并缓存；听书首页热门推荐改为并行加载、带缓存和失败重试；电子书首页直接展示本地书架，搜索后支持一键返回书架，回到页面自动刷新。"
 }
