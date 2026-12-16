@@ -118,11 +118,11 @@
     {
       "id": "astrbot_plugin_lanyu_music_plus",
       "name": "澜雨音乐桥·增强版",
-      "version": "1.7.21",
-      "url": "https://aka.doubaocdn.com/s/q6nG3O58Vw",
-      "size": 2401758,
-      "sha256": "ecec64e211f29a31b8a044bdce419fbf9a240e1a09b48ed186e85e0d9e251a60",
-      "notes": "1.7.21 澜宝用自己的声音讲故事：复用澜雨语音音色合成音频推音箱，讲完收进「澜宝讲故事」歌单，推送后不回话"
+      "version": "1.7.22",
+      "url": "https://aka.doubaocdn.com/s/cfAsn39Hv0",
+      "size": 2378179,
+      "sha256": "8dc7f26f6a52c95ba8806a309bca79559ecc82206d466e165e5394bb67b25707",
+      "notes": "1.7.22 修米家登录隔几天失效要重新扫码：续期回调轮换的 passToken 会立即落盘并另存根凭据（mi_root.json），主 token 文件损坏也能静默续期；音箱控制/推流校验设备层 data.code，设备拒绝不再被当成成功"
     },
     {
       "id": "astrbot_plugin_memory_vault",
