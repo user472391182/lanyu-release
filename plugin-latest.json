@@ -145,12 +145,12 @@
     {
       "id": "astrbot_plugin_deepseek_usage",
       "name": "DeepSeek 用量管家",
-      "version": "1.2.5",
-      "url": "https://aka.doubaocdn.com/s/8tfZs76XK9",
-      "size": 22896,
-      "sha256": "2bfe009a93d8ff55d491041a4f5620acd08cbb6212ba4624e139cbaca8d7861e",
+      "version": "1.2.6",
+      "url": "https://aka.doubaocdn.com/s/jM1tOQ9snd",
+      "size": 24893,
+      "sha256": "ecbb48d95822d3e341ff848337ace91794d3143f1c3667966d15aea2dad23b51",
       "required": false,
-      "notes": "1.2.5 彻底去掉向聊天会话直接推送余额告警的通道，只在后台静默递话给澜宝；同档位每天最多 2 次。"
+      "notes": "1.2.6 余额查询支持中转站：官方走 /user/balance，WorldCodes 等 sub2api 中转走 /v1/usage（balance/remaining + 今日 actual_cost）；新增 balance_api 配置（auto/official/relay），自动从同域名的提供商取 key；美元账户时 20/5 元口径预警线自动折算成 3/1 美元，避免误报「白饭没了」。"
     }
   ],
   "app": {
