@@ -127,11 +127,11 @@
     {
       "id": "astrbot_plugin_memory_vault",
       "name": "澜雨记忆库",
-      "version": "0.8.8",
-      "url": "https://aka.doubaocdn.com/s/46ntBuhsZ4",
-      "size": 91677,
-      "sha256": "c7d3d16ac11f67d9927c204f16d0207a4188286265dae62b0032c0f322e2943c",
-      "notes": "0.8.8 日记栏合并 _diary 里的真实日记文件：按日期倒序列出，卡片可展开看全文；日记分类计数把日记原文与拾星笔记卡一起统计；顶部切换账号库时读取对应库的日记"
+      "version": "0.8.9",
+      "url": "https://aka.doubaocdn.com/s/FGQ9o2hfJt",
+      "size": 91961,
+      "sha256": "1ee1831a6bd679afad238a7fab3defeee17321b4cc3ef8a94756afac1616bfd4",
+      "notes": "0.8.9 修默认库总落到 shared 导致看不到账号库日记与新记忆：默认库自动选唯一的账号库（含只在 _diary/_raw 里有数据的账号），下拉保留 shared 可手动切换"
     },
     {
       "id": "astrbot_plugin_lanyu_backup",
