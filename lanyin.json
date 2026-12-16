@@ -1,0 +1,13 @@
+{
+  "versionCode": 25,
+  "versionName": "1.7.15",
+  "url": "https://cdn.jsdelivr.net/gh/user472391182/lanyu-release@main/apk/lanyin-1.7.15.apk",
+  "urls": [
+    "https://cdn.jsdelivr.net/gh/user472391182/lanyu-release@main/apk/lanyin-1.7.15.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/user472391182/lanyu-release/main/apk/lanyin-1.7.15.apk",
+    "https://raw.githubusercontent.com/user472391182/lanyu-release/main/apk/lanyin-1.7.15.apk"
+  ],
+  "size": 1399276,
+  "sha256": "eeb01f0261e0d39174df9bc7464db44214e0767c0521f888910d85aef44ab07d",
+  "notes": "1.7.15：首页补内容——音乐首页加载 QQ 音乐热歌榜推荐并缓存；听书首页热门推荐改为并行加载、带缓存和失败重试；电子书首页直接展示本地书架，搜索后支持一键返回书架，回到页面自动刷新。"
+}
