@@ -127,11 +127,11 @@
     {
       "id": "astrbot_plugin_memory_vault",
       "name": "澜雨记忆库",
-      "version": "0.8.7",
-      "url": "https://aka.doubaocdn.com/s/8NU2hCiZjR",
-      "size": 90980,
-      "sha256": "e268b9ee3c8a0742f9125dbe8d88296b3af250d53ef5b6185b6ce64d10c8e4fc",
-      "notes": "0.8.7 修 on_llm_response 钩子挂错导致 11-20 后零新写入（collect_after_turn 恢复收集）；新增按来源分类（聊天/日记/截屏/朋友圈/手动/导入/其他，含旧数据自动回填、页面分类标签栏与计数）；收件箱朋友圈/截屏事件直接生成对应分类记忆条目（截屏需搭配 self_app 1.8.258）"
+      "version": "0.8.8",
+      "url": "https://aka.doubaocdn.com/s/46ntBuhsZ4",
+      "size": 91677,
+      "sha256": "c7d3d16ac11f67d9927c204f16d0207a4188286265dae62b0032c0f322e2943c",
+      "notes": "0.8.8 日记栏合并 _diary 里的真实日记文件：按日期倒序列出，卡片可展开看全文；日记分类计数把日记原文与拾星笔记卡一起统计；顶部切换账号库时读取对应库的日记"
     },
     {
       "id": "astrbot_plugin_lanyu_backup",
