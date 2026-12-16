@@ -145,12 +145,12 @@
     {
       "id": "astrbot_plugin_deepseek_usage",
       "name": "DeepSeek 用量管家",
-      "version": "1.2.4",
-      "url": "https://aka.doubaocdn.com/s/SV8VDYt16y",
-      "size": 22991,
-      "sha256": "96a23c1b68455e1bfc20741b3059ff188a0da4efdbac11bb051233c09465d7a9",
+      "version": "1.2.5",
+      "url": "https://aka.doubaocdn.com/s/8tfZs76XK9",
+      "size": 22896,
+      "sha256": "2bfe009a93d8ff55d491041a4f5620acd08cbb6212ba4624e139cbaca8d7861e",
       "required": false,
-      "notes": "1.2.4 低余额提醒和系统提示改用「白饭」指代澜宝的 token 额度：白饭等于 token、快没了/只剩多少，提醒减减给澜宝续白饭；仍只后台静默递话、同档位每天最多 2 次。"
+      "notes": "1.2.5 彻底去掉向聊天会话直接推送余额告警的通道，只在后台静默递话给澜宝；同档位每天最多 2 次。"
     }
   ],
   "app": {
