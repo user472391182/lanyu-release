@@ -1,28 +1,28 @@
 {
   "plugin": "astrbot_plugin_self_app",
-  "version": "1.8.259",
-  "url": "https://aka.doubaocdn.com/s/HUgVdqN7SU",
-  "size": 255873,
-  "sha256": "265deb5d00276e73fef598854360703736758745b363d0144f0ca0a74a5d556f",
+  "version": "1.8.260",
+  "url": "https://aka.doubaocdn.com/s/OvDuDCHO0T",
+  "size": 255924,
+  "sha256": "8825c1122f027402c2b81bd1093f822cf1e15a6ecd43f47a7b8508bf6cf8bc2a",
   "layout": "flat",
-  "note": "1.8.259 余额提醒明确归属：DeepSeek 余额是减减专门给澜宝买 token 用的 API 额度，不是减减的钱包；标题改为「澜宝自己的 token 额度提醒」，并兼容改写旧版提醒文案，避免澜宝把 token 余额说成减减的零花钱或饭钱。",
+  "note": "1.8.260 余额提醒改用「白饭」指代澜宝的 token 额度：白饭等于 token，是减减给澜宝买 token 充的 DeepSeek API 余额，不是减减的饭或钱包；聊天中尽量用白饭代替 token，旧版文案也自动改写。",
   "plugin_detail": {
-    "version": "1.8.258",
-    "url": "https://aka.doubaocdn.com/s/kvSjA5ckLj",
-    "size": 255901,
-    "sha256": "fd1f5f07cce84ebcd682b530685d80f454600ee2bc9211919ef044bd055be096",
-    "notes": "1.8.258 截屏识屏结果接入记忆库：每次识别成功（应用｜动作｜主题）写一条 kind=screen 到 memory_vault 收件箱，记忆库按「截屏」分类展示；"
+    "version": "1.8.259",
+    "url": "https://aka.doubaocdn.com/s/HUgVdqN7SU",
+    "size": 255873,
+    "sha256": "265deb5d00276e73fef598854360703736758745b363d0144f0ca0a74a5d556f",
+    "notes": "1.8.259 余额提醒明确归属：DeepSeek 余额是减减专门给澜宝买 token 用的 API 额度，不是减减的钱包；标题改为「澜宝自己的 token 额度提醒」，并兼容改写旧版提醒文案，避免澜宝把 token 余额说成减减的零花钱或饭钱。"
   },
   "plugins": [
     {
       "id": "astrbot_plugin_self_app",
       "name": "澜雨直连",
-      "version": "1.8.259",
-      "url": "https://aka.doubaocdn.com/s/HUgVdqN7SU",
-      "size": 255873,
-      "sha256": "265deb5d00276e73fef598854360703736758745b363d0144f0ca0a74a5d556f",
+      "version": "1.8.260",
+      "url": "https://aka.doubaocdn.com/s/OvDuDCHO0T",
+      "size": 255924,
+      "sha256": "8825c1122f027402c2b81bd1093f822cf1e15a6ecd43f47a7b8508bf6cf8bc2a",
       "required": true,
-      "notes": "1.8.259 余额提醒明确归属：DeepSeek 余额是减减专门给澜宝买 token 用的 API 额度，不是减减的钱包；标题改为「澜宝自己的 token 额度提醒」，并兼容改写旧版提醒文案，避免澜宝把 token 余额说成减减的零花钱或饭钱。"
+      "notes": "1.8.260 余额提醒改用「白饭」指代澜宝的 token 额度：白饭等于 token，是减减给澜宝买 token 充的 DeepSeek API 余额，不是减减的饭或钱包；聊天中尽量用白饭代替 token，旧版文案也自动改写。"
     },
     {
       "id": "astrbot_plugin_lanyu_tools",
@@ -145,12 +145,12 @@
     {
       "id": "astrbot_plugin_deepseek_usage",
       "name": "DeepSeek 用量管家",
-      "version": "1.2.3",
-      "url": "https://aka.doubaocdn.com/s/bigGpIsQqT",
-      "size": 22877,
-      "sha256": "f635d6008351acc35c28a732f89d70b063000af3cbe0ac048c5692e2dcb20d79",
+      "version": "1.2.4",
+      "url": "https://aka.doubaocdn.com/s/SV8VDYt16y",
+      "size": 22991,
+      "sha256": "96a23c1b68455e1bfc20741b3059ff188a0da4efdbac11bb051233c09465d7a9",
       "required": false,
-      "notes": "1.2.3 同一档位预警每天最多提醒 2 次（预警线/见底线各自独立计次），兼容旧提醒计数；仍只后台静默递话给澜宝，不推聊天。"
+      "notes": "1.2.4 低余额提醒和系统提示改用「白饭」指代澜宝的 token 额度：白饭等于 token、快没了/只剩多少，提醒减减给澜宝续白饭；仍只后台静默递话、同档位每天最多 2 次。"
     }
   ],
   "app": {
