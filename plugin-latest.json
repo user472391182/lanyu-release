@@ -154,11 +154,11 @@
     }
   ],
   "app": {
-    "versionCode": 175,
-    "versionName": "3.1.2-lanyu175",
-    "url": "https://aka.doubaocdn.com/s/2sl7OqDJRU",
-    "size": 123532794,
-    "sha256": "a3d3da0ecb870620916faaf523b269d8081efac2e6af558ceed87ca50c539c56",
-    "notes": "3.1.2-lanyu175：回退长截图试验改动，界面与 3.1.1-lanyu174 一致（顶栏按钮原样），仅版本号前移便于覆盖安装"
+    "versionCode": 176,
+    "versionName": "3.1.3-lanyu176",
+    "url": "https://aka.doubaocdn.com/s/ysfkqKCZUQ",
+    "size": 123535774,
+    "sha256": "3dba89d6edf4a3cd68e69f91e41d598d28fc5270590e9c28fa3afa43696254b7",
+    "notes": "3.1.3-lanyu176：修复开启公网访问时总是随机重置 AstrBot 面板密码；只在仍为默认密码时自动生成一次随机密码，已设置的密码会保留；保留手动「重新生成面板密码」按钮，凭据本地保存重新打开仍可显示"
   }
 }
