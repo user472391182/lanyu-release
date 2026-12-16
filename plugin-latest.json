@@ -145,12 +145,12 @@
     {
       "id": "astrbot_plugin_deepseek_usage",
       "name": "DeepSeek 用量管家",
-      "version": "1.2.1",
-      "url": "https://aka.doubaocdn.com/s/WWYWcVhMu6",
-      "size": 22719,
-      "sha256": "24b184c852e3044b8932d76af49de3e9d8cfc05cace26302897e4eddb424aaa0",
+      "version": "1.2.2",
+      "url": "https://aka.doubaocdn.com/s/DZLCR2Zxnj",
+      "size": 22759,
+      "sha256": "0dae096ec6e0cfc7e616d49cb1d19bea816519f0817c0d523f7e1ef09e8c17e2",
       "required": false,
-      "notes": "1.2.1 低余额提醒和系统提示明确说明：DeepSeek 余额是减减给澜宝买 token 用的 API 额度，不是减减的钱包；提醒澜宝去提醒减减给 token 账户充值，而不是说减减没钱了。"
+      "notes": "1.2.2 低余额提醒只后台静默递话给澜宝，不再主动推送到聊天；澜宝自己知道这是供她买 token 的额度，合适时再开口提醒。"
     }
   ],
   "app": {
