@@ -1,28 +1,28 @@
 {
   "plugin": "astrbot_plugin_self_app",
-  "version": "1.8.257",
-  "url": "https://aka.doubaocdn.com/s/whnQpnCDN6",
-  "size": 253379,
-  "sha256": "58c13d4654a17ec1f44886944636ff10820247eef8af82b026f77de4979b9267",
+  "version": "1.8.258",
+  "url": "https://aka.doubaocdn.com/s/kvSjA5ckLj",
+  "size": 255901,
+  "sha256": "fd1f5f07cce84ebcd682b530685d80f454600ee2bc9211919ef044bd055be096",
   "layout": "flat",
-  "note": "1.8.257 从电脑下指令换头像也能成：相册路径统一折到手机相册（C:/Users/.../Pictures、桌面、图片、相册、相机、下载都认，盘符和反斜杠剥掉），硬规则写死「相册只在手机上，电脑上的图让他发」；换她自己的头像权限改成和改资料卡同一套判定（先框架管理员再插件名单）；换用户自己的头像补写头像索引；拿不到图时说明改成「相册在手机上，电脑里的图够不着」。",
+  "note": "1.8.258 截屏识屏结果接入记忆库：每次识别成功（应用｜动作｜主题）写一条 kind=screen 到 memory_vault 收件箱，记忆库按「截屏」分类展示；",
   "plugin_detail": {
-    "version": "1.8.256",
-    "url": "https://aka.doubaocdn.com/s/yDUJ53mFnx",
-    "size": 251997,
-    "sha256": "7db2c9a05457cbfbdd591489505295ac1a0f5b29f7970d999bdc2e3fafec8a8d",
-    "notes": "1.8.255 识屏改用面板指定的图片转述模型（现指向百炼 qwen3.8-omni-flash，并关掉深度思考，单张约 1.2 秒），挑不到再退回名字带 omni/vl 的、最后退回当前对话模型；新增 /api/desk/who 诊断，能一眼看出识图挑了谁。"
+    "version": "1.8.257",
+    "url": "https://aka.doubaocdn.com/s/whnQpnCDN6",
+    "size": 253379,
+    "sha256": "58c13d4654a17ec1f44886944636ff10820247eef8af82b026f77de4979b9267",
+    "notes": "1.8.257 从电脑下指令换头像也能成：相册路径统一折到手机相册（C:/Users/.../Pictures、桌面、图片、相册、相机、下载都认，盘符和反斜杠剥掉），硬规则写死「相册只在手机上，电脑上的图让他发」；换她自己的头像权限改成和改资料卡同一套判定（先框架管理员再插件名单）；换用户自己的头像补写头像索引；拿不到图时说明改成「相册在手机上，电脑里的图够不着」。"
   },
   "plugins": [
     {
       "id": "astrbot_plugin_self_app",
       "name": "澜雨直连",
-      "version": "1.8.257",
-      "url": "https://aka.doubaocdn.com/s/whnQpnCDN6",
-      "size": 253379,
-      "sha256": "58c13d4654a17ec1f44886944636ff10820247eef8af82b026f77de4979b9267",
+      "version": "1.8.258",
+      "url": "https://aka.doubaocdn.com/s/kvSjA5ckLj",
+      "size": 255901,
+      "sha256": "fd1f5f07cce84ebcd682b530685d80f454600ee2bc9211919ef044bd055be096",
       "required": true,
-      "notes": "1.8.257 从电脑下指令换头像也能成：相册路径统一折到手机相册（C:/Users/.../Pictures、桌面、图片、相册、相机、下载都认，盘符和反斜杠剥掉），硬规则写死「相册只在手机上，电脑上的图让他发」；换她自己的头像权限改成和改资料卡同一套判定（先框架管理员再插件名单）；换用户自己的头像补写头像索引；拿不到图时说明改成「相册在手机上，电脑里的图够不着」。"
+      "notes": "1.8.258 截屏识屏结果接入记忆库：每次识别成功（应用｜动作｜主题）写一条 kind=screen 到 memory_vault 收件箱，记忆库按「截屏」分类展示；"
     },
     {
       "id": "astrbot_plugin_lanyu_tools",
@@ -127,11 +127,11 @@
     {
       "id": "astrbot_plugin_memory_vault",
       "name": "澜雨记忆库",
-      "version": "0.8.6",
-      "url": "https://aka.doubaocdn.com/s/JEooXlrjEK",
-      "size": 87516,
-      "sha256": "4af6ec1704badee738c441853f0d0376bd3f867c1e87d52973c66350e9eef6ca",
-      "notes": "0.8.6 收件箱新增棋局战绩通道：象棋每局的过程正常归档，最近二十局的累计战绩覆盖写成一条「象棋战绩」记忆（同标题只留最新一条，不越积越多）"
+      "version": "0.8.7",
+      "url": "https://aka.doubaocdn.com/s/8NU2hCiZjR",
+      "size": 90980,
+      "sha256": "e268b9ee3c8a0742f9125dbe8d88296b3af250d53ef5b6185b6ce64d10c8e4fc",
+      "notes": "0.8.7 修 on_llm_response 钩子挂错导致 11-20 后零新写入（collect_after_turn 恢复收集）；新增按来源分类（聊天/日记/截屏/朋友圈/手动/导入/其他，含旧数据自动回填、页面分类标签栏与计数）；收件箱朋友圈/截屏事件直接生成对应分类记忆条目（截屏需搭配 self_app 1.8.258）"
     },
     {
       "id": "astrbot_plugin_lanyu_backup",
