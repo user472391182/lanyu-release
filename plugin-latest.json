@@ -127,11 +127,11 @@
     {
       "id": "astrbot_plugin_memory_vault",
       "name": "澜雨记忆库",
-      "version": "0.8.9",
-      "url": "https://aka.doubaocdn.com/s/FGQ9o2hfJt",
-      "size": 91961,
-      "sha256": "1ee1831a6bd679afad238a7fab3defeee17321b4cc3ef8a94756afac1616bfd4",
-      "notes": "0.8.9 修默认库总落到 shared 导致看不到账号库日记与新记忆：默认库自动选唯一的账号库（含只在 _diary/_raw 里有数据的账号），下拉保留 shared 可手动切换"
+      "version": "0.8.10",
+      "url": "https://aka.doubaocdn.com/s/XUy2smCJTP",
+      "size": 92833,
+      "sha256": "2a88205d5b2a4a5bd1216b1c7940d5e64fcf54c4f0d5d8519d576c2b133d9765",
+      "notes": "0.8.10 日记栏接入 self_app 的「澜宝的日记」(selfapp_data/diary.json)：她自己写的日记按日期展示并可展开看全文，星历「看日记」下拉也能选到"
     },
     {
       "id": "astrbot_plugin_lanyu_backup",
