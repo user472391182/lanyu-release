@@ -1,28 +1,28 @@
 {
   "plugin": "astrbot_plugin_self_app",
-  "version": "1.8.258",
-  "url": "https://aka.doubaocdn.com/s/kvSjA5ckLj",
-  "size": 255901,
-  "sha256": "fd1f5f07cce84ebcd682b530685d80f454600ee2bc9211919ef044bd055be096",
+  "version": "1.8.259",
+  "url": "https://aka.doubaocdn.com/s/HUgVdqN7SU",
+  "size": 255873,
+  "sha256": "265deb5d00276e73fef598854360703736758745b363d0144f0ca0a74a5d556f",
   "layout": "flat",
-  "note": "1.8.258 截屏识屏结果接入记忆库：每次识别成功（应用｜动作｜主题）写一条 kind=screen 到 memory_vault 收件箱，记忆库按「截屏」分类展示；",
+  "note": "1.8.259 余额提醒明确归属：DeepSeek 余额是减减专门给澜宝买 token 用的 API 额度，不是减减的钱包；标题改为「澜宝自己的 token 额度提醒」，并兼容改写旧版提醒文案，避免澜宝把 token 余额说成减减的零花钱或饭钱。",
   "plugin_detail": {
-    "version": "1.8.257",
-    "url": "https://aka.doubaocdn.com/s/whnQpnCDN6",
-    "size": 253379,
-    "sha256": "58c13d4654a17ec1f44886944636ff10820247eef8af82b026f77de4979b9267",
-    "notes": "1.8.257 从电脑下指令换头像也能成：相册路径统一折到手机相册（C:/Users/.../Pictures、桌面、图片、相册、相机、下载都认，盘符和反斜杠剥掉），硬规则写死「相册只在手机上，电脑上的图让他发」；换她自己的头像权限改成和改资料卡同一套判定（先框架管理员再插件名单）；换用户自己的头像补写头像索引；拿不到图时说明改成「相册在手机上，电脑里的图够不着」。"
+    "version": "1.8.258",
+    "url": "https://aka.doubaocdn.com/s/kvSjA5ckLj",
+    "size": 255901,
+    "sha256": "fd1f5f07cce84ebcd682b530685d80f454600ee2bc9211919ef044bd055be096",
+    "notes": "1.8.258 截屏识屏结果接入记忆库：每次识别成功（应用｜动作｜主题）写一条 kind=screen 到 memory_vault 收件箱，记忆库按「截屏」分类展示；"
   },
   "plugins": [
     {
       "id": "astrbot_plugin_self_app",
       "name": "澜雨直连",
-      "version": "1.8.258",
-      "url": "https://aka.doubaocdn.com/s/kvSjA5ckLj",
-      "size": 255901,
-      "sha256": "fd1f5f07cce84ebcd682b530685d80f454600ee2bc9211919ef044bd055be096",
+      "version": "1.8.259",
+      "url": "https://aka.doubaocdn.com/s/HUgVdqN7SU",
+      "size": 255873,
+      "sha256": "265deb5d00276e73fef598854360703736758745b363d0144f0ca0a74a5d556f",
       "required": true,
-      "notes": "1.8.258 截屏识屏结果接入记忆库：每次识别成功（应用｜动作｜主题）写一条 kind=screen 到 memory_vault 收件箱，记忆库按「截屏」分类展示；"
+      "notes": "1.8.259 余额提醒明确归属：DeepSeek 余额是减减专门给澜宝买 token 用的 API 额度，不是减减的钱包；标题改为「澜宝自己的 token 额度提醒」，并兼容改写旧版提醒文案，避免澜宝把 token 余额说成减减的零花钱或饭钱。"
     },
     {
       "id": "astrbot_plugin_lanyu_tools",
@@ -141,6 +141,16 @@
       "size": 10510,
       "sha256": "05855d141aff5f4c1cc63a21edc6e4622ec84281bf83d1acbe0971a7ae79ef49",
       "notes": "仅改署名：作者「义父的插件工坊」统一改为「减减」，功能与配置零改动"
+    },
+    {
+      "id": "astrbot_plugin_deepseek_usage",
+      "name": "DeepSeek 用量管家",
+      "version": "1.2.1",
+      "url": "https://aka.doubaocdn.com/s/WWYWcVhMu6",
+      "size": 22719,
+      "sha256": "24b184c852e3044b8932d76af49de3e9d8cfc05cace26302897e4eddb424aaa0",
+      "required": false,
+      "notes": "1.2.1 低余额提醒和系统提示明确说明：DeepSeek 余额是减减给澜宝买 token 用的 API 额度，不是减减的钱包；提醒澜宝去提醒减减给 token 账户充值，而不是说减减没钱了。"
     }
   ],
   "app": {
