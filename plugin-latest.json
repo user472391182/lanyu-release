@@ -145,12 +145,12 @@
     {
       "id": "astrbot_plugin_deepseek_usage",
       "name": "DeepSeek 用量管家",
-      "version": "1.2.2",
-      "url": "https://aka.doubaocdn.com/s/DZLCR2Zxnj",
-      "size": 22759,
-      "sha256": "0dae096ec6e0cfc7e616d49cb1d19bea816519f0817c0d523f7e1ef09e8c17e2",
+      "version": "1.2.3",
+      "url": "https://aka.doubaocdn.com/s/bigGpIsQqT",
+      "size": 22877,
+      "sha256": "f635d6008351acc35c28a732f89d70b063000af3cbe0ac048c5692e2dcb20d79",
       "required": false,
-      "notes": "1.2.2 低余额提醒只后台静默递话给澜宝，不再主动推送到聊天；澜宝自己知道这是供她买 token 的额度，合适时再开口提醒。"
+      "notes": "1.2.3 同一档位预警每天最多提醒 2 次（预警线/见底线各自独立计次），兼容旧提醒计数；仍只后台静默递话给澜宝，不推聊天。"
     }
   ],
   "app": {
