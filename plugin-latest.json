@@ -1,11 +1,11 @@
 {
   "plugin": "astrbot_plugin_self_app",
-  "version": "1.8.260",
-  "url": "https://aka.doubaocdn.com/s/OvDuDCHO0T",
-  "size": 255924,
-  "sha256": "8825c1122f027402c2b81bd1093f822cf1e15a6ecd43f47a7b8508bf6cf8bc2a",
+  "version": "1.8.261",
+  "url": "https://aka.doubaocdn.com/s/P7V87K0rtV",
+  "size": 256359,
+  "sha256": "b0abff8dbd1fbd8a07368cde3c9e07afe6db22741e39e84a5c806ad559703726",
   "layout": "flat",
-  "note": "1.8.260 余额提醒改用「白饭」指代澜宝的 token 额度：白饭等于 token，是减减给澜宝买 token 充的 DeepSeek API 余额，不是减减的饭或钱包；聊天中尽量用白饭代替 token，旧版文案也自动改写。",
+  "note": "1.8.261 新增朋友圈总开关（moments_master_enabled，默认开）：关闭后澜宝不再自动发帖、刷圈评论、自动回复，被 @ 也不自动去读去评，read_moments 等朋友圈工具统一返回已关闭；减减本人在 App/网页浏览、发帖、评论、配图与未读不受影响，历史朋友圈、评论、图片和状态数据全部保留不删，重新开启即恢复。",
   "plugin_detail": {
     "version": "1.8.259",
     "url": "https://aka.doubaocdn.com/s/HUgVdqN7SU",
@@ -17,12 +17,12 @@
     {
       "id": "astrbot_plugin_self_app",
       "name": "澜雨直连",
-      "version": "1.8.260",
-      "url": "https://aka.doubaocdn.com/s/OvDuDCHO0T",
-      "size": 255924,
-      "sha256": "8825c1122f027402c2b81bd1093f822cf1e15a6ecd43f47a7b8508bf6cf8bc2a",
+      "version": "1.8.261",
+      "url": "https://aka.doubaocdn.com/s/P7V87K0rtV",
+      "size": 256359,
+      "sha256": "b0abff8dbd1fbd8a07368cde3c9e07afe6db22741e39e84a5c806ad559703726",
       "required": true,
-      "notes": "1.8.260 余额提醒改用「白饭」指代澜宝的 token 额度：白饭等于 token，是减减给澜宝买 token 充的 DeepSeek API 余额，不是减减的饭或钱包；聊天中尽量用白饭代替 token，旧版文案也自动改写。"
+      "notes": "1.8.261 新增朋友圈总开关（moments_master_enabled，默认开）：关闭后澜宝不再自动发帖、刷圈评论、自动回复，被 @ 也不自动去读去评，read_moments 等朋友圈工具统一返回已关闭；减减本人在 App/网页浏览、发帖、评论、配图与未读不受影响，历史朋友圈、评论、图片和状态数据全部保留不删，重新开启即恢复。"
     },
     {
       "id": "astrbot_plugin_lanyu_tools",
