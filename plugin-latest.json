@@ -1,11 +1,11 @@
 {
   "plugin": "astrbot_plugin_self_app",
-  "version": "1.8.262",
-  "url": "https://aka.doubaocdn.com/s/DsAhLEKlkG",
-  "size": 258069,
-  "sha256": "60efb5065ec33806dddaab47d4cb713caedc85e5f4d1a39a9a85a603bd654b63",
+  "version": "1.8.263",
+  "url": "https://aka.doubaocdn.com/s/TVdWaISdtn",
+  "size": 259116,
+  "sha256": "d27af92747bd9f2c4a9f2aaea4fad07027289322457e67d4a3a0e19b054f4910",
   "layout": "flat",
-  "note": "1.8.262 后台递话（/admin/nudge push=true）改由澜宝本人带着完整语境马上说一句，不再由孤立的催办提示词代写；发完把这句话记进旁注与记忆事件流，她自己知道说过什么，主动循环也不会紧接着再插一条；澜雨工具插件照旧只负责递话，不用改。",
+  "note": "1.8.263 给模型看的背景（通道说明/棋局/记忆/识屏）不再拼进 message_str，改走 on_llm_request 的 extra_user_content 注入，避免别的插件 filter.regex 被背景里的「桌面/壁纸」等词误触发（发朋友圈/发文件被当成搜壁纸口令）；记忆事件只记用户原文。",
   "plugin_detail": {
     "version": "1.8.259",
     "url": "https://aka.doubaocdn.com/s/HUgVdqN7SU",
@@ -17,21 +17,21 @@
     {
       "id": "astrbot_plugin_self_app",
       "name": "澜雨直连",
-      "version": "1.8.262",
-      "url": "https://aka.doubaocdn.com/s/DsAhLEKlkG",
-      "size": 258069,
-      "sha256": "60efb5065ec33806dddaab47d4cb713caedc85e5f4d1a39a9a85a603bd654b63",
+      "version": "1.8.263",
+      "url": "https://aka.doubaocdn.com/s/TVdWaISdtn",
+      "size": 259116,
+      "sha256": "d27af92747bd9f2c4a9f2aaea4fad07027289322457e67d4a3a0e19b054f4910",
       "required": true,
-      "notes": "1.8.262 后台递话（/admin/nudge push=true）改由澜宝本人带着完整语境马上说一句，不再由孤立的催办提示词代写；发完把这句话记进旁注与记忆事件流，她自己知道说过什么，主动循环也不会紧接着再插一条；澜雨工具插件照旧只负责递话，不用改。"
+      "notes": "1.8.263 给模型看的背景（通道说明/棋局/记忆/识屏）不再拼进 message_str，改走 on_llm_request 的 extra_user_content 注入，避免别的插件 filter.regex 被背景里的「桌面/壁纸」等词误触发（发朋友圈/发文件被当成搜壁纸口令）；记忆事件只记用户原文。"
     },
     {
       "id": "astrbot_plugin_lanyu_tools",
       "name": "澜雨工具服务",
-      "version": "1.0.39",
-      "url": "https://aka.doubaocdn.com/s/pZcBZ1lUeg",
-      "size": 631893,
-      "sha256": "de466e14a76d10863b41c19f3cbc19f578ac6c32383a63fc6714a2701e66b360",
-      "notes": "1.0.39 象棋每局终局落盘：战绩留最近二十局（按人分开算），并把这一局和最新汇总推进记忆库收件箱走零 token 后台通道；新增 GET /xiangqi/history 复盘接口；顺手修胜负归属（澜宝先手时红方胜要说成她赢）"
+      "version": "1.0.40",
+      "url": "https://aka.doubaocdn.com/s/1ROeeVw7FX",
+      "size": 653922,
+      "sha256": "9e108ea9db99fa8f37abc2779828f2c5496684c0dd39c8a7cfffd3da38dff105",
+      "notes": "1.0.40 壁纸口令只认用户原话：先剥掉旧版 self_app 拼在 message_str 后面的背景段和引用首行，超 40 字或提到朋友圈/动态/说说/签名/整理壁纸时不算口令，关键词与电脑/手机类型也只从原话取。"
     },
     {
       "id": "astrbot_plugin_lanyu_context",
