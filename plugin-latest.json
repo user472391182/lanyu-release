@@ -1,28 +1,28 @@
 {
   "plugin": "astrbot_plugin_self_app",
-  "version": "1.8.263",
-  "url": "https://aka.doubaocdn.com/s/TVdWaISdtn",
-  "size": 259116,
-  "sha256": "d27af92747bd9f2c4a9f2aaea4fad07027289322457e67d4a3a0e19b054f4910",
+  "version": "1.8.268",
+  "url": "https://aka.doubaocdn.com/s/hGzQpHNRui",
+  "size": 264807,
+  "sha256": "7a95a40168acf3f3c6f8bd9d17faf41f1c99bf9509276f5f1eb4bb31bb5d11a8",
   "layout": "flat",
-  "note": "1.8.263 给模型看的背景（通道说明/棋局/记忆/识屏）不再拼进 message_str，改走 on_llm_request 的 extra_user_content 注入，避免别的插件 filter.regex 被背景里的「桌面/壁纸」等词误触发（发朋友圈/发文件被当成搜壁纸口令）；记忆事件只记用户原文。",
+  "note": "1.8.268 修语音气泡重复：给缓存语音补文字时不再往 audio 段塞 text（会破坏桌面端按签名去重、补拉回来被存成两条），改挂缓存条目顶层 voice_text；并包含 264-267 的省略号回复拦截/句首省略号剥离与主动消息不重答旧问题。",
   "plugin_detail": {
-    "version": "1.8.259",
-    "url": "https://aka.doubaocdn.com/s/HUgVdqN7SU",
-    "size": 255873,
-    "sha256": "265deb5d00276e73fef598854360703736758745b363d0144f0ca0a74a5d556f",
-    "notes": "1.8.259 余额提醒明确归属：DeepSeek 余额是减减专门给澜宝买 token 用的 API 额度，不是减减的钱包；标题改为「澜宝自己的 token 额度提醒」，并兼容改写旧版提醒文案，避免澜宝把 token 余额说成减减的零花钱或饭钱。"
+    "version": "1.8.268",
+    "url": "https://aka.doubaocdn.com/s/hGzQpHNRui",
+    "size": 264807,
+    "sha256": "7a95a40168acf3f3c6f8bd9d17faf41f1c99bf9509276f5f1eb4bb31bb5d11a8",
+    "notes": "1.8.268 修语音气泡重复：给缓存语音补文字时不再往 audio 段塞 text（会破坏桌面端按签名去重、补拉回来被存成两条），改挂缓存条目顶层 voice_text；并包含 264-267 的省略号回复拦截/句首省略号剥离与主动消息不重答旧问题。"
   },
   "plugins": [
     {
       "id": "astrbot_plugin_self_app",
       "name": "澜雨直连",
-      "version": "1.8.263",
-      "url": "https://aka.doubaocdn.com/s/TVdWaISdtn",
-      "size": 259116,
-      "sha256": "d27af92747bd9f2c4a9f2aaea4fad07027289322457e67d4a3a0e19b054f4910",
+      "version": "1.8.268",
+      "url": "https://aka.doubaocdn.com/s/hGzQpHNRui",
+      "size": 264807,
+      "sha256": "7a95a40168acf3f3c6f8bd9d17faf41f1c99bf9509276f5f1eb4bb31bb5d11a8",
       "required": true,
-      "notes": "1.8.263 给模型看的背景（通道说明/棋局/记忆/识屏）不再拼进 message_str，改走 on_llm_request 的 extra_user_content 注入，避免别的插件 filter.regex 被背景里的「桌面/壁纸」等词误触发（发朋友圈/发文件被当成搜壁纸口令）；记忆事件只记用户原文。"
+      "notes": "1.8.268 修语音气泡重复：给缓存语音补文字时不再往 audio 段塞 text（会破坏桌面端按签名去重、补拉回来被存成两条），改挂缓存条目顶层 voice_text；并包含 264-267 的省略号回复拦截/句首省略号剥离与主动消息不重答旧问题。"
     },
     {
       "id": "astrbot_plugin_lanyu_tools",
