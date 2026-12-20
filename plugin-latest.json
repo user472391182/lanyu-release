@@ -154,11 +154,11 @@
     }
   ],
   "app": {
-    "versionCode": 176,
-    "versionName": "3.1.3-lanyu176",
-    "url": "https://aka.doubaocdn.com/s/ysfkqKCZUQ",
-    "size": 123535774,
-    "sha256": "3dba89d6edf4a3cd68e69f91e41d598d28fc5270590e9c28fa3afa43696254b7",
-    "notes": "3.1.3-lanyu176：修复开启公网访问时总是随机重置 AstrBot 面板密码；只在仍为默认密码时自动生成一次随机密码，已设置的密码会保留；保留手动「重新生成面板密码」按钮，凭据本地保存重新打开仍可显示"
+    "versionCode": 177,
+    "versionName": "3.1.4-lanyu177",
+    "url": "https://aka.doubaocdn.com/s/lyrOx0NHTc",
+    "size": 123536998,
+    "sha256": "314195b878edd481b3ae62306b1e8d4f1da70f62de60651ca133c9030245aed7",
+    "notes": "3.1.4-lanyu177：修复聊天语音播放完后过一会儿再次点击听不了的问题；播放结束重置加载状态，重播前重新加载音源，恢复失败自动兜底重播，切换语音时清理旧播放器状态"
   }
 }
