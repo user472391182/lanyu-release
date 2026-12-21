@@ -164,11 +164,11 @@
     }
   ],
   "app": {
-    "versionCode": 178,
-    "versionName": "3.1.4-lanyu178",
-    "url": "https://aka.doubaocdn.com/s/l78zqg6nRc",
-    "size": 124292558,
-    "sha256": "da24388d9d07312a25a03ba67ba3459f16158ca6412a61eadde4669b4ac8738d",
-    "notes": "3.1.4-lanyu178：修复「澜宝状态」页立绘与真实睡眠状态不同步：睡着严格锁定睡眠循环，哄睡等待心跳期间保持入睡中、唤醒按正在醒来过渡，自然醒补播起身动作；需要同时更新 self_app 1.8.270。喂水动作改回吃西瓜（water.webp），与桌面端/桌宠一致"
+    "versionCode": 179,
+    "versionName": "3.1.4-lanyu179",
+    "url": "https://aka.doubaocdn.com/s/vO4HS4iQos",
+    "size": 124303914,
+    "sha256": "5375bf5876cfcfe346bc29bdbdfb7fbcb3e0b923bffdc8b3bd7b86e82931ccee",
+    "notes": "3.1.4-lanyu179：恢复底部系统导航栏并适配底部安全区，修复上滑切后台失效；切到其他标签页/退后台时暂停状态页轮询与立绘动画，桌宠只同步变化、限制在系统手势区上方；修复开屏动画阶段页面销毁竞态并推迟 AstrBot 预热；新增启动/崩溃黑匣子日志（Android/data/com.lanyu.app/files/logs/startup.log、crash.log）"
   }
 }
