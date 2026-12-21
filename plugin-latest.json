@@ -17,12 +17,12 @@
     {
       "id": "astrbot_plugin_self_app",
       "name": "澜雨直连",
-      "version": "1.8.269",
-      "url": "https://aka.doubaocdn.com/s/AJwow3TKc6",
-      "size": 264543,
-      "sha256": "ed5b4119158f138e127505804de355697a50cb0cfbc573ac33c8c8e1a05238c2",
+      "version": "1.8.270",
+      "url": "https://aka.doubaocdn.com/s/NANOxpSC7A",
+      "size": 264921,
+      "sha256": "c6a39989382052f77f23f38814ac71dfea922366a4d8d11460332580f35ed201",
       "required": true,
-      "notes": "1.8.269 修澜雨桌面桌宠删图标：桌宠补 desk_result 回执（成功/没找到/重名歧义/忙/出错），工具等回执延长到 25 秒；指令投出即记账不再按句子兜底二次派活，兜底也带 tid；重名不删回候选，配合澜雨桌面 3.1.20。"
+      "notes": "1.8.270 修澜雨 App「澜宝状态」页立绘与真实睡眠状态不同步：lanbao_ui.json 若比 state.json 旧，状态接口立即按 state.json 现场计算快照，不再等心跳刷新；哄睡/唤醒后能及时拿到 asleep 变化。配合澜雨 App 3.1.4-lanyu178。"
     },
     {
       "id": "astrbot_plugin_lanyu_tools",
@@ -164,11 +164,11 @@
     }
   ],
   "app": {
-    "versionCode": 177,
-    "versionName": "3.1.4-lanyu177",
-    "url": "https://aka.doubaocdn.com/s/lyrOx0NHTc",
-    "size": 123536998,
-    "sha256": "314195b878edd481b3ae62306b1e8d4f1da70f62de60651ca133c9030245aed7",
-    "notes": "3.1.4-lanyu177：修复聊天语音播放完后过一会儿再次点击听不了的问题；播放结束重置加载状态，重播前重新加载音源，恢复失败自动兜底重播，切换语音时清理旧播放器状态"
+    "versionCode": 178,
+    "versionName": "3.1.4-lanyu178",
+    "url": "https://aka.doubaocdn.com/s/l78zqg6nRc",
+    "size": 124292558,
+    "sha256": "da24388d9d07312a25a03ba67ba3459f16158ca6412a61eadde4669b4ac8738d",
+    "notes": "3.1.4-lanyu178：修复「澜宝状态」页立绘与真实睡眠状态不同步：睡着严格锁定睡眠循环，哄睡等待心跳期间保持入睡中、唤醒按正在醒来过渡，自然醒补播起身动作；需要同时更新 self_app 1.8.270。喂水动作改回吃西瓜（water.webp），与桌面端/桌宠一致"
   }
 }
