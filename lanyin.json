@@ -1,13 +1,13 @@
 {
-  "versionCode": 26,
-  "versionName": "1.7.16",
-  "url": "https://cdn.jsdelivr.net/gh/user472391182/lanyu-release@main/apk/lanyin-1.7.16.apk",
+  "versionCode": 27,
+  "versionName": "1.7.17",
+  "url": "https://cdn.jsdelivr.net/gh/user472391182/lanyu-release@main/apk/lanyin-1.7.17.apk",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/user472391182/lanyu-release@main/apk/lanyin-1.7.16.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/user472391182/lanyu-release/main/apk/lanyin-1.7.16.apk",
-    "https://raw.githubusercontent.com/user472391182/lanyu-release/main/apk/lanyin-1.7.16.apk"
+    "https://cdn.jsdelivr.net/gh/user472391182/lanyu-release@main/apk/lanyin-1.7.17.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/user472391182/lanyu-release/main/apk/lanyin-1.7.17.apk",
+    "https://raw.githubusercontent.com/user472391182/lanyu-release/main/apk/lanyin-1.7.17.apk"
   ],
-  "size": 1400500,
-  "sha256": "042f585ff0b4e3c574f43d3c31d1991cd392a5249583679ee5157487a35aee96",
-  "notes": "1.7.16：修好音乐下载——播放时解析出的直链会回写到当前播放项，点下载不再提示「当前没有可下载的音频」；直链为空时现场重新解析，旧链失效自动换源重试一次；按音源域名补 Referer，避免 CDN 防盗链拦截。"
+  "size": 1428117,
+  "sha256": "11cbda616930a3e4439e17ce8fddb52253851d5c52a4c911efb9e5882eb771cc",
+  "notes": "1.7.17：播放页换装液态玻璃——水面面板去掉四边硬边、边缘自然融化；歌词改为卡拉OK逐字扫亮（按真实播放进度走，不再一格一跳），换行滚动改成减速缓动、上下行带景深缩放，顺滑不生硬，并去掉歌词倒影；歌词整体上移、封面与歌词区比例重排；新增播放页自定义背景与自定义唱片封面（支持图片和视频），背景模糊度可调；修复此前水面整块变绿的异常。"
 }
