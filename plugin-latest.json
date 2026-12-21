@@ -155,12 +155,12 @@
     {
       "id": "astrbot_plugin_emotion_study",
       "name": "情感自习",
-      "version": "1.0.1",
-      "url": "https://aka.doubaocdn.com/s/dMNYQ3xjGA",
-      "size": 52687,
-      "sha256": "185201ce98de4d7fb2eef28bb2f7bb892ebee6730f076028e0f193117e697fb4",
+      "version": "1.0.2",
+      "url": "https://aka.doubaocdn.com/s/UcAv3Hm1CA",
+      "size": 73588,
+      "sha256": "747b0c8b43d2a1083a68f5fb9769916c3713a1f11160d55cb36655b7142b489c",
       "required": false,
-      "notes": "1.0.1 新增只读联动澜宝情绪（默认权重：情感自习 70 : 澜宝情绪 30）与独立情感事件库 emotion_events.db；复盘时参考历史相似事件；新增 情感库 状态 / 情感库 事件 命令。"
+      "notes": "1.0.2 新增 AstrBot 后台管理页面（概览 / 卡片库 / 候选卡 / 情感事件 / 注入记录），支持搜索筛选、分页、详情弹窗，可直接在页面通过或丢弃候选卡并回填事件关联；补齐后台 Web API 与存储分页/搜索/统计方法。"
     }
   ],
   "app": {
