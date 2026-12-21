@@ -151,6 +151,16 @@
       "sha256": "ecbb48d95822d3e341ff848337ace91794d3143f1c3667966d15aea2dad23b51",
       "required": false,
       "notes": "1.2.6 余额查询支持中转站：官方走 /user/balance，WorldCodes 等 sub2api 中转走 /v1/usage（balance/remaining + 今日 actual_cost）；新增 balance_api 配置（auto/official/relay），自动从同域名的提供商取 key；美元账户时 20/5 元口径预警线自动折算成 3/1 美元，避免误报「白饭没了」。"
+    },
+    {
+      "id": "astrbot_plugin_emotion_study",
+      "name": "情感自习",
+      "version": "1.0.1",
+      "url": "https://aka.doubaocdn.com/s/dMNYQ3xjGA",
+      "size": 52687,
+      "sha256": "185201ce98de4d7fb2eef28bb2f7bb892ebee6730f076028e0f193117e697fb4",
+      "required": false,
+      "notes": "1.0.1 新增只读联动澜宝情绪（默认权重：情感自习 70 : 澜宝情绪 30）与独立情感事件库 emotion_events.db；复盘时参考历史相似事件；新增 情感库 状态 / 情感库 事件 命令。"
     }
   ],
   "app": {
