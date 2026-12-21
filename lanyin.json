@@ -1,13 +1,13 @@
 {
-  "versionCode": 27,
-  "versionName": "1.7.17",
-  "url": "https://cdn.jsdelivr.net/gh/user472391182/lanyu-release@main/apk/lanyin-1.7.17.apk",
+  "versionCode": 28,
+  "versionName": "1.7.18",
+  "url": "https://cdn.jsdelivr.net/gh/user472391182/lanyu-release@main/apk/lanyin-1.7.18.apk",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/user472391182/lanyu-release@main/apk/lanyin-1.7.17.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/user472391182/lanyu-release/main/apk/lanyin-1.7.17.apk",
-    "https://raw.githubusercontent.com/user472391182/lanyu-release/main/apk/lanyin-1.7.17.apk"
+    "https://cdn.jsdelivr.net/gh/user472391182/lanyu-release@main/apk/lanyin-1.7.18.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/user472391182/lanyu-release/main/apk/lanyin-1.7.18.apk",
+    "https://raw.githubusercontent.com/user472391182/lanyu-release/main/apk/lanyin-1.7.18.apk"
   ],
-  "size": 1428117,
-  "sha256": "11cbda616930a3e4439e17ce8fddb52253851d5c52a4c911efb9e5882eb771cc",
-  "notes": "1.7.17：播放页换装液态玻璃——水面面板去掉四边硬边、边缘自然融化；歌词改为卡拉OK逐字扫亮（按真实播放进度走，不再一格一跳），换行滚动改成减速缓动、上下行带景深缩放，顺滑不生硬，并去掉歌词倒影；歌词整体上移、封面与歌词区比例重排；新增播放页自定义背景与自定义唱片封面（支持图片和视频），背景模糊度可调；修复此前水面整块变绿的异常。"
+  "size": 1428561,
+  "sha256": "ecf7f0d3a73ffcfc16b3c55c972782739045b3fb37dda8d3b2061fb73822db0b",
+  "notes": "1.7.18：修复唱片底部被裁——唱片直径改为按封面区实际可用空间自适应收缩并居中，长屏短屏都能显示完整圆盘。其余同 1.7.17：液态玻璃播放页（水面面板无硬边）、卡拉OK逐字扫亮、歌词减速缓动+景深、去歌词倒影、歌词上移、自定义背景/唱片封面（图片和视频）、背景模糊度可调。"
 }
