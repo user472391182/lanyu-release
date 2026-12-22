@@ -165,12 +165,12 @@
     {
       "id": "astrbot_plugin_lanyu_douyin",
       "name": "澜雨抖音",
-      "version": "0.3.1",
-      "url": "https://aka.doubaocdn.com/s/YWL86LLjKG",
-      "size": 25350,
-      "sha256": "8388884390d4d43444f7534b5a5e51eb9ea36060bb6d41c9e029b52c304d134d",
+      "version": "0.4.0",
+      "url": "https://aka.doubaocdn.com/s/1Osa7qsbCm",
+      "size": 26106,
+      "sha256": "d8b676cd4e7eab07de9e646fdbc5c272056da48ff82003773b2cc1a0f23e8ab3",
       "required": false,
-      "notes": "0.3.1：私信新增改按完整消息顺序指纹重叠判断，只认已知尾部之后真正新增的消息；旧消息重新出现、读取窗口变化或页面只渲染一部分时只静默重建基线，不再误报旧消息，也不往聊天里发提醒；升级后自动清空旧版计数基线和待回复队列并重新静默建基线。"
+      "notes": "0.4.0：新私信/新评论不再由插件后台直接调模型生成并发送，改为后台检测后触发澜宝的一轮完整对话，由澜宝自己决定是否回复、并本人调用 douyin_dm_send / douyin_comment_reply 发送；回复与处理过程写入澜宝对话历史，后续能记得；后台触发轮次直接放行发送，手动场景仍保留 confirm 草稿确认；不往减减聊天框发提醒。"
     }
   ],
   "app": {
