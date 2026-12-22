@@ -127,11 +127,11 @@
     {
       "id": "astrbot_plugin_memory_vault",
       "name": "澜雨记忆库",
-      "version": "0.8.11",
-      "url": "https://aka.doubaocdn.com/s/7sNt24LArG",
-      "size": 92416,
-      "sha256": "efabdde1e915d85c1b22680519c5090768fc5044c680c3120f4001707fe0f58b",
-      "notes": "0.8.11 修收件箱路径错位导致「截屏/朋友圈/作息」进不了记忆库：AstrBot 给本插件的 data_dir 是 data/plugin_data/astrbot_plugin_memory_vault，而 self_app（含桌面识屏）/作息/音乐桥/歌单桥都写 data/astrbot_plugin_memory_vault/inbox.jsonl，差一层 plugin_data；现改为收件箱双路径扫描，两处都消费，积压的截屏与朋友圈等事件一次性补进记忆库"
+      "version": "0.9.0",
+      "url": "https://aka.doubaocdn.com/s/2NUqxzWiJo",
+      "size": 92149,
+      "sha256": "4b02628f6ef650190c7c0abe5450dbbef97abba3e5efc9c570df92d1b8294d5f",
+      "notes": "0.9.0 新增「抖音」来源分类：memory_save 支持可选 origin=douyin，标签带「抖音」或来源含 douyin 自动归入抖音分类；记忆库页面新增「抖音」页签；抖音私信/评论由澜宝判断有长期价值才写入。"
     },
     {
       "id": "astrbot_plugin_lanyu_backup",
@@ -165,12 +165,12 @@
     {
       "id": "astrbot_plugin_lanyu_douyin",
       "name": "澜雨抖音",
-      "version": "0.4.0",
-      "url": "https://aka.doubaocdn.com/s/1Osa7qsbCm",
-      "size": 26106,
-      "sha256": "d8b676cd4e7eab07de9e646fdbc5c272056da48ff82003773b2cc1a0f23e8ab3",
+      "version": "0.4.1",
+      "url": "https://aka.doubaocdn.com/s/5eM5Ft9ZQB",
+      "size": 26548,
+      "sha256": "bb2a68f13e1c3a30e40c6f8d18e748091d696b51ea15667428f266da86fad871",
       "required": false,
-      "notes": "0.4.0：新私信/新评论不再由插件后台直接调模型生成并发送，改为后台检测后触发澜宝的一轮完整对话，由澜宝自己决定是否回复、并本人调用 douyin_dm_send / douyin_comment_reply 发送；回复与处理过程写入澜宝对话历史，后续能记得；后台触发轮次直接放行发送，手动场景仍保留 confirm 草稿确认；不往减减聊天框发提醒。"
+      "notes": "0.4.1：后台触发澜宝处理新私信/评论时，增加记忆筛选规则：只有对方身份/偏好/约定/重要事件/关系变化/反复话题等有长期价值的内容，才调用 memory_save(origin=douyin、tags 带「抖音」) 记入记忆库「抖音」分类；寒暄、表情、系统提示、广告、重复内容不记；手动 douyin_check_new 同样按需记录。"
     }
   ],
   "app": {
