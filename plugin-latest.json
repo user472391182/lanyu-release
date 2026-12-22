@@ -165,12 +165,12 @@
     {
       "id": "astrbot_plugin_lanyu_douyin",
       "name": "澜雨抖音",
-      "version": "0.2.0",
-      "url": "https://aka.doubaocdn.com/s/lxQpA1gT0G",
-      "size": 19300,
-      "sha256": "dc8b496291a43dad69d1af18c473fd417621ce53658c2b1d20ed25c39bbadec4",
+      "version": "0.3.0",
+      "url": "https://aka.doubaocdn.com/s/uMGu49vHlJ",
+      "size": 24305,
+      "sha256": "4c6002cb9d74f167c867d967707ed59f7cd41c715c4f6ecf3249e20fe015409a",
       "required": false,
-      "notes": "0.2.0：通过澜雨桌面网桥读取/回复抖音私信与评论；支持静默10分钟/活跃30秒轮询、新私信/新评论提醒和聊天内主动检测 douyin_check_new；新增 AstrBot 后台可配置的回复私信白名单（sec_uid）与回复评论白名单（评论作者 uid）。"
+      "notes": "0.3.0：有新私信/新评论时由澜宝自动生成并发送回复，不再往用户聊天里发提醒；首次连接/升级静默建立基线不补回历史消息；保留静默10分钟/活跃30秒轮询、聊天内主动检测，以及后台可配置的私信/评论白名单。"
     }
   ],
   "app": {
