@@ -161,6 +161,16 @@
       "sha256": "747b0c8b43d2a1083a68f5fb9769916c3713a1f11160d55cb36655b7142b489c",
       "required": false,
       "notes": "1.0.2 新增 AstrBot 后台管理页面（概览 / 卡片库 / 候选卡 / 情感事件 / 注入记录），支持搜索筛选、分页、详情弹窗，可直接在页面通过或丢弃候选卡并回填事件关联；补齐后台 Web API 与存储分页/搜索/统计方法。"
+    },
+    {
+      "id": "astrbot_plugin_lanyu_douyin",
+      "name": "澜雨抖音",
+      "version": "0.2.0",
+      "url": "https://aka.doubaocdn.com/s/lxQpA1gT0G",
+      "size": 19300,
+      "sha256": "dc8b496291a43dad69d1af18c473fd417621ce53658c2b1d20ed25c39bbadec4",
+      "required": false,
+      "notes": "0.2.0：通过澜雨桌面网桥读取/回复抖音私信与评论；支持静默10分钟/活跃30秒轮询、新私信/新评论提醒和聊天内主动检测 douyin_check_new；新增 AstrBot 后台可配置的回复私信白名单（sec_uid）与回复评论白名单（评论作者 uid）。"
     }
   ],
   "app": {
