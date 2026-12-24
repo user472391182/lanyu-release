@@ -1,28 +1,28 @@
 {
   "plugin": "astrbot_plugin_self_app",
-  "version": "1.8.269",
-  "url": "https://aka.doubaocdn.com/s/AJwow3TKc6",
-  "size": 264543,
-  "sha256": "ed5b4119158f138e127505804de355697a50cb0cfbc573ac33c8c8e1a05238c2",
+  "version": "1.8.271",
+  "url": "https://aka.doubaocdn.com/s/1tnWNLqMDp",
+  "size": 266361,
+  "sha256": "e797814c4ca2b437a780deb2083f1fb1fdc88590b3513ca8fa1f6692c4d90e53",
   "layout": "flat",
-  "note": "1.8.269 修澜雨桌面桌宠删图标：桌宠补 desk_result 回执（成功/没找到/重名歧义/忙/出错），工具等回执延长到 25 秒；指令投出即记账不再按句子兜底二次派活，兜底也带 tid；重名不删回候选，配合澜雨桌面 3.1.20。",
+  "note": "1.8.271 修主动消息澜宝不知道：主动招呼和后台递话发出时记下原话，用户下一句接话时一次性补进模型背景，澜宝能顺着自己刚主动说过的话回应，不会装作没发过。",
   "plugin_detail": {
-    "version": "1.8.269",
-    "url": "https://aka.doubaocdn.com/s/AJwow3TKc6",
-    "size": 264543,
-    "sha256": "ed5b4119158f138e127505804de355697a50cb0cfbc573ac33c8c8e1a05238c2",
-    "notes": "1.8.269 修澜雨桌面桌宠删图标：桌宠补 desk_result 回执（成功/没找到/重名歧义/忙/出错），工具等回执延长到 25 秒；指令投出即记账不再按句子兜底二次派活，兜底也带 tid；重名不删回候选，配合澜雨桌面 3.1.20。"
+    "version": "1.8.271",
+    "url": "https://aka.doubaocdn.com/s/1tnWNLqMDp",
+    "size": 266361,
+    "sha256": "e797814c4ca2b437a780deb2083f1fb1fdc88590b3513ca8fa1f6692c4d90e53",
+    "notes": "1.8.271 修主动消息澜宝不知道：主动招呼和后台递话发出时记下原话，用户下一句接话时一次性补进模型背景，澜宝能顺着自己刚主动说过的话回应，不会装作没发过。"
   },
   "plugins": [
     {
       "id": "astrbot_plugin_self_app",
       "name": "澜雨直连",
-      "version": "1.8.270",
-      "url": "https://aka.doubaocdn.com/s/NANOxpSC7A",
-      "size": 264921,
-      "sha256": "c6a39989382052f77f23f38814ac71dfea922366a4d8d11460332580f35ed201",
+      "version": "1.8.271",
+      "url": "https://aka.doubaocdn.com/s/1tnWNLqMDp",
+      "size": 266361,
+      "sha256": "e797814c4ca2b437a780deb2083f1fb1fdc88590b3513ca8fa1f6692c4d90e53",
       "required": true,
-      "notes": "1.8.270 修澜雨 App「澜宝状态」页立绘与真实睡眠状态不同步：lanbao_ui.json 若比 state.json 旧，状态接口立即按 state.json 现场计算快照，不再等心跳刷新；哄睡/唤醒后能及时拿到 asleep 变化。配合澜雨 App 3.1.4-lanyu178。"
+      "notes": "1.8.271 修主动消息澜宝不知道：主动招呼和后台递话发出时记下原话，用户下一句接话时一次性补进模型背景，澜宝能顺着自己刚主动说过的话回应，不会装作没发过。"
     },
     {
       "id": "astrbot_plugin_lanyu_tools",
