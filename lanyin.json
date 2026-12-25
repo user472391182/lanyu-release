@@ -1,13 +1,13 @@
 {
-  "versionCode": 31,
-  "versionName": "1.7.21",
-  "url": "https://cdn.jsdelivr.net/gh/user472391182/lanyu-release@main/apk/lanyin-1.7.21.apk",
+  "versionCode": 32,
+  "versionName": "1.7.22",
+  "url": "https://cdn.jsdelivr.net/gh/user472391182/lanyu-release@main/apk/lanyin-1.7.22.apk",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/user472391182/lanyu-release@main/apk/lanyin-1.7.21.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/user472391182/lanyu-release/main/apk/lanyin-1.7.21.apk",
-    "https://raw.githubusercontent.com/user472391182/lanyu-release/main/apk/lanyin-1.7.21.apk"
+    "https://cdn.jsdelivr.net/gh/user472391182/lanyu-release@main/apk/lanyin-1.7.22.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/user472391182/lanyu-release/main/apk/lanyin-1.7.22.apk",
+    "https://raw.githubusercontent.com/user472391182/lanyu-release/main/apk/lanyin-1.7.22.apk"
   ],
-  "size": 1442129,
-  "sha256": "4e4ef1f7f88c5145ea09e32070bf7baf5e3dfdb18270cb59482230a58d7cab8a",
-  "notes": "1.7.21：全局液态玻璃改为真实采样背景（按钮、搜索框、搜索历史/分类标签、行卡片统一走背景纹理+折射高光，不再是白塑料实心块）；修复底部导航上方空玻璃条，迷你播放条只在播放音乐时显示；书架米黄色只保留在电子书页，其余页面默认改回清透冷白渐变并保留深色页面独立底色。"
+  "size": 1442749,
+  "sha256": "e86142cb0ef6ebaa8dadfd92134f19d545f6c89dbcaf6b08e459f805929db6fd",
+  "notes": "1.7.22：修复液态玻璃背景纹理矩阵缩放/偏移写反导致的上下断层、拉伸条纹和底部导航变深灰实心；自定义壁纸下页面文字切换为白色加细阴影，按钮/搜索框/标签/卡片/底栏统一清透液态玻璃采样真实背景并做折射高光，不再用奶白磨砂；追剧页顶部与海报网格改为整页滚动，避免滚动时第一行海报被硬切看起来像被背景盖住。"
 }
