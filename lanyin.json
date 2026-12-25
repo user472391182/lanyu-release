@@ -1,13 +1,13 @@
 {
-  "versionCode": 28,
-  "versionName": "1.7.18",
-  "url": "https://cdn.jsdelivr.net/gh/user472391182/lanyu-release@main/apk/lanyin-1.7.18.apk",
+  "versionCode": 29,
+  "versionName": "1.7.19",
+  "url": "https://cdn.jsdelivr.net/gh/user472391182/lanyu-release@main/apk/lanyin-1.7.19.apk",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/user472391182/lanyu-release@main/apk/lanyin-1.7.18.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/user472391182/lanyu-release/main/apk/lanyin-1.7.18.apk",
-    "https://raw.githubusercontent.com/user472391182/lanyu-release/main/apk/lanyin-1.7.18.apk"
+    "https://cdn.jsdelivr.net/gh/user472391182/lanyu-release@main/apk/lanyin-1.7.19.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/user472391182/lanyu-release/main/apk/lanyin-1.7.19.apk",
+    "https://raw.githubusercontent.com/user472391182/lanyu-release/main/apk/lanyin-1.7.19.apk"
   ],
-  "size": 1428561,
-  "sha256": "ecf7f0d3a73ffcfc16b3c55c972782739045b3fb37dda8d3b2061fb73822db0b",
-  "notes": "1.7.18：修复唱片底部被裁——唱片直径改为按封面区实际可用空间自适应收缩并居中，长屏短屏都能显示完整圆盘。其余同 1.7.17：液态玻璃播放页（水面面板无硬边）、卡拉OK逐字扫亮、歌词减速缓动+景深、去歌词倒影、歌词上移、自定义背景/唱片封面（图片和视频）、背景模糊度可调。"
+  "size": 1429745,
+  "sha256": "f80f9420d707b6a03794ceca3ef63b94ba7b77f5363dceff190fcfa29a196805",
+  "notes": "1.7.19：基于 1.7.18 合并无损音源增强。QQ 无损优先 vkeys 14（臻品母带 2.0）→10（SQ 无损）→落雪→9 兜底；酷我无损优先官方签名接口取真 FLAC（校验 bitrate>1 且 .flac），失败回落插件再 320k；修正 206 Range 响应总长度解析，无损档上限放宽到 300MB。"
 }
