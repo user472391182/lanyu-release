@@ -1,13 +1,13 @@
 {
-  "versionCode": 29,
-  "versionName": "1.7.19",
-  "url": "https://cdn.jsdelivr.net/gh/user472391182/lanyu-release@main/apk/lanyin-1.7.19.apk",
+  "versionCode": 30,
+  "versionName": "1.7.20",
+  "url": "https://cdn.jsdelivr.net/gh/user472391182/lanyu-release@main/apk/lanyin-1.7.20.apk",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/user472391182/lanyu-release@main/apk/lanyin-1.7.19.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/user472391182/lanyu-release/main/apk/lanyin-1.7.19.apk",
-    "https://raw.githubusercontent.com/user472391182/lanyu-release/main/apk/lanyin-1.7.19.apk"
+    "https://cdn.jsdelivr.net/gh/user472391182/lanyu-release@main/apk/lanyin-1.7.20.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/user472391182/lanyu-release/main/apk/lanyin-1.7.20.apk",
+    "https://raw.githubusercontent.com/user472391182/lanyu-release/main/apk/lanyin-1.7.20.apk"
   ],
-  "size": 1429745,
-  "sha256": "f80f9420d707b6a03794ceca3ef63b94ba7b77f5363dceff190fcfa29a196805",
-  "notes": "1.7.19：基于 1.7.18 合并无损音源增强。QQ 无损优先 vkeys 14（臻品母带 2.0）→10（SQ 无损）→落雪→9 兜底；酷我无损优先官方签名接口取真 FLAC（校验 bitrate>1 且 .flac），失败回落插件再 320k；修正 206 Range 响应总长度解析，无损档上限放宽到 300MB。"
+  "size": 1438001,
+  "sha256": "8fc59a0130ed40cf8d559a4835ea2fe3290d16e7cadadfada560808b5fb3eb5c",
+  "notes": "1.7.20：电子书书架改版——3 列封面墙（3:4 封面、书名+作者，无封面显示书名占位），暖米纸浅色背景配全局液态玻璃；修正封面字段被详情页链接误填的问题，无封面时按书名+作者走豆瓣兜底取书封；跨源整合封面择优、内容源兜底，以内容优先；记忆阅读进度、续读上次章节；书架长按可移出。保留 1.7.19 无损音源增强（QQ 14→10→落雪→9、酷我官方签名 FLAC、Range 总长修正、无损上限 300MB）。"
 }
