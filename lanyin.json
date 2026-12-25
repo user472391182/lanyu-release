@@ -1,13 +1,13 @@
 {
-  "versionCode": 30,
-  "versionName": "1.7.20",
-  "url": "https://cdn.jsdelivr.net/gh/user472391182/lanyu-release@main/apk/lanyin-1.7.20.apk",
+  "versionCode": 31,
+  "versionName": "1.7.21",
+  "url": "https://cdn.jsdelivr.net/gh/user472391182/lanyu-release@main/apk/lanyin-1.7.21.apk",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/user472391182/lanyu-release@main/apk/lanyin-1.7.20.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/user472391182/lanyu-release/main/apk/lanyin-1.7.20.apk",
-    "https://raw.githubusercontent.com/user472391182/lanyu-release/main/apk/lanyin-1.7.20.apk"
+    "https://cdn.jsdelivr.net/gh/user472391182/lanyu-release@main/apk/lanyin-1.7.21.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/user472391182/lanyu-release/main/apk/lanyin-1.7.21.apk",
+    "https://raw.githubusercontent.com/user472391182/lanyu-release/main/apk/lanyin-1.7.21.apk"
   ],
-  "size": 1438001,
-  "sha256": "8fc59a0130ed40cf8d559a4835ea2fe3290d16e7cadadfada560808b5fb3eb5c",
-  "notes": "1.7.20：电子书书架改版——3 列封面墙（3:4 封面、书名+作者，无封面显示书名占位），暖米纸浅色背景配全局液态玻璃；修正封面字段被详情页链接误填的问题，无封面时按书名+作者走豆瓣兜底取书封；跨源整合封面择优、内容源兜底，以内容优先；记忆阅读进度、续读上次章节；书架长按可移出。保留 1.7.19 无损音源增强（QQ 14→10→落雪→9、酷我官方签名 FLAC、Range 总长修正、无损上限 300MB）。"
+  "size": 1442129,
+  "sha256": "4e4ef1f7f88c5145ea09e32070bf7baf5e3dfdb18270cb59482230a58d7cab8a",
+  "notes": "1.7.21：全局液态玻璃改为真实采样背景（按钮、搜索框、搜索历史/分类标签、行卡片统一走背景纹理+折射高光，不再是白塑料实心块）；修复底部导航上方空玻璃条，迷你播放条只在播放音乐时显示；书架米黄色只保留在电子书页，其余页面默认改回清透冷白渐变并保留深色页面独立底色。"
 }
