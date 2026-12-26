@@ -1,28 +1,28 @@
 {
   "plugin": "astrbot_plugin_self_app",
-  "version": "1.8.273",
-  "url": "https://aka.doubaocdn.com/s/neVZwFmGIi",
-  "size": 266453,
-  "sha256": "3f3ed1fc11bf0685421e0f6aa10742b24db731f38eb21be2ed54fc119c48388b",
+  "version": "1.8.274",
+  "url": "https://aka.doubaocdn.com/s/xsI3UXRIAX",
+  "size": 268718,
+  "sha256": "4c6b23925d86e1c0f3f10a70b7e3611023603e06ed606968b1be1f9c676cdf7b",
   "layout": "flat",
-  "note": "1.8.273 修旧棋局被当成今天下的：board_status 区分实时与历史战绩并显示完整日期；棋局注入按真实终局时间判断时效，过期快照不再说「现在/下棋途中」，并写明历史日期与执子方。",
+  "note": "1.8.274 修同一轮先直发一句再回一句：在澜雨 App 普通聊天里拦截 send_message_to_user 纯文字直发，统一并入最终回复；补出站兜底，避免前后两句口气对不上。",
   "plugin_detail": {
-    "version": "1.8.273",
-    "url": "https://aka.doubaocdn.com/s/neVZwFmGIi",
-    "size": 266453,
-    "sha256": "3f3ed1fc11bf0685421e0f6aa10742b24db731f38eb21be2ed54fc119c48388b",
-    "notes": "1.8.273 修旧棋局被当成今天下的：board_status 区分实时与历史战绩并显示完整日期；棋局注入按真实终局时间判断时效，过期快照不再说「现在/下棋途中」，并写明历史日期与执子方。"
+    "version": "1.8.274",
+    "url": "https://aka.doubaocdn.com/s/xsI3UXRIAX",
+    "size": 268718,
+    "sha256": "4c6b23925d86e1c0f3f10a70b7e3611023603e06ed606968b1be1f9c676cdf7b",
+    "notes": "1.8.274 修同一轮先直发一句再回一句：在澜雨 App 普通聊天里拦截 send_message_to_user 纯文字直发，统一并入最终回复；补出站兜底，避免前后两句口气对不上。"
   },
   "plugins": [
     {
       "id": "astrbot_plugin_self_app",
       "name": "澜雨直连",
-      "version": "1.8.273",
-      "url": "https://aka.doubaocdn.com/s/neVZwFmGIi",
-      "size": 266453,
-      "sha256": "3f3ed1fc11bf0685421e0f6aa10742b24db731f38eb21be2ed54fc119c48388b",
+      "version": "1.8.274",
+      "url": "https://aka.doubaocdn.com/s/xsI3UXRIAX",
+      "size": 268718,
+      "sha256": "4c6b23925d86e1c0f3f10a70b7e3611023603e06ed606968b1be1f9c676cdf7b",
       "required": true,
-      "notes": "1.8.273 修旧棋局被当成今天下的：board_status 区分实时与历史战绩并显示完整日期；棋局注入按真实终局时间判断时效，过期快照不再说「现在/下棋途中」，并写明历史日期与执子方。"
+      "notes": "1.8.274 修同一轮先直发一句再回一句：在澜雨 App 普通聊天里拦截 send_message_to_user 纯文字直发，统一并入最终回复；补出站兜底，避免前后两句口气对不上。"
     },
     {
       "id": "astrbot_plugin_lanyu_tools",
