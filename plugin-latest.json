@@ -127,11 +127,11 @@
     {
       "id": "astrbot_plugin_memory_vault",
       "name": "澜雨记忆库",
-      "version": "0.9.1",
-      "url": "https://aka.doubaocdn.com/s/3HesbHNSDW",
-      "size": 92575,
-      "sha256": "6c11f93a44c916d93ee982a132b748bc8467a99fa36ac45c757b1407698616a9",
-      "notes": "0.9.1 记忆召回块为每条记录标注「记录于 YYYY-MM-DD」，旧记忆不冒充今天；象棋战绩汇总强制标明历史战绩与截至时间，保留 0.9.0 的临时注入热修与抖音分类。"
+      "version": "0.9.2",
+      "url": "https://aka.doubaocdn.com/s/CvMsA9ppm7",
+      "size": 93463,
+      "sha256": "f394a7d86353b7def83d91acb8e77e7de4f5486490925469b4ecb23e44f95dab",
+      "notes": "0.9.2 接收澜宝主动识屏（收件箱 kind=screen_active）：写成独立记忆，标题「主动识屏 · 时间 · 应用｜动作」、标签「主动识屏」、来源 selfapp:lanyu_screenshot；定时/桌宠截屏仍为「截屏」/selfapp:deskview，两种标识可分开。"
     },
     {
       "id": "astrbot_plugin_lanyu_backup",
@@ -165,12 +165,12 @@
     {
       "id": "astrbot_plugin_lanyu_douyin",
       "name": "澜雨抖音",
-      "version": "0.4.1",
-      "url": "https://aka.doubaocdn.com/s/5eM5Ft9ZQB",
-      "size": 26548,
-      "sha256": "bb2a68f13e1c3a30e40c6f8d18e748091d696b51ea15667428f266da86fad871",
+      "version": "0.12.0",
+      "url": "https://aka.doubaocdn.com/s/aOQ5uRqzu0",
+      "size": 80111,
+      "sha256": "f56e2d081b4d6d8efb1c41c58c6f7be582d4ea526d8359f0b86b8d096a628fe1",
       "required": false,
-      "notes": "0.4.1：后台触发澜宝处理新私信/评论时，增加记忆筛选规则：只有对方身份/偏好/约定/重要事件/关系变化/反复话题等有长期价值的内容，才调用 memory_save(origin=douyin、tags 带「抖音」) 记入记忆库「抖音」分类；寒暄、表情、系统提示、广告、重复内容不记；手动 douyin_check_new 同样按需记录。"
+      "notes": "0.12.0 主动识屏写进记忆库：lanyu_screenshot 截完图后用视觉模型认一眼画面（应用/在干什么/主题），结果回给澜宝；同时按 kind=screen_active 写入记忆库收件箱（「主动识屏」标识），与定时/桌宠截屏（screen/「截屏」）区分；识别失败或命中隐私词只发图不写库。"
     },
     {
       "id": "astrbot_plugin_media_lens",
