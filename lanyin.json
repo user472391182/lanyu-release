@@ -1,13 +1,13 @@
 {
-  "versionCode": 37,
-  "versionName": "1.7.27",
-  "url": "https://cdn.jsdelivr.net/gh/user472391182/lanyu-release@main/apk/lanyin-1.7.27.apk",
+  "versionCode": 38,
+  "versionName": "1.7.28",
+  "url": "https://cdn.jsdelivr.net/gh/user472391182/lanyu-release@main/apk/lanyin-1.7.28.apk",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/user472391182/lanyu-release@main/apk/lanyin-1.7.27.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/user472391182/lanyu-release/main/apk/lanyin-1.7.27.apk",
-    "https://raw.githubusercontent.com/user472391182/lanyu-release/main/apk/lanyin-1.7.27.apk"
+    "https://cdn.jsdelivr.net/gh/user472391182/lanyu-release@main/apk/lanyin-1.7.28.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/user472391182/lanyu-release/main/apk/lanyin-1.7.28.apk",
+    "https://raw.githubusercontent.com/user472391182/lanyu-release/main/apk/lanyin-1.7.28.apk"
   ],
-  "size": 1662757,
-  "sha256": "6848a4bf904bb4b9481dbd1566d51b4d85e93bab9dfa0f697a7fd962a3204193",
-  "notes": "1.7.27：修复播放页状态错乱：同一集重复解析时只采纳最新结果，解析中再点播放不会重复请求；切集或解析失败会先停掉旧播放器，开始播放会清除“暂无可用播放资源”等提示，不再出现提示没资源却还在出声。"
+  "size": 1663545,
+  "sha256": "0deeaf6765d1f849740d039130b9c207643dc2000742aeaea34201f02f7dec4b",
+  "notes": "1.7.28：在线更新更省心：启动时自动清理 upd 目录里的历史安装包，下载前清旧包与残留；下载完成后校验 sha256，校验不过自动换线重试。"
 }
