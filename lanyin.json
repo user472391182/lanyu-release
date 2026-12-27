@@ -1,13 +1,13 @@
 {
-  "versionCode": 36,
-  "versionName": "1.7.26",
-  "url": "https://cdn.jsdelivr.net/gh/user472391182/lanyu-release@main/apk/lanyin-1.7.26.apk",
+  "versionCode": 37,
+  "versionName": "1.7.27",
+  "url": "https://cdn.jsdelivr.net/gh/user472391182/lanyu-release@main/apk/lanyin-1.7.27.apk",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/user472391182/lanyu-release@main/apk/lanyin-1.7.26.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/user472391182/lanyu-release/main/apk/lanyin-1.7.26.apk",
-    "https://raw.githubusercontent.com/user472391182/lanyu-release/main/apk/lanyin-1.7.26.apk"
+    "https://cdn.jsdelivr.net/gh/user472391182/lanyu-release@main/apk/lanyin-1.7.27.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/user472391182/lanyu-release/main/apk/lanyin-1.7.27.apk",
+    "https://raw.githubusercontent.com/user472391182/lanyu-release/main/apk/lanyin-1.7.27.apk"
   ],
-  "size": 1662549,
-  "sha256": "3e30c73767b02762dc5ec2da88a318faf5e02395b23b0ec0ccd158dec089bd9d",
-  "notes": "1.7.26：移除播放页歌词区的水面暗雾装饰层，歌词直接浮在清晰背景上；背景在模糊度 0% 时保持整屏清晰。"
+  "size": 1662757,
+  "sha256": "6848a4bf904bb4b9481dbd1566d51b4d85e93bab9dfa0f697a7fd962a3204193",
+  "notes": "1.7.27：修复播放页状态错乱：同一集重复解析时只采纳最新结果，解析中再点播放不会重复请求；切集或解析失败会先停掉旧播放器，开始播放会清除“暂无可用播放资源”等提示，不再出现提示没资源却还在出声。"
 }
