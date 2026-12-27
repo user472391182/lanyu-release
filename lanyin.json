@@ -1,13 +1,13 @@
 {
-  "versionCode": 33,
-  "versionName": "1.7.23",
-  "url": "https://cdn.jsdelivr.net/gh/user472391182/lanyu-release@main/apk/lanyin-1.7.23.apk",
-  "urls": [
-    "https://cdn.jsdelivr.net/gh/user472391182/lanyu-release@main/apk/lanyin-1.7.23.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/user472391182/lanyu-release/main/apk/lanyin-1.7.23.apk",
-    "https://raw.githubusercontent.com/user472391182/lanyu-release/main/apk/lanyin-1.7.23.apk"
-  ],
-  "size": 1654369,
-  "sha256": "cf3dcc7382db45b5fa85b2ab451f1e3544f5d159f6d90421b947b7739111a491",
-  "notes": "1.7.23：新增全局交互动效层，保持现有液态玻璃材质参数不变。按钮/卡片/底部导航加入按压高光与弹性反馈，底部导航改为玻璃浮层与弹簧指示条；列表和骨架屏加载加入分批入场；收藏星标改为弹性脉冲；设置与操作弹窗统一为玻璃底部浮层，开关改为弹性玻璃开关，进度/音量条改为弹性滑条；封面到详情页加入轻微缩放过渡，播放器控制局部回弹，导出/缓存进度改用液态水波进度。"
+ "versionCode": 34,
+ "versionName": "1.7.24",
+ "url": "https://cdn.jsdelivr.net/gh/user472391182/lanyu-release@main/apk/lanyin-1.7.24.apk",
+ "urls": [
+  "https://cdn.jsdelivr.net/gh/user472391182/lanyu-release@main/apk/lanyin-1.7.24.apk",
+  "https://gh-proxy.com/https://raw.githubusercontent.com/user472391182/lanyu-release/main/apk/lanyin-1.7.24.apk",
+  "https://raw.githubusercontent.com/user472391182/lanyu-release/main/apk/lanyin-1.7.24.apk"
+ ],
+ "size": 1928555,
+ "sha256": "f63781f7b90e7eafb6385ff79c9a28143e08e5bfc042532953dd3efd732cc502",
+ "notes": "1.7.24：新增「洛雪TV」影视源（type=lxyy），聚合搜索并只保留可直接播放的 m3u8/mp4 直链线路，过滤需要网页解析的官采线路；洛雪首页分类点开详情会自动跨源匹配能直接播放的线路，搜索结果自动补全封面。另外修复追剧分类筛选：不再写死各采集站的分类编号，改为按当前源返回的真实分类表取 type_id，避免电视剧/电影/动漫等分类串台；切换影视源后分类栏也会跟着刷新。本次同步优化云端源：零点看书、清逸文学切换到新入口并重写解析规则（修正相对书链、兼容页面脚本生成的章节链接）；移除已失效的电子书源和无极影视源；修复 QQ 320k 只有 60 秒试听的问题（QQ 试听/取链失败时自动改用音源插件里的同款整首），并跳过已失效的 gdstudio、落雪公益接口避免搜索和取链长时间等待。"
 }
