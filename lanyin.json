@@ -1,13 +1,13 @@
 {
-  "versionCode": 35,
-  "versionName": "1.7.25",
-  "url": "https://cdn.jsdelivr.net/gh/user472391182/lanyu-release@main/apk/lanyin-1.7.25.apk",
+  "versionCode": 36,
+  "versionName": "1.7.26",
+  "url": "https://cdn.jsdelivr.net/gh/user472391182/lanyu-release@main/apk/lanyin-1.7.26.apk",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/user472391182/lanyu-release@main/apk/lanyin-1.7.25.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/user472391182/lanyu-release/main/apk/lanyin-1.7.25.apk",
-    "https://raw.githubusercontent.com/user472391182/lanyu-release/main/apk/lanyin-1.7.25.apk"
+    "https://cdn.jsdelivr.net/gh/user472391182/lanyu-release@main/apk/lanyin-1.7.26.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/user472391182/lanyu-release/main/apk/lanyin-1.7.26.apk",
+    "https://raw.githubusercontent.com/user472391182/lanyu-release/main/apk/lanyin-1.7.26.apk"
   ],
-  "size": 1662657,
-  "sha256": "c3407d9cd6c3d64681872fd378d8b805cde65dfc0ecce95eab0ba0d680f1a943",
-  "notes": "1.7.25：播放页「背景」「唱片」选择改为系统相册选择器（图片/视频），不再弹安全访问文件选择器；修复背景发虚：自定义背景按屏幕实际尺寸解码，歌曲封面背景单独拉高清封面，模糊度调到 0% 时完全清晰；选中的图片/视频会保存到应用私有目录，重启后仍然生效。"
+  "size": 1662549,
+  "sha256": "3e30c73767b02762dc5ec2da88a318faf5e02395b23b0ec0ccd158dec089bd9d",
+  "notes": "1.7.26：移除播放页歌词区的水面暗雾装饰层，歌词直接浮在清晰背景上；背景在模糊度 0% 时保持整屏清晰。"
 }
