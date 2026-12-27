@@ -1,28 +1,28 @@
 {
   "plugin": "astrbot_plugin_self_app",
-  "version": "1.8.274",
-  "url": "https://aka.doubaocdn.com/s/xsI3UXRIAX",
-  "size": 268718,
-  "sha256": "4c6b23925d86e1c0f3f10a70b7e3611023603e06ed606968b1be1f9c676cdf7b",
+  "version": "1.8.275",
+  "url": "https://aka.doubaocdn.com/s/iFBPviTVed",
+  "size": 269702,
+  "sha256": "32f09b5988941e39cfb28fa2c4d99a28d97ee2bcd3c1db386d85e3027859c6c2",
   "layout": "flat",
-  "note": "1.8.274 修同一轮先直发一句再回一句：在澜雨 App 普通聊天里拦截 send_message_to_user 纯文字直发，统一并入最终回复；补出站兜底，避免前后两句口气对不上。",
+  "note": "1.8.275 识屏气泡交回澜宝自己：识屏模型除记录 app/act/topic/note，还要自己决定这次要不要说话、说什么（say 可为空串＝这次安静），并带上当前时间和上次开口间隔由她拿捏；桌面端有内容才冒泡演呆毛雷达，空串就静默。在 1.8.274 基础上只动 deskview.py，定时截图不变。",
   "plugin_detail": {
-    "version": "1.8.274",
-    "url": "https://aka.doubaocdn.com/s/xsI3UXRIAX",
-    "size": 268718,
-    "sha256": "4c6b23925d86e1c0f3f10a70b7e3611023603e06ed606968b1be1f9c676cdf7b",
-    "notes": "1.8.274 修同一轮先直发一句再回一句：在澜雨 App 普通聊天里拦截 send_message_to_user 纯文字直发，统一并入最终回复；补出站兜底，避免前后两句口气对不上。"
+    "version": "1.8.275",
+    "url": "https://aka.doubaocdn.com/s/iFBPviTVed",
+    "size": 269702,
+    "sha256": "32f09b5988941e39cfb28fa2c4d99a28d97ee2bcd3c1db386d85e3027859c6c2",
+    "notes": "1.8.275 识屏气泡交回澜宝自己：识屏模型除记录 app/act/topic/note，还要自己决定这次要不要说话、说什么（say 可为空串＝这次安静），并带上当前时间和上次开口间隔由她拿捏；桌面端有内容才冒泡演呆毛雷达，空串就静默。在 1.8.274 基础上只动 deskview.py，定时截图不变。"
   },
   "plugins": [
     {
       "id": "astrbot_plugin_self_app",
       "name": "澜雨直连",
-      "version": "1.8.274",
-      "url": "https://aka.doubaocdn.com/s/xsI3UXRIAX",
-      "size": 268718,
-      "sha256": "4c6b23925d86e1c0f3f10a70b7e3611023603e06ed606968b1be1f9c676cdf7b",
+      "version": "1.8.275",
+      "url": "https://aka.doubaocdn.com/s/iFBPviTVed",
+      "size": 269702,
+      "sha256": "32f09b5988941e39cfb28fa2c4d99a28d97ee2bcd3c1db386d85e3027859c6c2",
       "required": true,
-      "notes": "1.8.274 修同一轮先直发一句再回一句：在澜雨 App 普通聊天里拦截 send_message_to_user 纯文字直发，统一并入最终回复；补出站兜底，避免前后两句口气对不上。"
+      "notes": "1.8.275 识屏气泡交回澜宝自己：识屏模型除记录 app/act/topic/note，还要自己决定这次要不要说话、说什么（say 可为空串＝这次安静），并带上当前时间和上次开口间隔由她拿捏；桌面端有内容才冒泡演呆毛雷达，空串就静默。在 1.8.274 基础上只动 deskview.py，定时截图不变。"
     },
     {
       "id": "astrbot_plugin_lanyu_tools",
@@ -171,6 +171,16 @@
       "sha256": "bb2a68f13e1c3a30e40c6f8d18e748091d696b51ea15667428f266da86fad871",
       "required": false,
       "notes": "0.4.1：后台触发澜宝处理新私信/评论时，增加记忆筛选规则：只有对方身份/偏好/约定/重要事件/关系变化/反复话题等有长期价值的内容，才调用 memory_save(origin=douyin、tags 带「抖音」) 记入记忆库「抖音」分类；寒暄、表情、系统提示、广告、重复内容不记；手动 douyin_check_new 同样按需记录。"
+    },
+    {
+      "id": "astrbot_plugin_media_lens",
+      "name": "媒体理解",
+      "version": "0.1.4",
+      "url": "https://aka.doubaocdn.com/s/QzkhQm10vU",
+      "size": 11512,
+      "sha256": "68f246cbf027c95004d8e8241f8075b3fa332458011a3810d83b267003f80815",
+      "required": false,
+      "notes": "0.1.4 新插件「媒体理解」：消息带图时先用视觉模型读出事实证据再交给对话模型，只注入当前这一轮；同一张图（sha256 相同）命中缓存不重复调模型；主模型自己能看图、或 AstrBot 的「图片转述」开关确实开着并指定了模型时不插手。0.1.4 修「关了图片转述插件也跟着不干活」：必须「开关开着 + 指定了模型」同时成立才让框架负责，并把取图补强到 data:/base64:// 与组件落盘转换。"
     }
   ],
   "app": {
