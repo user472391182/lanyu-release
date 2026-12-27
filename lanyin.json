@@ -1,13 +1,13 @@
 {
-  "versionCode": 32,
-  "versionName": "1.7.22",
-  "url": "https://cdn.jsdelivr.net/gh/user472391182/lanyu-release@main/apk/lanyin-1.7.22.apk",
+  "versionCode": 33,
+  "versionName": "1.7.23",
+  "url": "https://cdn.jsdelivr.net/gh/user472391182/lanyu-release@main/apk/lanyin-1.7.23.apk",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/user472391182/lanyu-release@main/apk/lanyin-1.7.22.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/user472391182/lanyu-release/main/apk/lanyin-1.7.22.apk",
-    "https://raw.githubusercontent.com/user472391182/lanyu-release/main/apk/lanyin-1.7.22.apk"
+    "https://cdn.jsdelivr.net/gh/user472391182/lanyu-release@main/apk/lanyin-1.7.23.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/user472391182/lanyu-release/main/apk/lanyin-1.7.23.apk",
+    "https://raw.githubusercontent.com/user472391182/lanyu-release/main/apk/lanyin-1.7.23.apk"
   ],
-  "size": 1442749,
-  "sha256": "e86142cb0ef6ebaa8dadfd92134f19d545f6c89dbcaf6b08e459f805929db6fd",
-  "notes": "1.7.22：修复液态玻璃背景纹理矩阵缩放/偏移写反导致的上下断层、拉伸条纹和底部导航变深灰实心；自定义壁纸下页面文字切换为白色加细阴影，按钮/搜索框/标签/卡片/底栏统一清透液态玻璃采样真实背景并做折射高光，不再用奶白磨砂；追剧页顶部与海报网格改为整页滚动，避免滚动时第一行海报被硬切看起来像被背景盖住。"
+  "size": 1654369,
+  "sha256": "cf3dcc7382db45b5fa85b2ab451f1e3544f5d159f6d90421b947b7739111a491",
+  "notes": "1.7.23：新增全局交互动效层，保持现有液态玻璃材质参数不变。按钮/卡片/底部导航加入按压高光与弹性反馈，底部导航改为玻璃浮层与弹簧指示条；列表和骨架屏加载加入分批入场；收藏星标改为弹性脉冲；设置与操作弹窗统一为玻璃底部浮层，开关改为弹性玻璃开关，进度/音量条改为弹性滑条；封面到详情页加入轻微缩放过渡，播放器控制局部回弹，导出/缓存进度改用液态水波进度。"
 }
