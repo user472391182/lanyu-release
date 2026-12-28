@@ -184,11 +184,11 @@
     }
   ],
   "app": {
-    "versionCode": 191,
-    "versionName": "3.1.4-lanyu191",
-    "url": "https://aka.doubaocdn.com/s/zhnDMkcvgY",
-    "size": 124710899,
-    "sha256": "aed923919a28d011a426ebf413b82a8978d4f67bec5b07e1d631768a30810de4",
-    "notes": "3.1.4-lanyu191：私信详情页底部加输入框和发送按钮，发送后读回会话确认是否出现；评论互动详情和「按作品查」每条顶层/楼中楼都加回复入口，正确区分楼根与楼中楼；手机桥升级 0.1.4，新增 /v1/dm/send 与 /v1/comments/reply，纯 HTTP 评论回复+签名，私信发送复用 im-send 页面流程；失败或结果未确认会明确提示且不自动重发，正文保留。"
+    "versionCode": 192,
+    "versionName": "3.1.4-lanyu192",
+    "url": "https://aka.doubaocdn.com/s/2m60K2AuCu",
+    "size": 124713035,
+    "sha256": "73631ad65b927e496a8811bc4628cdb1166a16e4c01e2e995fb4b772e9f5efa9",
+    "notes": "3.1.4-lanyu192：修复 v191 点发送报「找不到 lanyu-dm-send.py」的问题。私信发送不再依赖缺失的中间脚本，桥内直接调用已存在的 tools/im-send.mjs；评论回复也改为桥内直接签名并向抖音发布接口 POST，不再依赖额外部署的 py 脚本；手机桥升级 0.1.5。"
   }
 }
