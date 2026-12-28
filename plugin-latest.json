@@ -184,11 +184,11 @@
     }
   ],
   "app": {
-    "versionCode": 194,
-    "versionName": "3.1.4-lanyu194",
-    "url": "https://aka.doubaocdn.com/s/CSKSz7j2ko",
-    "size": 124713035,
-    "sha256": "2baf98bae1642d373c038f513da775c9ebf7910c61c00db95f2acaf8b60b501a",
-    "notes": "3.1.4-lanyu194：私信发送与评论回复改走真实浏览器页面（Playwright Chromium 130 无头模式）发布。手机桥 0.1.7 自动给 chrome.mjs 打 proot 兼容补丁（--no-sandbox 等）、清理残留单实例锁、把 Cookie 文件注入浏览器；评论回复改为 comment-api.mjs 页面发布并核对楼层。"
+    "versionCode": 195,
+    "versionName": "3.1.4-lanyu195",
+    "url": "https://aka.doubaocdn.com/s/0hb04F3PMN",
+    "size": 124711691,
+    "sha256": "d165c8e7384d7fa4792c36a82c69ad9f7bdf2225ac09ce109dcb1a9734f6a1e8",
+    "notes": "3.1.4-lanyu195：私信发送等待会话输入框渲染最长 20 秒并扩大 Draft.js 输入框识别范围，打字失败用页面内 execCommand 兜底；评论发送成功后不再调用会 double free 的旧签名器读回，改用 comment-api 页面发布结果核对落位并据此显示成功/提示；手机桥 0.1.8。"
   }
 }
