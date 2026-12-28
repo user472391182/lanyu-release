@@ -184,11 +184,11 @@
     }
   ],
   "app": {
-    "versionCode": 190,
-    "versionName": "3.1.4-lanyu190",
-    "url": "https://aka.doubaocdn.com/s/PMPubXaD6b",
-    "size": 124666317,
-    "sha256": "6661ac41dfcde5447d53feb787b7070e1d9ab26dec9437ff9e9b30d7d1d7b246",
-    "notes": "3.1.4-lanyu190：抖音评论区改成默认「评论互动」列表，不用作品 ID，直接展示谁评论/回复/@ 了你，带头像、昵称、评论内容、原评论/被回复内容和来源作品；点开可看详情、复制作品链接或跳到该作品评论；保留「按作品查」并支持 v.douyin.com 短链接自动解析。手机桥升级 0.1.3，新增只读评论互动接口。"
+    "versionCode": 191,
+    "versionName": "3.1.4-lanyu191",
+    "url": "https://aka.doubaocdn.com/s/zhnDMkcvgY",
+    "size": 124710899,
+    "sha256": "aed923919a28d011a426ebf413b82a8978d4f67bec5b07e1d631768a30810de4",
+    "notes": "3.1.4-lanyu191：私信详情页底部加输入框和发送按钮，发送后读回会话确认是否出现；评论互动详情和「按作品查」每条顶层/楼中楼都加回复入口，正确区分楼根与楼中楼；手机桥升级 0.1.4，新增 /v1/dm/send 与 /v1/comments/reply，纯 HTTP 评论回复+签名，私信发送复用 im-send 页面流程；失败或结果未确认会明确提示且不自动重发，正文保留。"
   }
 }
