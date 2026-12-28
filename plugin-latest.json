@@ -184,11 +184,11 @@
     }
   ],
   "app": {
-    "versionCode": 197,
-    "versionName": "3.1.4-lanyu197",
-    "url": "https://aka.doubaocdn.com/s/VJOYHCt84k",
-    "size": 124713023,
-    "sha256": "a10ef22e35fea2111d7722f278b2fe40bcfa9b15c825e1cb2c26dbaf6aae7d9e",
-    "notes": "3.1.4-lanyu197：私信发送优先点击聊天输入框旁的可见「发送」按钮，点击后如果输入框还没清空再回退 Enter，等待 4 秒后回读；修复此前 Enter 未触发发送的问题。手机桥 0.2.0。评论链路不变。"
+    "versionCode": 198,
+    "versionName": "3.1.4-lanyu198",
+    "url": "https://aka.doubaocdn.com/s/XTeihTGvpB",
+    "size": 124714127,
+    "sha256": "49d17499cdac61ed866a883843ad23fb7e82a6b2f817e4307cf8bc5d9cddbe0a",
+    "notes": "3.1.4-lanyu198：私信发送按钮查找扩大到右侧面板与整页并优先靠近输入框，CDP 点击未清空时增加页面内 click 事件兜底，仍不清空再回退 Enter；失败提示附带发送诊断（是否找到按钮、点击后输入框内容）。手机桥 0.2.1。评论链路不变。"
   }
 }
