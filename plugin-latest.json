@@ -127,11 +127,11 @@
     {
       "id": "astrbot_plugin_memory_vault",
       "name": "澜雨记忆库",
-      "version": "0.9.2",
-      "url": "https://aka.doubaocdn.com/s/CvMsA9ppm7",
-      "size": 93463,
-      "sha256": "f394a7d86353b7def83d91acb8e77e7de4f5486490925469b4ecb23e44f95dab",
-      "notes": "0.9.2 接收澜宝主动识屏（收件箱 kind=screen_active）：写成独立记忆，标题「主动识屏 · 时间 · 应用｜动作」、标签「主动识屏」、来源 selfapp:lanyu_screenshot；定时/桌宠截屏仍为「截屏」/selfapp:deskview，两种标识可分开。"
+      "version": "0.9.3",
+      "url": "https://aka.doubaocdn.com/s/AcncttTufO",
+      "size": 96167,
+      "sha256": "1d80c5370b8876153c01aaeb4bea264df3a066c56e5ff89dd9c18cd6ac17d570",
+      "notes": "0.9.3 识屏记忆默认只保留最近 7 天：定时截屏与澜宝主动识屏生成的记忆笔记、以及原话归档里的识屏行，超期自动清理；其他聊天/朋友圈/手动记忆不受影响。"
     },
     {
       "id": "astrbot_plugin_lanyu_backup",
