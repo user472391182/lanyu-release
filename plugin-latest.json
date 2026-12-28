@@ -184,11 +184,11 @@
     }
   ],
   "app": {
-    "versionCode": 192,
-    "versionName": "3.1.4-lanyu192",
-    "url": "https://aka.doubaocdn.com/s/2m60K2AuCu",
-    "size": 124713035,
-    "sha256": "73631ad65b927e496a8811bc4628cdb1166a16e4c01e2e995fb4b772e9f5efa9",
-    "notes": "3.1.4-lanyu192：修复 v191 点发送报「找不到 lanyu-dm-send.py」的问题。私信发送不再依赖缺失的中间脚本，桥内直接调用已存在的 tools/im-send.mjs；评论回复也改为桥内直接签名并向抖音发布接口 POST，不再依赖额外部署的 py 脚本；手机桥升级 0.1.5。"
+    "versionCode": 193,
+    "versionName": "3.1.4-lanyu193",
+    "url": "https://aka.doubaocdn.com/s/VKatV3vkde",
+    "size": 124713115,
+    "sha256": "b3720610fe609c0209c0eeab15c59d83639ba20a4a4a87233e128ac4092fae9f",
+    "notes": "3.1.4-lanyu193：修复评论回复签名器在手机 proot 里崩溃（double free）的问题。评论发布不再运行改造版 POST 签名器，改用评论读取已验证可用的原版 dy-signer.mjs 签名后 POST；手机桥升级 0.1.6。"
   }
 }
