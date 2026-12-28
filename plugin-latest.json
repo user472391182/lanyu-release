@@ -184,11 +184,11 @@
     }
   ],
   "app": {
-    "versionCode": 198,
-    "versionName": "3.1.4-lanyu198",
-    "url": "https://aka.doubaocdn.com/s/XTeihTGvpB",
-    "size": 124714127,
-    "sha256": "49d17499cdac61ed866a883843ad23fb7e82a6b2f817e4307cf8bc5d9cddbe0a",
-    "notes": "3.1.4-lanyu198：私信发送按钮查找扩大到右侧面板与整页并优先靠近输入框，CDP 点击未清空时增加页面内 click 事件兜底，仍不清空再回退 Enter；失败提示附带发送诊断（是否找到按钮、点击后输入框内容）。手机桥 0.2.1。评论链路不变。"
+    "versionCode": 199,
+    "versionName": "3.1.4-lanyu199",
+    "url": "https://aka.doubaocdn.com/s/XD1X3Ybh9X",
+    "size": 124715479,
+    "sha256": "1fd97d817611b4fb8e7b44b6ca31630f316fa950a1620daab825ce2fd528ce55",
+    "notes": "3.1.4-lanyu199：v198 诊断确认网页聊天里按文字/属性找不到「发送」按钮，改为按输入框右下角几何位置查找可点击元素（优先 send 字样/指针图标/最近按钮），并输出候选元素诊断；CDP 点击、页面内点击、Enter 三级兜底。手机桥 0.2.2。"
   }
 }
