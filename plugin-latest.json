@@ -165,12 +165,12 @@
     {
       "id": "astrbot_plugin_lanyu_douyin",
       "name": "澜雨抖音",
-      "version": "0.12.0",
-      "url": "https://aka.doubaocdn.com/s/aOQ5uRqzu0",
-      "size": 80111,
-      "sha256": "f56e2d081b4d6d8efb1c41c58c6f7be582d4ea526d8359f0b86b8d096a628fe1",
+      "version": "0.13.0",
+      "url": "https://aka.doubaocdn.com/s/GNMky8dpHP",
+      "size": 78504,
+      "sha256": "8635b6f9cbafb4fc50cf32476a7cf42fea5a7bcb027d4b7af42462f992673cea",
       "required": false,
-      "notes": "0.12.0 主动识屏写进记忆库：lanyu_screenshot 截完图后用视觉模型认一眼画面（应用/在干什么/主题），结果回给澜宝；同时按 kind=screen_active 写入记忆库收件箱（「主动识屏」标识），与定时/桌宠截屏（screen/「截屏」）区分；识别失败或命中隐私词只发图不写库。"
+      "notes": "0.13.0 发布器支持选抖音曲库配乐：douyin_publish_work 与 douyin_publish_generated_image 新增 music 参数（歌名/歌手/风格关键词），发布时在发布页「选择音乐」搜索并选用匹配曲库歌曲，回读实际歌名和作者；只支持抖音曲库音乐，不能上传本地音频文件，选不上会中止发布。"
     },
     {
       "id": "astrbot_plugin_media_lens",
