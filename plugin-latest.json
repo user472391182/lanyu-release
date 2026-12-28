@@ -165,12 +165,12 @@
     {
       "id": "astrbot_plugin_lanyu_douyin",
       "name": "澜雨抖音",
-      "version": "0.13.0",
-      "url": "https://aka.doubaocdn.com/s/GNMky8dpHP",
-      "size": 78504,
-      "sha256": "8635b6f9cbafb4fc50cf32476a7cf42fea5a7bcb027d4b7af42462f992673cea",
+      "version": "0.13.1",
+      "url": "https://aka.doubaocdn.com/s/V6NMSfZUW9",
+      "size": 81528,
+      "sha256": "c3bae1bea10011704f8ad160e00ab02fd9f7e7f38bdb8e0fa44155a5a585a735",
       "required": false,
-      "notes": "0.13.0 发布器支持选抖音曲库配乐：douyin_publish_work 与 douyin_publish_generated_image 新增 music 参数（歌名/歌手/风格关键词），发布时在发布页「选择音乐」搜索并选用匹配曲库歌曲，回读实际歌名和作者；只支持抖音曲库音乐，不能上传本地音频文件，选不上会中止发布。"
+      "notes": "0.13.1 修复旧版 AstrBot 安装失败：移除可选的 .astrbot-plugin 国际化资源目录，避免在线更新时把目录当文件读取报 Is a directory (errno=21)；选配乐功能与 0.13.0 相同。"
     },
     {
       "id": "astrbot_plugin_media_lens",
