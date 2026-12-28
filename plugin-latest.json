@@ -184,11 +184,11 @@
     }
   ],
   "app": {
-    "versionCode": 188,
-    "versionName": "3.1.4-lanyu188",
-    "url": "https://aka.doubaocdn.com/s/OMyoVWBPTb",
-    "size": 124617319,
-    "sha256": "3abb3c3b206c6b87e50d343ade602645ce797dc7ff059b5d6a08a1abb972f897",
-    "notes": "3.1.4-lanyu188：手机抖音桥新增只读评论区接口，按作品返回顶层评论与楼中楼结构化字段，补全评论作者昵称、头像、uid/sec_uid，作者资料单独缓存 dy-comment-users.json；App 首页「抖音本机桥」新增「抖音评论区」入口，可粘贴作品链接/ID 查看评论并楼中楼缩进显示；桥升级到 0.1.2，旧桥会在下次启动时自动重启，首次读评论自动初始化纯 Node 签名组件。"
+    "versionCode": 189,
+    "versionName": "3.1.4-lanyu189",
+    "url": "https://aka.doubaocdn.com/s/VXkCGTma1M",
+    "size": 124617451,
+    "sha256": "66e3b5e0565d4b523eb8606af77c575ad067306fc8aa0f7c8d20361c3ef54ef7",
+    "notes": "3.1.4-lanyu189：修复 v188 手机抖音桥启动脚本被 set -e 截断导致桥完全起不来的问题；恢复无发现文件/旧版本/同版本三种启动分支，旧桥才自动重启，同版本存活直接复用；评论区与私信功能不变。"
   }
 }
