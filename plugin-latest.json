@@ -184,11 +184,11 @@
     }
   ],
   "app": {
-    "versionCode": 193,
-    "versionName": "3.1.4-lanyu193",
-    "url": "https://aka.doubaocdn.com/s/VKatV3vkde",
-    "size": 124713115,
-    "sha256": "b3720610fe609c0209c0eeab15c59d83639ba20a4a4a87233e128ac4092fae9f",
-    "notes": "3.1.4-lanyu193：修复评论回复签名器在手机 proot 里崩溃（double free）的问题。评论发布不再运行改造版 POST 签名器，改用评论读取已验证可用的原版 dy-signer.mjs 签名后 POST；手机桥升级 0.1.6。"
+    "versionCode": 194,
+    "versionName": "3.1.4-lanyu194",
+    "url": "https://aka.doubaocdn.com/s/CSKSz7j2ko",
+    "size": 124713035,
+    "sha256": "2baf98bae1642d373c038f513da775c9ebf7910c61c00db95f2acaf8b60b501a",
+    "notes": "3.1.4-lanyu194：私信发送与评论回复改走真实浏览器页面（Playwright Chromium 130 无头模式）发布。手机桥 0.1.7 自动给 chrome.mjs 打 proot 兼容补丁（--no-sandbox 等）、清理残留单实例锁、把 Cookie 文件注入浏览器；评论回复改为 comment-api.mjs 页面发布并核对楼层。"
   }
 }
