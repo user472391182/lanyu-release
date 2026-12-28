@@ -184,11 +184,11 @@
     }
   ],
   "app": {
-    "versionCode": 196,
-    "versionName": "3.1.4-lanyu196",
-    "url": "https://aka.doubaocdn.com/s/99T7qmm7X8",
-    "size": 124712151,
-    "sha256": "36e0de038a6f9a1bc348fda6d8cd29b1c69b7a9775786e4fd3129a0df4957eee",
-    "notes": "3.1.4-lanyu196：修复 v195 手机桥私信兼容补丁引用未定义变量导致的 text is not defined（正文改为运行时注入页面）；评论发布增加正文写入校验与 execCommand 兜底，未捕获发布请求且编辑器仍有正文时补一次点击。手机桥 0.1.9。"
+    "versionCode": 197,
+    "versionName": "3.1.4-lanyu197",
+    "url": "https://aka.doubaocdn.com/s/VJOYHCt84k",
+    "size": 124713023,
+    "sha256": "a10ef22e35fea2111d7722f278b2fe40bcfa9b15c825e1cb2c26dbaf6aae7d9e",
+    "notes": "3.1.4-lanyu197：私信发送优先点击聊天输入框旁的可见「发送」按钮，点击后如果输入框还没清空再回退 Enter，等待 4 秒后回读；修复此前 Enter 未触发发送的问题。手机桥 0.2.0。评论链路不变。"
   }
 }
