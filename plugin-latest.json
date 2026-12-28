@@ -184,11 +184,11 @@
     }
   ],
   "app": {
-    "versionCode": 179,
-    "versionName": "3.1.4-lanyu179",
-    "url": "https://aka.doubaocdn.com/s/vO4HS4iQos",
-    "size": 124303914,
-    "sha256": "5375bf5876cfcfe346bc29bdbdfb7fbcb3e0b923bffdc8b3bd7b86e82931ccee",
-    "notes": "3.1.4-lanyu179：恢复底部系统导航栏并适配底部安全区，修复上滑切后台失效；切到其他标签页/退后台时暂停状态页轮询与立绘动画，桌宠只同步变化、限制在系统手势区上方；修复开屏动画阶段页面销毁竞态并推迟 AstrBot 预热；新增启动/崩溃黑匣子日志（Android/data/com.lanyu.app/files/logs/startup.log、crash.log）"
+    "versionCode": 186,
+    "versionName": "3.1.4-lanyu186",
+    "url": "https://aka.doubaocdn.com/s/yAQLO8U4mN",
+    "size": 124556360,
+    "sha256": "20f2532ea84ddbc6f3d0b81071968222a3466801e493409e5cc626caa4018d55",
+    "notes": "3.1.4-lanyu186：手机抖音本机桥私信补齐对方昵称与头像：解析会话参与者 sec_uid，批量查 im/user/info 并缓存 dy-contacts.json，启动时自动部署新版解析器。"
   }
 }
