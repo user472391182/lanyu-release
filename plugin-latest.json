@@ -165,12 +165,12 @@
     {
       "id": "astrbot_plugin_lanyu_douyin",
       "name": "澜雨抖音",
-      "version": "0.13.2",
-      "url": "https://aka.doubaocdn.com/s/chr7VrX0M3",
-      "size": 80900,
-      "sha256": "861fa10ba8b989d95b6d9263ff62b4d0a3de8ae58b1e12da20bc347ed6e4d564",
+      "version": "0.14.0",
+      "url": "https://aka.doubaocdn.com/s/Cv5NRUaEUi",
+      "size": 88058,
+      "sha256": "656c87b7eb664107dddb6d8e765095c79332663b31a5b01b25d238b8583a6c31",
       "required": false,
-      "notes": "0.13.2 修复在线更新失败（本地安装正常）：重新打包去掉 zip 里的 views/ 等目录条目，只保留普通文件条目，兼容澜雨 App 在线解包器；选配乐功能与 0.13.1/0.13.0 相同。"
+      "notes": "0.14.0 接入手机网桥回退：桌面网桥与手机网桥分开检测联通性，读取/回复私信与评论优先走桌面网桥，桌面不可用才自动改用澜雨 App 内置手机桥（仅纯文字）；后台轮询沿用原逻辑但只提醒澜宝，不再强制必须回复或未回复重试，回不回、回什么由澜宝决定。新增 douyin_bridge_status 与手机桥配置/设置页状态。"
     },
     {
       "id": "astrbot_plugin_media_lens",
