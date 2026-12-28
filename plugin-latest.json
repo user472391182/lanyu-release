@@ -184,11 +184,11 @@
     }
   ],
   "app": {
-    "versionCode": 195,
-    "versionName": "3.1.4-lanyu195",
-    "url": "https://aka.doubaocdn.com/s/0hb04F3PMN",
-    "size": 124711691,
-    "sha256": "d165c8e7384d7fa4792c36a82c69ad9f7bdf2225ac09ce109dcb1a9734f6a1e8",
-    "notes": "3.1.4-lanyu195：私信发送等待会话输入框渲染最长 20 秒并扩大 Draft.js 输入框识别范围，打字失败用页面内 execCommand 兜底；评论发送成功后不再调用会 double free 的旧签名器读回，改用 comment-api 页面发布结果核对落位并据此显示成功/提示；手机桥 0.1.8。"
+    "versionCode": 196,
+    "versionName": "3.1.4-lanyu196",
+    "url": "https://aka.doubaocdn.com/s/99T7qmm7X8",
+    "size": 124712151,
+    "sha256": "36e0de038a6f9a1bc348fda6d8cd29b1c69b7a9775786e4fd3129a0df4957eee",
+    "notes": "3.1.4-lanyu196：修复 v195 手机桥私信兼容补丁引用未定义变量导致的 text is not defined（正文改为运行时注入页面）；评论发布增加正文写入校验与 execCommand 兜底，未捕获发布请求且编辑器仍有正文时补一次点击。手机桥 0.1.9。"
   }
 }
