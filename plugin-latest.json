@@ -184,11 +184,11 @@
     }
   ],
   "app": {
-    "versionCode": 187,
-    "versionName": "3.1.4-lanyu187",
-    "url": "https://aka.doubaocdn.com/s/Ky2WlDVyGh",
-    "size": 124568084,
-    "sha256": "1b0031a88f1810a7dabfed4309d8833a3c0e18a4a2dcbc23f306c0f43d352c8d",
-    "notes": "3.1.4-lanyu187：抖音私信页单聊/群聊分离，群聊统一收进底部「群聊（N）」弹层；手机抖音桥识别群聊并提取群名、群 ID 与头像，单独缓存 dy-groups.json，单聊昵称头像与排序保持不变。"
+    "versionCode": 188,
+    "versionName": "3.1.4-lanyu188",
+    "url": "https://aka.doubaocdn.com/s/OMyoVWBPTb",
+    "size": 124617319,
+    "sha256": "3abb3c3b206c6b87e50d343ade602645ce797dc7ff059b5d6a08a1abb972f897",
+    "notes": "3.1.4-lanyu188：手机抖音桥新增只读评论区接口，按作品返回顶层评论与楼中楼结构化字段，补全评论作者昵称、头像、uid/sec_uid，作者资料单独缓存 dy-comment-users.json；App 首页「抖音本机桥」新增「抖音评论区」入口，可粘贴作品链接/ID 查看评论并楼中楼缩进显示；桥升级到 0.1.2，旧桥会在下次启动时自动重启，首次读评论自动初始化纯 Node 签名组件。"
   }
 }
