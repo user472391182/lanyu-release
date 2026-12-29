@@ -165,12 +165,12 @@
     {
       "id": "astrbot_plugin_lanyu_douyin",
       "name": "澜雨抖音",
-      "version": "0.15.0",
-      "url": "https://aka.doubaocdn.com/s/dVf3oP2DEs",
-      "size": 89415,
-      "sha256": "620d918695714867fa96402ae448decb53bf00f27700e5c40df988d54d7e741b",
+      "version": "0.16.0",
+      "url": "https://aka.doubaocdn.com/s/6d2oHWhVMT",
+      "size": 90467,
+      "sha256": "ae22bfef29b4ccc4ca26f394480daee5d19ee5e8bccdd5f5f39876cf7e7feb1c",
       "required": false,
-      "notes": "0.15.0 手机桥支持单张图片：私信可发文字+单图或纯图片，评论可带图（文字可选），桌面桥仍优先；手机桥 0.2.3+ 才支持图片，旧版会明确提示升级；表情/收藏表情仍只支持桌面桥。双桥分开检测、只提醒澜宝不自动回复保持不变。"
+      "notes": "0.16.0 修复桌面关闭时澜宝发私信超时：已有 sec_uid 直接发送、不再先拉联系人列表；douyin_dm_send / douyin_comment_reply 设置单独更长执行超时（480/420 秒），避免被 AstrBot 默认 120 秒中断；超时失败信息附带阶段耗时；手机桥私信带图等待上限对齐 330 秒。"
     },
     {
       "id": "astrbot_plugin_media_lens",
