@@ -184,11 +184,11 @@
     }
   ],
   "app": {
-    "versionCode": 205,
-    "versionName": "3.1.4-lanyu205",
-    "url": "https://aka.doubaocdn.com/s/zaDclv49hm",
-    "size": 124768910,
-    "sha256": "7a287e1d4629f2a5c70161ce7415908fded84dc0c1377f92afcff07d2856a7e0",
-    "notes": "3.1.4-lanyu205：手机桥 0.2.7 新增作品发布接口 POST /v1/work/publish，支持视频/图文/文章、标题/描述/@好友/曲库配乐/可见范围；App 启动自动同步手机版发布脚本 work-publish-ui.mjs；配合澜雨抖音插件 0.20.0，桌面桥不可用时自动改用手机桥发布作品。"
+    "versionCode": 206,
+    "versionName": "3.1.4-lanyu206",
+    "url": "https://aka.doubaocdn.com/s/gvUVNcFYpa",
+    "size": 124786438,
+    "sha256": "8138bb0e2a2c671bd6a20e175b22fd473ccbe0e6ae88931137a80f5133d46cbd",
+    "notes": "3.1.4-lanyu206：主页「抖音本机桥」改为真正一键全链路，自动同步手机端工具脚本、安装/修复 dsh 运行时、按云端清单安装或更新抖音插件、插件有变化时重启 AstrBot、启动手机桥并校验版本与发作品能力；新增「随 App 启动自动拉起手机桥」开关（默认开）；修正 dsh 启动脚本与运行时环境里的手机桥版本号（统一 0.2.7）；主页卡片在手机桥启动后自动刷新为运行中。"
   }
 }
