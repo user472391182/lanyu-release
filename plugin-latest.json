@@ -45,11 +45,11 @@
     {
       "id": "astrbot_plugin_lanyu_schedule",
       "name": "澜雨作息表",
-      "version": "1.5.8",
-      "url": "https://aka.doubaocdn.com/s/UtPUnc4AYD",
-      "size": 20990,
-      "sha256": "c9aa215a723b5dc425a357a84cc8f4ccb6f813b090d6f00e83fc69235b632558",
-      "notes": "1.5.8 方案C：作息表不再干预日常聊天——默认不把当前作息阶段注入对话、不再拦截改写模型回复（不再生成「还差X分钟」固定句）；后台记账、定点检查、到点催办照常保留。新增 inject_chat_state、block_premature_reply 面板开关，默认均关"
+      "version": "1.6.0",
+      "url": "https://aka.doubaocdn.com/s/IyXyNoqB4D",
+      "size": 22736,
+      "sha256": "92cb1962ec8a31ad295501a4d6266c0d5ed5e5478fc017dcae85e85d45da1dcc",
+      "notes": "1.6.0 保留 08/11/14/17/20/23 六个检查点：到点必须填「已完成+感受」或「未完成+原因」，待办/进行中/缺感受/缺原因都算未填好并强制督促澜宝补；新增 mark_schedule_unfinished 工具；23 点后每 5 分钟强制催排明天直到排好；只督促不代填，提醒不推聊天框。"
     },
     {
       "id": "astrbot_plugin_life_state",
