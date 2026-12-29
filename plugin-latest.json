@@ -184,11 +184,11 @@
     }
   ],
   "app": {
-    "versionCode": 203,
-    "versionName": "3.1.4-lanyu203",
-    "url": "https://aka.doubaocdn.com/s/SGTDrvs5kN",
-    "size": 124750060,
-    "sha256": "2f5d47395893a4e53ea825678f213eb9ed27acfc01f4207d16a9c0257a829b93",
-    "notes": "3.1.4-lanyu203：手机桥升 0.2.6，新增评论短信验证任务状态机（/v1/comments/mention 进入 pending 返回 verification_required + job_id，新增 sms/submit 与 sms/cancel 接口）及真@脚本 V5（优先调用验证弹层 onSend 发码、验证后轮询回读）；App 启动自动同步新桥与新脚本。"
+    "versionCode": 204,
+    "versionName": "3.1.4-lanyu204",
+    "url": "https://aka.doubaocdn.com/s/6baJQWsVVY",
+    "size": 124750296,
+    "sha256": "bef8382ac3fc829301a1726436f940a710740379570170477ef04da912f02c7f",
+    "notes": "3.1.4-lanyu204：修复 App 启动同步内置脚本时只按文件长度判断导致 dsh-bridge-start.sh 未更新（手机内仍为旧版 0.1.2）的问题，改为强制覆盖同步；其余功能与 v203 一致。"
   }
 }
