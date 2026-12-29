@@ -165,12 +165,12 @@
     {
       "id": "astrbot_plugin_lanyu_douyin",
       "name": "澜雨抖音",
-      "version": "0.17.0",
-      "url": "https://aka.doubaocdn.com/s/RvsmxduFdn",
-      "size": 91567,
-      "sha256": "15b7143c6128f9dcfa2aebbf5ace881046b192c305148edc966601085e7ef8e6",
+      "version": "0.18.0",
+      "url": "https://aka.doubaocdn.com/s/zyNF3NzsWm",
+      "size": 92516,
+      "sha256": "5130c6da7125a1c9af422c62a00e490cd26326365a52787f389e36aee2b4a3ad",
       "required": false,
-      "notes": "0.17.0 修复桌面关闭时发私信/评论仍卡到超时：开着手机桥时，发送前先用 2 秒短超时预检桌面桥 /douyin/dsh/status；预检失败说明尚未发送，直接走手机桥，不再等 180/240 秒；预检通过后桌面发送阶段超时仍不回退手机桥，避免重复发送。手机桥关闭时保持原逻辑直接走桌面桥。"
+      "notes": "0.18.0 真 @ 评论支持手机网桥：开着手机桥时先用 2 秒短超时预检桌面桥，桌面关闭或预检失败直接走手机桥 /v1/comments/mention（容器 Chromium 点选 @ 弹层并回读校验 text_extra 的 sec_uid 绑定）；旧手机桥快速报不支持不再等 360 秒超时。桌面预检通过后发送阶段超时仍不回退，避免重复发送。"
     },
     {
       "id": "astrbot_plugin_media_lens",
