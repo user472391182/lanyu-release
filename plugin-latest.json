@@ -165,12 +165,12 @@
     {
       "id": "astrbot_plugin_lanyu_douyin",
       "name": "澜雨抖音",
-      "version": "0.19.0",
-      "url": "https://aka.doubaocdn.com/s/CsdtvNqjCi",
-      "size": 94955,
-      "sha256": "0494ed980695167bb08e76e47e562d3b946fced77349ffd1fb07bd377662f857",
+      "version": "0.20.0",
+      "url": "https://aka.doubaocdn.com/s/XGmjGkYU9T",
+      "size": 96263,
+      "sha256": "fce32be46057763d08e3978ab7dd16e9a17b6c5ca8fdb7dbb5274a2872c86d96",
       "required": false,
-      "notes": "0.19.0 评论短信验证自动接码：真 @ 评论触发抖音短信安全验证时，手机桥保留验证任务返回 verification_required + job_id；澜宝在聊天里请减减发 6 位验证码，插件拦截该消息并自动提交手机桥完成填码、验证与评论区回读，随后在聊天回报结果。验证码只在内存中中转、不写入插件状态与日志，10 分钟未收到自动失效；支持发「取消」终止。需要澜雨 App 手机桥 0.2.6+（v203）。"
+      "notes": "0.20.0 手机桥支持发布作品：手机桥 0.2.7+（澜雨 App v205+）新增 POST /v1/work/publish，支持视频/图文/文章发布、标题/描述/@好友/曲库配乐/可见范围；douyin_publish_work 桌面桥优先，开着手机桥先 2 秒预检桌面桥，桌面不可用或明确未发布失败时回退手机桥；手机 POSIX 路径直走手机桥；发布非幂等，桌面桥超时/未确认/安全验证绝不回退，避免重复发布。"
     },
     {
       "id": "astrbot_plugin_media_lens",
@@ -184,11 +184,11 @@
     }
   ],
   "app": {
-    "versionCode": 204,
-    "versionName": "3.1.4-lanyu204",
-    "url": "https://aka.doubaocdn.com/s/6baJQWsVVY",
-    "size": 124750296,
-    "sha256": "bef8382ac3fc829301a1726436f940a710740379570170477ef04da912f02c7f",
-    "notes": "3.1.4-lanyu204：修复 App 启动同步内置脚本时只按文件长度判断导致 dsh-bridge-start.sh 未更新（手机内仍为旧版 0.1.2）的问题，改为强制覆盖同步；其余功能与 v203 一致。"
+    "versionCode": 205,
+    "versionName": "3.1.4-lanyu205",
+    "url": "https://aka.doubaocdn.com/s/zaDclv49hm",
+    "size": 124768910,
+    "sha256": "7a287e1d4629f2a5c70161ce7415908fded84dc0c1377f92afcff07d2856a7e0",
+    "notes": "3.1.4-lanyu205：手机桥 0.2.7 新增作品发布接口 POST /v1/work/publish，支持视频/图文/文章、标题/描述/@好友/曲库配乐/可见范围；App 启动自动同步手机版发布脚本 work-publish-ui.mjs；配合澜雨抖音插件 0.20.0，桌面桥不可用时自动改用手机桥发布作品。"
   }
 }
