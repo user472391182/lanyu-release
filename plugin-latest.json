@@ -165,12 +165,12 @@
     {
       "id": "astrbot_plugin_lanyu_douyin",
       "name": "澜雨抖音",
-      "version": "0.21.1",
-      "url": "https://aka.doubaocdn.com/s/hhqNFdK504",
-      "size": 97028,
-      "sha256": "d3ca9b6072e24b7ee8de14f41a9cf238bc5d7a61b27fb283a8abb078e5f6abf8",
+      "version": "0.22.0",
+      "url": "https://aka.doubaocdn.com/s/iiZdUtUYq9",
+      "size": 97758,
+      "sha256": "3f20586c12249116e59da30e7fd47b7dd7cce051b0943cac41f6f0c67b77d3cb",
       "required": false,
-      "notes": "0.21.1 分享视频只看好友昵称：传了 who 就直接按昵称过白名单并走分享面板，不再强制查 1v1 私信联系人列表；只传 sec_uid 才尝试反查昵称，反查失败明确提示补 who。白名单仍只按昵称完全一致匹配。"
+      "notes": "0.22.0 分享视频卡片支持手机网桥回退：手机桥新增 /v1/share-card（手机桥 0.2.8+/澜雨 App v207+），douyin_share_video 桌面桥优先，桌面不可用或明确未发出时自动回退手机桥；桌面预检通过后超时/结果未确认不回退，避免重复分享。"
     },
     {
       "id": "astrbot_plugin_media_lens",
@@ -184,11 +184,11 @@
     }
   ],
   "app": {
-    "versionCode": 206,
-    "versionName": "3.1.4-lanyu206",
-    "url": "https://aka.doubaocdn.com/s/gvUVNcFYpa",
-    "size": 124786438,
-    "sha256": "8138bb0e2a2c671bd6a20e175b22fd473ccbe0e6ae88931137a80f5133d46cbd",
-    "notes": "3.1.4-lanyu206：主页「抖音本机桥」改为真正一键全链路，自动同步手机端工具脚本、安装/修复 dsh 运行时、按云端清单安装或更新抖音插件、插件有变化时重启 AstrBot、启动手机桥并校验版本与发作品能力；新增「随 App 启动自动拉起手机桥」开关（默认开）；修正 dsh 启动脚本与运行时环境里的手机桥版本号（统一 0.2.7）；主页卡片在手机桥启动后自动刷新为运行中。"
+    "versionCode": 207,
+    "versionName": "3.1.4-lanyu207",
+    "url": "https://aka.doubaocdn.com/s/UOdxM5XbeD",
+    "size": 124793043,
+    "sha256": "b85140e1f2ea5656e8ca6cd8e2d8f8522e4931cf20cc7d00d6f407709e5f9c64",
+    "notes": "3.1.4-lanyu207：手机桥升级 0.2.8，新增 /v1/share-card 分享视频卡片（含卡片后的附带说明）并自动同步 card-share.mjs 到容器；配合澜雨抖音插件 0.22.0，在桌面网桥不可用时自动回退手机网桥分享。主页一键部署/修复会同步新版手机桥与工具脚本。"
   }
 }
