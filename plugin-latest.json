@@ -165,12 +165,12 @@
     {
       "id": "astrbot_plugin_lanyu_douyin",
       "name": "澜雨抖音",
-      "version": "0.14.0",
-      "url": "https://aka.doubaocdn.com/s/Cv5NRUaEUi",
-      "size": 88058,
-      "sha256": "656c87b7eb664107dddb6d8e765095c79332663b31a5b01b25d238b8583a6c31",
+      "version": "0.15.0",
+      "url": "https://aka.doubaocdn.com/s/dVf3oP2DEs",
+      "size": 89415,
+      "sha256": "620d918695714867fa96402ae448decb53bf00f27700e5c40df988d54d7e741b",
       "required": false,
-      "notes": "0.14.0 接入手机网桥回退：桌面网桥与手机网桥分开检测联通性，读取/回复私信与评论优先走桌面网桥，桌面不可用才自动改用澜雨 App 内置手机桥（仅纯文字）；后台轮询沿用原逻辑但只提醒澜宝，不再强制必须回复或未回复重试，回不回、回什么由澜宝决定。新增 douyin_bridge_status 与手机桥配置/设置页状态。"
+      "notes": "0.15.0 手机桥支持单张图片：私信可发文字+单图或纯图片，评论可带图（文字可选），桌面桥仍优先；手机桥 0.2.3+ 才支持图片，旧版会明确提示升级；表情/收藏表情仍只支持桌面桥。双桥分开检测、只提醒澜宝不自动回复保持不变。"
     },
     {
       "id": "astrbot_plugin_media_lens",
@@ -184,11 +184,11 @@
     }
   ],
   "app": {
-    "versionCode": 199,
-    "versionName": "3.1.4-lanyu199",
-    "url": "https://aka.doubaocdn.com/s/XD1X3Ybh9X",
-    "size": 124715479,
-    "sha256": "1fd97d817611b4fb8e7b44b6ca31630f316fa950a1620daab825ce2fd528ce55",
-    "notes": "3.1.4-lanyu199：v198 诊断确认网页聊天里按文字/属性找不到「发送」按钮，改为按输入框右下角几何位置查找可点击元素（优先 send 字样/指针图标/最近按钮），并输出候选元素诊断；CDP 点击、页面内点击、Enter 三级兜底。手机桥 0.2.2。"
+    "versionCode": 200,
+    "versionName": "3.1.4-lanyu200",
+    "url": "https://aka.doubaocdn.com/s/d7tupuRBRV",
+    "size": 124720563,
+    "sha256": "7d5d03feddfdf38f10ef4837b01a822b930c053ab5f77720bfd53f6478675c0d",
+    "notes": "3.1.4-lanyu200：手机桥 0.2.3 新增单张图片能力——私信发图/评论带图（文字可选），沿用无头浏览器链路并校验原生发布请求确实带图片参数，旧版能力可被插件识别；修复发送与读回确认细节。"
   }
 }
