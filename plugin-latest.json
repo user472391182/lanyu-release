@@ -165,12 +165,12 @@
     {
       "id": "astrbot_plugin_lanyu_douyin",
       "name": "澜雨抖音",
-      "version": "0.21.0",
-      "url": "https://aka.doubaocdn.com/s/TrelunmZ3n",
-      "size": 96575,
-      "sha256": "3ba27fc53ceec931c3c5e2e599b2685cffc46a4b3d601639fe147ae2b1d3b3f0",
+      "version": "0.21.1",
+      "url": "https://aka.doubaocdn.com/s/hhqNFdK504",
+      "size": 97028,
+      "sha256": "d3ca9b6072e24b7ee8de14f41a9cf238bc5d7a61b27fb283a8abb078e5f6abf8",
       "required": false,
-      "notes": "0.21.0 白名单只按抖音昵称完全一致匹配：修复 v0.16.0 后只传 sec_uid 时把 sec_uid 当昵称导致昵称白名单误拦的问题；私信/分享白名单校验前会按 sec_uid 反查联系人真实昵称，设置页点选联系人只写入昵称。"
+      "notes": "0.21.1 分享视频只看好友昵称：传了 who 就直接按昵称过白名单并走分享面板，不再强制查 1v1 私信联系人列表；只传 sec_uid 才尝试反查昵称，反查失败明确提示补 who。白名单仍只按昵称完全一致匹配。"
     },
     {
       "id": "astrbot_plugin_media_lens",
