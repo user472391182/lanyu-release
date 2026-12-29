@@ -165,12 +165,12 @@
     {
       "id": "astrbot_plugin_lanyu_douyin",
       "name": "澜雨抖音",
-      "version": "0.18.0",
-      "url": "https://aka.doubaocdn.com/s/zyNF3NzsWm",
-      "size": 92516,
-      "sha256": "5130c6da7125a1c9af422c62a00e490cd26326365a52787f389e36aee2b4a3ad",
+      "version": "0.19.0",
+      "url": "https://aka.doubaocdn.com/s/CsdtvNqjCi",
+      "size": 94955,
+      "sha256": "0494ed980695167bb08e76e47e562d3b946fced77349ffd1fb07bd377662f857",
       "required": false,
-      "notes": "0.18.0 真 @ 评论支持手机网桥：开着手机桥时先用 2 秒短超时预检桌面桥，桌面关闭或预检失败直接走手机桥 /v1/comments/mention（容器 Chromium 点选 @ 弹层并回读校验 text_extra 的 sec_uid 绑定）；旧手机桥快速报不支持不再等 360 秒超时。桌面预检通过后发送阶段超时仍不回退，避免重复发送。"
+      "notes": "0.19.0 评论短信验证自动接码：真 @ 评论触发抖音短信安全验证时，手机桥保留验证任务返回 verification_required + job_id；澜宝在聊天里请减减发 6 位验证码，插件拦截该消息并自动提交手机桥完成填码、验证与评论区回读，随后在聊天回报结果。验证码只在内存中中转、不写入插件状态与日志，10 分钟未收到自动失效；支持发「取消」终止。需要澜雨 App 手机桥 0.2.6+（v203）。"
     },
     {
       "id": "astrbot_plugin_media_lens",
@@ -184,11 +184,11 @@
     }
   ],
   "app": {
-    "versionCode": 202,
-    "versionName": "3.1.4-lanyu202",
-    "url": "https://aka.doubaocdn.com/s/vu9K2azsXq",
-    "size": 124745248,
-    "sha256": "6da91b66927ba8d6d17b64972fb13742c3906f4eeabb1bf37ad79c633ec2dfab",
-    "notes": "3.1.4-lanyu202：手机桥升 0.2.5，新增 /v1/comments/mention 真 @ 评论（容器 Chromium 点选 @ 弹层，回读评论区校验 text_extra 的 sec_uid 绑定）；App 启动自动同步真@脚本与评论解析 V2；能识别抖音短信安全验证并如实返回 verification_required，不再假成功或等签名器报错。"
+    "versionCode": 203,
+    "versionName": "3.1.4-lanyu203",
+    "url": "https://aka.doubaocdn.com/s/SGTDrvs5kN",
+    "size": 124750060,
+    "sha256": "2f5d47395893a4e53ea825678f213eb9ed27acfc01f4207d16a9c0257a829b93",
+    "notes": "3.1.4-lanyu203：手机桥升 0.2.6，新增评论短信验证任务状态机（/v1/comments/mention 进入 pending 返回 verification_required + job_id，新增 sms/submit 与 sms/cancel 接口）及真@脚本 V5（优先调用验证弹层 onSend 发码、验证后轮询回读）；App 启动自动同步新桥与新脚本。"
   }
 }
