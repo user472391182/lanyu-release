@@ -165,12 +165,12 @@
     {
       "id": "astrbot_plugin_lanyu_douyin",
       "name": "澜雨抖音",
-      "version": "0.16.0",
-      "url": "https://aka.doubaocdn.com/s/6d2oHWhVMT",
-      "size": 90467,
-      "sha256": "ae22bfef29b4ccc4ca26f394480daee5d19ee5e8bccdd5f5f39876cf7e7feb1c",
+      "version": "0.17.0",
+      "url": "https://aka.doubaocdn.com/s/RvsmxduFdn",
+      "size": 91567,
+      "sha256": "15b7143c6128f9dcfa2aebbf5ace881046b192c305148edc966601085e7ef8e6",
       "required": false,
-      "notes": "0.16.0 修复桌面关闭时澜宝发私信超时：已有 sec_uid 直接发送、不再先拉联系人列表；douyin_dm_send / douyin_comment_reply 设置单独更长执行超时（480/420 秒），避免被 AstrBot 默认 120 秒中断；超时失败信息附带阶段耗时；手机桥私信带图等待上限对齐 330 秒。"
+      "notes": "0.17.0 修复桌面关闭时发私信/评论仍卡到超时：开着手机桥时，发送前先用 2 秒短超时预检桌面桥 /douyin/dsh/status；预检失败说明尚未发送，直接走手机桥，不再等 180/240 秒；预检通过后桌面发送阶段超时仍不回退手机桥，避免重复发送。手机桥关闭时保持原逻辑直接走桌面桥。"
     },
     {
       "id": "astrbot_plugin_media_lens",
