@@ -184,11 +184,11 @@
     }
   ],
   "app": {
-    "versionCode": 200,
-    "versionName": "3.1.4-lanyu200",
-    "url": "https://aka.doubaocdn.com/s/d7tupuRBRV",
-    "size": 124720563,
-    "sha256": "7d5d03feddfdf38f10ef4837b01a822b930c053ab5f77720bfd53f6478675c0d",
-    "notes": "3.1.4-lanyu200：手机桥 0.2.3 新增单张图片能力——私信发图/评论带图（文字可选），沿用无头浏览器链路并校验原生发布请求确实带图片参数，旧版能力可被插件识别；修复发送与读回确认细节。"
+    "versionCode": 201,
+    "versionName": "3.1.4-lanyu201",
+    "url": "https://aka.doubaocdn.com/s/6h7su9DejP",
+    "size": 124731059,
+    "sha256": "9463b23db3eb397435f29671750f13fe345c8bc3777a858dde17cee58787562b",
+    "notes": "3.1.4-lanyu201：新增「调试维护接口」开关（默认关闭），开启后手机桥 0.2.4 提供 /v1/maintenance/status、exec、read，仅限 127.0.0.1 + Token（经 ADB 转发使用），方便助手直接操作 proot/AstrBot 内部环境；状态接口同步返回维护开关状态，关闭后立即拒绝访问。"
   }
 }
