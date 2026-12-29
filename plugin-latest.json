@@ -165,12 +165,12 @@
     {
       "id": "astrbot_plugin_lanyu_douyin",
       "name": "澜雨抖音",
-      "version": "0.20.0",
-      "url": "https://aka.doubaocdn.com/s/XGmjGkYU9T",
-      "size": 96263,
-      "sha256": "fce32be46057763d08e3978ab7dd16e9a17b6c5ca8fdb7dbb5274a2872c86d96",
+      "version": "0.21.0",
+      "url": "https://aka.doubaocdn.com/s/TrelunmZ3n",
+      "size": 96575,
+      "sha256": "3ba27fc53ceec931c3c5e2e599b2685cffc46a4b3d601639fe147ae2b1d3b3f0",
       "required": false,
-      "notes": "0.20.0 手机桥支持发布作品：手机桥 0.2.7+（澜雨 App v205+）新增 POST /v1/work/publish，支持视频/图文/文章发布、标题/描述/@好友/曲库配乐/可见范围；douyin_publish_work 桌面桥优先，开着手机桥先 2 秒预检桌面桥，桌面不可用或明确未发布失败时回退手机桥；手机 POSIX 路径直走手机桥；发布非幂等，桌面桥超时/未确认/安全验证绝不回退，避免重复发布。"
+      "notes": "0.21.0 白名单只按抖音昵称完全一致匹配：修复 v0.16.0 后只传 sec_uid 时把 sec_uid 当昵称导致昵称白名单误拦的问题；私信/分享白名单校验前会按 sec_uid 反查联系人真实昵称，设置页点选联系人只写入昵称。"
     },
     {
       "id": "astrbot_plugin_media_lens",
