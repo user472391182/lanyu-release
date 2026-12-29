@@ -184,11 +184,11 @@
     }
   ],
   "app": {
-    "versionCode": 201,
-    "versionName": "3.1.4-lanyu201",
-    "url": "https://aka.doubaocdn.com/s/6h7su9DejP",
-    "size": 124731059,
-    "sha256": "9463b23db3eb397435f29671750f13fe345c8bc3777a858dde17cee58787562b",
-    "notes": "3.1.4-lanyu201：新增「调试维护接口」开关（默认关闭），开启后手机桥 0.2.4 提供 /v1/maintenance/status、exec、read，仅限 127.0.0.1 + Token（经 ADB 转发使用），方便助手直接操作 proot/AstrBot 内部环境；状态接口同步返回维护开关状态，关闭后立即拒绝访问。"
+    "versionCode": 202,
+    "versionName": "3.1.4-lanyu202",
+    "url": "https://aka.doubaocdn.com/s/vu9K2azsXq",
+    "size": 124745248,
+    "sha256": "6da91b66927ba8d6d17b64972fb13742c3906f4eeabb1bf37ad79c633ec2dfab",
+    "notes": "3.1.4-lanyu202：手机桥升 0.2.5，新增 /v1/comments/mention 真 @ 评论（容器 Chromium 点选 @ 弹层，回读评论区校验 text_extra 的 sec_uid 绑定）；App 启动自动同步真@脚本与评论解析 V2；能识别抖音短信安全验证并如实返回 verification_required，不再假成功或等签名器报错。"
   }
 }
