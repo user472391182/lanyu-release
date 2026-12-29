@@ -127,11 +127,11 @@
     {
       "id": "astrbot_plugin_memory_vault",
       "name": "澜雨记忆库",
-      "version": "0.9.3",
-      "url": "https://aka.doubaocdn.com/s/AcncttTufO",
-      "size": 96167,
-      "sha256": "1d80c5370b8876153c01aaeb4bea264df3a066c56e5ff89dd9c18cd6ac17d570",
-      "notes": "0.9.3 识屏记忆默认只保留最近 7 天：定时截屏与澜宝主动识屏生成的记忆笔记、以及原话归档里的识屏行，超期自动清理；其他聊天/朋友圈/手动记忆不受影响。"
+      "version": "0.9.4",
+      "url": "https://aka.doubaocdn.com/s/HOTp2TjC7J",
+      "size": 98869,
+      "sha256": "3578a6182fbb591830cc942749802828625bb2c63fe0fb8600cadd42b095684e",
+      "notes": "0.9.4 记忆库管理页新增「清空记忆库」一键清空：输入「清空」二次确认，先自动备份当前账号完整数据成 ZIP，再清空正式记忆/待确认/Archive/拾星原话/日记缓存/拾星进度/短期缓冲并重建空库；self_app 的澜宝日记不动。"
     },
     {
       "id": "astrbot_plugin_lanyu_backup",
