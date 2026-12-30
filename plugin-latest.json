@@ -127,11 +127,11 @@
     {
       "id": "astrbot_plugin_memory_vault",
       "name": "澜雨记忆库",
-      "version": "0.9.4",
-      "url": "https://aka.doubaocdn.com/s/HOTp2TjC7J",
-      "size": 98869,
-      "sha256": "3578a6182fbb591830cc942749802828625bb2c63fe0fb8600cadd42b095684e",
-      "notes": "0.9.4 记忆库管理页新增「清空记忆库」一键清空：输入「清空」二次确认，先自动备份当前账号完整数据成 ZIP，再清空正式记忆/待确认/Archive/拾星原话/日记缓存/拾星进度/短期缓冲并重建空库；self_app 的澜宝日记不动。"
+      "version": "0.9.5",
+      "url": "https://aka.doubaocdn.com/s/vFVacGwNHd",
+      "size": 108048,
+      "sha256": "d713f7daac682337a1dd34575abf8a5bf79898b59a0ad6d58206593c37e67056",
+      "notes": "0.9.5 借鉴高意义事件保护、情绪权重与遗忘曲线：新记忆自动带 importance / emotion / emotion_weight / protected，约定、边界、明确要求记住和重要档案受保护；召回按重要度、情绪与年龄平滑衰减；低价值旧记忆超期只标 stale 降权，不删除文件。保留 0.9.4 一键清空记忆库、0.9.3 识屏保留期等全部功能，旧 Markdown 记忆向后兼容。"
     },
     {
       "id": "astrbot_plugin_lanyu_backup",
