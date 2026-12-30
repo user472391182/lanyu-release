@@ -1,28 +1,28 @@
 {
   "plugin": "astrbot_plugin_self_app",
-  "version": "1.8.275",
-  "url": "https://aka.doubaocdn.com/s/iFBPviTVed",
-  "size": 269702,
-  "sha256": "32f09b5988941e39cfb28fa2c4d99a28d97ee2bcd3c1db386d85e3027859c6c2",
+  "version": "1.8.276",
+  "url": "https://aka.doubaocdn.com/s/R6WdU6w9nv",
+  "size": 271630,
+  "sha256": "25f427ca538385adf0fa6e2630823c3a3e179e344fee1c3025c43983b4625cd6",
   "layout": "flat",
-  "note": "1.8.275 识屏气泡交回澜宝自己：识屏模型除记录 app/act/topic/note，还要自己决定这次要不要说话、说什么（say 可为空串＝这次安静），并带上当前时间和上次开口间隔由她拿捏；桌面端有内容才冒泡演呆毛雷达，空串就静默。在 1.8.274 基础上只动 deskview.py，定时截图不变。",
+  "note": "1.8.276 后台推送接口 /admin/push_test 支持 image_data（data:image/...;base64，≤6MB）随文字一起推到指定账号聊天窗，并归一 uid、使用唯一 msg_id；用于澜雨抖音插件把创作者中心登录二维码图片直接发到澜雨桌面聊天。其余功能与 1.8.275 一致。",
   "plugin_detail": {
-    "version": "1.8.275",
-    "url": "https://aka.doubaocdn.com/s/iFBPviTVed",
-    "size": 269702,
-    "sha256": "32f09b5988941e39cfb28fa2c4d99a28d97ee2bcd3c1db386d85e3027859c6c2",
-    "notes": "1.8.275 识屏气泡交回澜宝自己：识屏模型除记录 app/act/topic/note，还要自己决定这次要不要说话、说什么（say 可为空串＝这次安静），并带上当前时间和上次开口间隔由她拿捏；桌面端有内容才冒泡演呆毛雷达，空串就静默。在 1.8.274 基础上只动 deskview.py，定时截图不变。"
+    "version": "1.8.276",
+    "url": "https://aka.doubaocdn.com/s/R6WdU6w9nv",
+    "size": 271630,
+    "sha256": "25f427ca538385adf0fa6e2630823c3a3e179e344fee1c3025c43983b4625cd6",
+    "notes": "1.8.276 后台推送接口 /admin/push_test 支持 image_data（data:image/...;base64，≤6MB）随文字一起推到指定账号聊天窗，并归一 uid、使用唯一 msg_id；用于澜雨抖音插件把创作者中心登录二维码图片直接发到澜雨桌面聊天。其余功能与 1.8.275 一致。"
   },
   "plugins": [
     {
       "id": "astrbot_plugin_self_app",
       "name": "澜雨直连",
-      "version": "1.8.275",
-      "url": "https://aka.doubaocdn.com/s/iFBPviTVed",
-      "size": 269702,
-      "sha256": "32f09b5988941e39cfb28fa2c4d99a28d97ee2bcd3c1db386d85e3027859c6c2",
+      "version": "1.8.276",
+      "url": "https://aka.doubaocdn.com/s/R6WdU6w9nv",
+      "size": 271630,
+      "sha256": "25f427ca538385adf0fa6e2630823c3a3e179e344fee1c3025c43983b4625cd6",
       "required": true,
-      "notes": "1.8.275 识屏气泡交回澜宝自己：识屏模型除记录 app/act/topic/note，还要自己决定这次要不要说话、说什么（say 可为空串＝这次安静），并带上当前时间和上次开口间隔由她拿捏；桌面端有内容才冒泡演呆毛雷达，空串就静默。在 1.8.274 基础上只动 deskview.py，定时截图不变。"
+      "notes": "1.8.276 后台推送接口 /admin/push_test 支持 image_data（data:image/...;base64，≤6MB）随文字一起推到指定账号聊天窗，并归一 uid、使用唯一 msg_id；用于澜雨抖音插件把创作者中心登录二维码图片直接发到澜雨桌面聊天。其余功能与 1.8.275 一致。"
     },
     {
       "id": "astrbot_plugin_lanyu_tools",
@@ -165,12 +165,12 @@
     {
       "id": "astrbot_plugin_lanyu_douyin",
       "name": "澜雨抖音",
-      "version": "0.22.0",
-      "url": "https://aka.doubaocdn.com/s/iiZdUtUYq9",
-      "size": 97758,
-      "sha256": "3f20586c12249116e59da30e7fd47b7dd7cce051b0943cac41f6f0c67b77d3cb",
+      "version": "0.22.1",
+      "url": "https://aka.doubaocdn.com/s/VDH1ZTkKYJ",
+      "size": 99223,
+      "sha256": "dc2f0fb83e41baac5426d88f3093abe02ca06d5cb2f8ebb836da09f8c5fc19f6",
       "required": false,
-      "notes": "0.22.0 分享视频卡片支持手机网桥回退：手机桥新增 /v1/share-card（手机桥 0.2.8+/澜雨 App v207+），douyin_share_video 桌面桥优先，桌面不可用或明确未发出时自动回退手机桥；桌面预检通过后超时/结果未确认不回退，避免重复分享。"
+      "notes": "通过澜雨桌面/手机网桥读/回抖音私信与评论、刷抖音推荐并分享。0.22.1 发布作品遇到抖音创作者中心登录态失效时，把桌面发布脚本抓到的登录二维码经本机 self_app 直接发到澜雨桌面聊天（同二维码 180 秒内不重复发），并提示扫码后重试；若回退手机桥也失败会保留桌面二维码，不会丢。0.22.0 分享视频卡片支持手机网桥回退：手机桥新增 /v1/share-card（手机桥 0.2.8+/澜雨 App v207+），douyin_share_video 桌面桥优先，桌面不可用或明确未发出时自动回退手机桥；预检通过后超时/结果未确认不回退，避免重复分享。0.21.1 分享视频只看好友昵称：传了 who 就直接按昵称过白名单并走分享面板，不再强制查1v1私信联系人列表；只传 sec_uid 才尝试反查昵称，反查失败明确提示补 who。0.21.0 白名单只按抖音昵称完全一致匹配：修复 0.16.0 后只传 sec_uid 时把 sec_uid 当昵称导致昵称白名单误拦的问题；私信/分享白名单校验前会按 sec_uid 反查联系人真实昵称。0.20.0 手机桥支持发布作品：手机桥新增 /v1/work/publish（手机桥 0.2.7+/澜雨 App v205+），douyin_publish_work 支持桌面桥优先、桌面不可用或明确未发布失败时回退手机桥，POSIX 路径直走手机桥，超时/未确认不回退避免重复发布。0.19.0 评论短信验证自动接码：真 @ 评论触发抖音短信安全验证时，澜宝会在聊天里请减减发 6 位验证码，收到后自动提交手机桥完成填码/验证/回读，临时验证码不写入插件状态与日志；手机桥 0.2.6+（澜雨 App v203）支持 pending 验证任务与短信提交/取消接口。0.18.0 真 @ 评论支持手机网桥：开着手机桥时先 2 秒短超时预检桌面桥，桌面不可用且手机桥 0.2.5+（App v202）时自动走手机桥 /v1/comments/mention（容器 Chromium 点选 @ 弹层并回读 text_extra 校验绑定），旧手机桥快速报不支持不再等 360 秒超时。0.17.0 修复桌面关闭时发送仍卡到超时：开着手机桥时发私信/评论前先 2 秒短超时预检桌面桥 /douyin/dsh/status，预检失败直接走手机桥；预检通过后桌面发送超时仍不回退避免重复发送。0.16.0 有 sec_uid 不再拉联系人列表，发送工具设置单独超时并带耗时诊断。0.15.0 手机网桥支持单张图片：桌面网桥不可用时，私信和评论回复可带一张图片（文字可选），手机桥 0.2.3+ 支持，旧版手机桥会明确拒绝图片不静默降级；表情/收藏表情仍仅桌面桥支持。0.14.0 新增手机网桥回退：桌面网桥与手机网桥连通性分开检测，读取/回复私信与评论优先走桌面网桥，桌面不可用自动改用澜雨 App 内置手机桥（仅纯文字）；后台轮询沿用原逻辑但只提醒澜宝，不再强制必须回复或未回复重试，回不回、回什么由澜宝决定。0.13.2 修复在线更新包结构：去掉 ZIP 里的目录条目（views/ 等），兼容澜雨 App 在线更新解包器，避免在线安装失败；本地安装与选配乐功能不变。0.13.1 修复旧版 AstrBot 安装时误把 .astrbot-plugin 资源目录当文件读取导致的安装失败，移除该可选国际化目录，选配乐功能不变。0.13.0 发布器支持选抖音曲库配乐：douyin_publish_work 与 douyin_publish_generated_image 新增 music 参数（歌曲名/歌手/风格关键词），发布时在发布页「选择音乐」搜索、选用并回读实际歌名与作者；只支持抖音曲库音乐，不能上传本地音频文件，选不上会中止发布。0.12.0 lanyu_screenshot 截完图后会用视觉模型认一眼画面（应用/在干什么/主题），结果回给澜宝，并按 kind=screen_active 写进记忆库收件箱（「主动识屏」标识），与定时/桌宠截屏的 screen 分开；识别失败或命中隐私词只发图不写库。0.11.3 新增 lanyu_screenshot 主动整屏截图并发到当前聊天。0.11.2 让 douyin_comments_read 把评论里的图片/表情作为多模态 ImageContent 直接交给模型看懂，不再只返回链接；0.11.1 在 0.11.0 基础上合入私信/评论表情与图片媒体能力：douyin_dm_send 支持抖音原生/收藏表情（emoji）与图片（image_url/image_base64），douyin_comment_reply 支持带图评论，douyin_dm_read/douyin_comments_read 读出 [图]/[表情] 标注（评论区贴纸图片从 sticker.static_url 读取），后台收到带图私信时用 ImageInput 喂给澜宝理解，图片/表情发送同样受重复发送防护。0.11.0 新增 douyin_delete_work：澜宝可按作品 ID 删除当前登录账号自己已发布的一条作品（视频/图文/文章），只支持单条、调用即直接删除，不再二次确认；删除后回读作品列表确认消失，并支持可选 title 校验防止删错。0.10.0 新增 douyin_publish_generated_image：澜宝生图插件生成图片后，可把 AstrBot 侧本地路径、http(s) URL 或 base64 传回电脑，自动保存到 D:\\澜宝文件库\\图片 后再发布抖音图文，减减已授权无需确认；douyin_publish_work 的 kind=image 也兼容生图结果。0.9.0 发布渠道从视频扩展到图文和文章：douyin_publish_work 新增 kind=image（1~35 张图片）与 kind=article（标题/摘要/正文<=20000字/必填封面/可选头图），不做全景视频；仍默认预览、confirm=true 才发布。0.8.1 修复私信/评论重复发送：同目标同正文 120 秒内幂等拦截，发送结果未确认不再自动重试；同时修复评论楼层丢失（通知 root_comment_id 透传、顶层评论自动识别、后台自动补楼根，配合澜雨桌面新版发布器直接签名发送，不再依赖页面滚动找楼层）。0.8.0 发作品支持真 @ 好友（mentions 参数，多个昵称用逗号分隔，最多 5 个），发布时走抖音 @ 弹层点选并回读 mention 节点，支持同时 @ 多人；仍受 @ 白名单过滤，同名歧义/找不到会中止发布。0.7.1 修复 lanyu_files_search 的 limit 参数类型标注导致 AstrBot 插件加载失败。0.7.0 新增 lanyu_files_search：通过澜雨桌面本机 Everything 索引静默搜索电脑文件（默认只搜视频，不打开 Everything 窗口），配合 douyin_publish_work 可按文件名或最新视频直接发作品。0.6.0 新增 douyin_publish_work：用当前登录账号在抖音创作者中心发布视频作品，支持标题/描述/可见范围（公开、好友、仅自己可见），默认先预览、confirm=true 才真正上传发布，发布后回读 aweme_id 并如实报告登录/安全验证/未确认；活跃状态改为调用任意抖音工具（含插件自动触发）即续期，不再只靠轮询到新消息；检测到新私信/新评论时插件不代发，但强制澜宝必须调用发送工具回复，未调用会重试。0.5.2 修复评论区真 @ 假成功：发布前强制校验真正的 mention token、拒绝补普通 @ 文本；同名候选多账号直接报歧义，不再按宽度瞎点；发布后回读评论接口 text_extra 并核对目标 sec_uid；识别抖音安全验证/未真正发布，明确报失败不再假成功。0.5.1 新增：独立「澜雨抖音 · 设置」页面（大表单改白名单/开关/关键词/轮询/自动刷，支持从联系人列表点选加入）；白名单三套分离且各自带开关，可直接填抖音昵称或 sec_uid；分享白名单独立；回复评论不再按白名单过滤；静默轮询默认 300 秒并可后台修改。0.5.0：douyin_feed 刷推荐流、关注关键词、douyin_share_video 分享卡片、douyin_comment_mention 评论区真 @、可选后台自动刷。"
     },
     {
       "id": "astrbot_plugin_media_lens",
