@@ -184,11 +184,11 @@
     }
   ],
   "app": {
-    "versionCode": 207,
-    "versionName": "3.1.4-lanyu207",
-    "url": "https://aka.doubaocdn.com/s/UOdxM5XbeD",
-    "size": 124793043,
-    "sha256": "b85140e1f2ea5656e8ca6cd8e2d8f8522e4931cf20cc7d00d6f407709e5f9c64",
-    "notes": "3.1.4-lanyu207：手机桥升级 0.2.8，新增 /v1/share-card 分享视频卡片（含卡片后的附带说明）并自动同步 card-share.mjs 到容器；配合澜雨抖音插件 0.22.0，在桌面网桥不可用时自动回退手机网桥分享。主页一键部署/修复会同步新版手机桥与工具脚本。"
+    "versionCode": 208,
+    "versionName": "3.1.4-lanyu208",
+    "url": "https://aka.doubaocdn.com/s/omwUCMlfLr",
+    "size": 124798395,
+    "sha256": "8373a6b1175c62b0aba7eed716823f40ca50d22391bcc43e1705ddb494e18306",
+    "notes": "3.1.4-lanyu208：修复启动时点跳过动画偶发闪退。主页改为只初始化访问过的 Tab（首屏不再提前拉起 WebView/聊天/终端），AstrBot、手机桥和公网恢复延后到主页首帧稳定后错峰启动；开屏视频未就绪时不再把 mp4 当图片解码，补初始化超时和早跳时的安全释放。"
   }
 }
