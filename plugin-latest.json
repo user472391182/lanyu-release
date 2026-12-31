@@ -184,11 +184,11 @@
     }
   ],
   "app": {
-    "versionCode": 210,
-    "versionName": "3.1.4-lanyu210",
-    "url": "https://aka.doubaocdn.com/s/zxwVUp8OVE",
-    "size": 124818603,
-    "sha256": "d415e9d91f51d8032e642d22e3f1eea07793a9d8157b9a30472cec0d4c1a09c3",
-    "notes": "3.1.4-lanyu210：修复抖音手机桥退出登录/切换账号清不掉 Cookie。一键更新/修复抖音桥改为强制重启并校验桥版本（内置桥升级到 0.3.0），旧桥不再被复用；退出登录时桥接口删除失败也会直接清理容器内 Cookie 文件及旧版迁移副本；App 内抖音登录页加强 WebView 抖音域名与子路径 Cookie 清理，仍有 sessionid 残留时兜底清空并恢复本地面板登录态，进入登录页前校验旧登录态已清干净。"
+    "versionCode": 211,
+    "versionName": "3.1.4-lanyu211",
+    "url": "https://aka.doubaocdn.com/s/VELWHSvjUD",
+    "size": 124834811,
+    "sha256": "069275c9af50661d2d3d1c2deed6371eca96468c85eb809654c187a72aa437c9",
+    "notes": "3.1.4-lanyu211：澜雨 App 状态页改成桌面端同款玻璃卡片布局——生命指标拆成独立卡片，新增「抖音今日」三张卡片（刷到视频/回评论/回私信，合计 + 后台/手动），亲密度与照顾按钮卡片化，文案中的「自动」统一改为「后台」。"
   }
 }
