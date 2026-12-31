@@ -184,11 +184,11 @@
     }
   ],
   "app": {
-    "versionCode": 208,
-    "versionName": "3.1.4-lanyu208",
-    "url": "https://aka.doubaocdn.com/s/omwUCMlfLr",
-    "size": 124798395,
-    "sha256": "8373a6b1175c62b0aba7eed716823f40ca50d22391bcc43e1705ddb494e18306",
-    "notes": "3.1.4-lanyu208：修复启动时点跳过动画偶发闪退。主页改为只初始化访问过的 Tab（首屏不再提前拉起 WebView/聊天/终端），AstrBot、手机桥和公网恢复延后到主页首帧稳定后错峰启动；开屏视频未就绪时不再把 mp4 当图片解码，补初始化超时和早跳时的安全释放。"
+    "versionCode": 210,
+    "versionName": "3.1.4-lanyu210",
+    "url": "https://aka.doubaocdn.com/s/zxwVUp8OVE",
+    "size": 124818603,
+    "sha256": "d415e9d91f51d8032e642d22e3f1eea07793a9d8157b9a30472cec0d4c1a09c3",
+    "notes": "3.1.4-lanyu210：修复抖音手机桥退出登录/切换账号清不掉 Cookie。一键更新/修复抖音桥改为强制重启并校验桥版本（内置桥升级到 0.3.0），旧桥不再被复用；退出登录时桥接口删除失败也会直接清理容器内 Cookie 文件及旧版迁移副本；App 内抖音登录页加强 WebView 抖音域名与子路径 Cookie 清理，仍有 sessionid 残留时兜底清空并恢复本地面板登录态，进入登录页前校验旧登录态已清干净。"
   }
 }
