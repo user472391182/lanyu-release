@@ -1,28 +1,28 @@
 {
   "plugin": "astrbot_plugin_self_app",
-  "version": "1.8.276",
-  "url": "https://aka.doubaocdn.com/s/R6WdU6w9nv",
-  "size": 271630,
-  "sha256": "25f427ca538385adf0fa6e2630823c3a3e179e344fee1c3025c43983b4625cd6",
+  "version": "1.8.278",
+  "url": "https://aka.doubaocdn.com/s/DtEcAp8HRY",
+  "size": 276263,
+  "sha256": "cf9548fad7f34189df9719d377054d4e04c85eb3a0598f48dc262256453641b2",
   "layout": "flat",
-  "note": "1.8.276 后台推送接口 /admin/push_test 支持 image_data（data:image/...;base64，≤6MB）随文字一起推到指定账号聊天窗，并归一 uid、使用唯一 msg_id；用于澜雨抖音插件把创作者中心登录二维码图片直接发到澜雨桌面聊天。其余功能与 1.8.275 一致。",
+  "note": "1.8.278 新增澜宝按日程与时间主动控制澜雨桌宠：可切换动作、移动到预设区域并附带气泡，采用轻量定时决策、最短间隔 35 分钟、每日最多 8 次、默认 23-8 安静时段，不新增常驻工具；移动时使用走路动画。",
   "plugin_detail": {
-    "version": "1.8.276",
-    "url": "https://aka.doubaocdn.com/s/R6WdU6w9nv",
-    "size": 271630,
-    "sha256": "25f427ca538385adf0fa6e2630823c3a3e179e344fee1c3025c43983b4625cd6",
-    "notes": "1.8.276 后台推送接口 /admin/push_test 支持 image_data（data:image/...;base64，≤6MB）随文字一起推到指定账号聊天窗，并归一 uid、使用唯一 msg_id；用于澜雨抖音插件把创作者中心登录二维码图片直接发到澜雨桌面聊天。其余功能与 1.8.275 一致。"
+    "version": "1.8.278",
+    "url": "https://aka.doubaocdn.com/s/DtEcAp8HRY",
+    "size": 276263,
+    "sha256": "cf9548fad7f34189df9719d377054d4e04c85eb3a0598f48dc262256453641b2",
+    "notes": "1.8.278 新增澜宝按日程与时间主动控制澜雨桌宠：可切换动作、移动到预设区域并附带气泡，采用轻量定时决策、最短间隔 35 分钟、每日最多 8 次、默认 23-8 安静时段，不新增常驻工具；移动时使用走路动画。"
   },
   "plugins": [
     {
       "id": "astrbot_plugin_self_app",
       "name": "澜雨直连",
-      "version": "1.8.276",
-      "url": "https://aka.doubaocdn.com/s/R6WdU6w9nv",
-      "size": 271630,
-      "sha256": "25f427ca538385adf0fa6e2630823c3a3e179e344fee1c3025c43983b4625cd6",
+      "version": "1.8.278",
+      "url": "https://aka.doubaocdn.com/s/DtEcAp8HRY",
+      "size": 276263,
+      "sha256": "cf9548fad7f34189df9719d377054d4e04c85eb3a0598f48dc262256453641b2",
       "required": true,
-      "notes": "1.8.276 后台推送接口 /admin/push_test 支持 image_data（data:image/...;base64，≤6MB）随文字一起推到指定账号聊天窗，并归一 uid、使用唯一 msg_id；用于澜雨抖音插件把创作者中心登录二维码图片直接发到澜雨桌面聊天。其余功能与 1.8.275 一致。"
+      "notes": "1.8.278 新增澜宝按日程与时间主动控制澜雨桌宠：可切换动作、移动到预设区域并附带气泡，采用轻量定时决策、最短间隔 35 分钟、每日最多 8 次、默认 23-8 安静时段，不新增常驻工具；移动时使用走路动画。"
     },
     {
       "id": "astrbot_plugin_lanyu_tools",
