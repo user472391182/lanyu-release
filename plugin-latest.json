@@ -91,11 +91,11 @@
     {
       "id": "astrbot_plugin_sticker_book",
       "name": "澜雨表情簿",
-      "version": "1.1.13",
-      "url": "https://aka.doubaocdn.com/s/uPgXZUwlJs",
-      "size": 46065,
-      "sha256": "dcf309c7ac89c1327fb8907f449966863bddee88178be9ca5a2914513596231a",
-      "notes": "仅改署名：作者「义父的插件工坊」统一改为「减减」，功能与配置零改动"
+      "version": "1.1.14",
+      "url": "https://aka.doubaocdn.com/s/pjwJV0UupK",
+      "size": 46392,
+      "sha256": "45a1ddc7d077a6b529b7cf5c18a9af3d60be2c6ca54ef6efd6893b7ccbb83b1d",
+      "notes": "1.1.14 修复 AstrBot 后台插件页 iframe 拦截 window.confirm 导致「删除选中」点了没反应：删除、清空标签、识图选中、全库重扫全部改为按钮内 3 秒两步确认；新增卡片右上角「删除」和编辑弹窗「删除这张」入口，删除时同步清理原图与缩略图。"
     },
     {
       "id": "astrbot_plugin_qwen_tts",
