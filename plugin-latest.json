@@ -136,11 +136,11 @@
     {
       "id": "astrbot_plugin_lanyu_backup",
       "name": "澜雨定时备份",
-      "version": "1.0.6",
-      "url": "https://aka.doubaocdn.com/s/5RHA8CjSrQ",
-      "size": 10510,
-      "sha256": "05855d141aff5f4c1cc63a21edc6e4622ec84281bf83d1acbe0971a7ae79ef49",
-      "notes": "仅改署名：作者「义父的插件工坊」统一改为「减减」，功能与配置零改动"
+      "version": "1.1.0",
+      "url": "https://aka.doubaocdn.com/s/TqhzpMMdkp",
+      "size": 30509,
+      "sha256": "1835381384f58b411fca612ebfc00d03eca0fa6959a744aa9ecc19323128fa7f",
+      "notes": "1.1.0 新增后台「备份恢复」视图：可查看坚果云云端备份、上传本地 zip 一键恢复，恢复前自动做本机保护备份并默认跳过备份插件自身配置（避免覆盖当前坚果云账号），恢复后提示重启 AstrBot；备份范围补齐 data_v4.db（SQLite 一致快照）、config/ 全部插件配置（含 API Key / 模型 ID）、cmd_config.json、作息表、情感自习、表情簿、生命状态、晚安联动、绘图状态、DeepSeek 用量和记忆库旁路收件箱；修正 selfapp 快照路径；含配置/Key 时强制 AES-256 加密，缺 pyzipper 或密码为空直接中止、不再退回明文；MD5 去重改按内容摘要，AES 包不再每次重复上传。"
     },
     {
       "id": "astrbot_plugin_deepseek_usage",
