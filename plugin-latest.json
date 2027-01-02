@@ -175,12 +175,12 @@
     {
       "id": "astrbot_plugin_lanyu_douyin",
       "name": "澜雨抖音",
-      "version": "0.23.3",
-      "url": "https://aka.doubaocdn.com/s/5Ud7WNSDS2",
-      "size": 104778,
-      "sha256": "0b07c1387020ca77fc806d2de78885d7130f3af46f55890ec1870edfe2e64172",
+      "version": "0.23.4",
+      "url": "https://aka.doubaocdn.com/s/KULGxPktDw",
+      "size": 105576,
+      "sha256": "49a851ee88b0b44f95869389092076349b579416a244494244ae30f1bf64694b",
       "required": false,
-      "notes": "0.23.3 新增今日用量记录：后台自动/手动刷到的视频数、后台自动/手动回评论数、后台自动/手动回私信数写入 usage_state.json（按天重置），供 self_app 状态页「抖音今日」读取；工具兼容与业务逻辑不变。"
+      "notes": "0.23.4 抖音公共规则改为关键词触发：仅在当前消息/最近 4 条上下文命中抖音关键词（与 self_app 抖音工具门控对齐）或抖音自动轮次时注入 system_prompt，普通聊天不再每轮白带规则；工具兼容与业务逻辑不变。"
     },
     {
       "id": "astrbot_plugin_media_lens",
