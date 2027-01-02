@@ -1,110 +1,120 @@
 {
   "plugin": "astrbot_plugin_self_app",
-  "version": "1.8.280",
-  "url": "https://aka.doubaocdn.com/s/YKjrBx19E6",
-  "size": 285764,
-  "sha256": "cace886d77b89fc498e95c46f43e86c4011fbdd0a2a9cc2077f3b2c114c9388b",
+  "version": "1.8.282",
+  "url": "https://aka.doubaocdn.com/s/YYyiJ43HaS",
+  "size": 291397,
+  "sha256": "39f2d2599d3b60e8217263dc2b73b1b13fdcd65e626f7944dcc7f498b87708f5",
   "layout": "flat",
-  "note": "1.8.280 新增免打扰时段与聊天桌宠指令：dnd_enabled 默认开、dnd_hours 默认 23-8（支持跨零点，留空或 off 关闭）；免打扰时段内澜雨 App 的聊天请求摘掉全部工具（请求级，不碰全局 llm_tools、不影响其他平台），不注入桌宠小分身规则、忽略聊天里的 @@PET 自发起念、后台桌宠循环暂停；新增不依赖 llm_tool 的确定性聊天指令解析，支持「让桌宠去左下/右下/中下/左上/右上/中间」、「跳个舞/表演小提琴/写代码/睡觉/起床」等动作以及「说一句/嘀咕一句…」气泡，免打扰内外都可用、不占每日自主动作次数；免打扰外保持澜宝自主起念与用户指令两条路。",
+  "note": "1.8.282 适配 AstrBot 4.30.5 Skills-like（两阶段）工具调用：工具参数说明与 required 补全，其他功能不变。",
   "plugin_detail": {
-    "version": "1.8.280",
-    "url": "https://aka.doubaocdn.com/s/YKjrBx19E6",
-    "size": 285764,
-    "sha256": "cace886d77b89fc498e95c46f43e86c4011fbdd0a2a9cc2077f3b2c114c9388b",
-    "notes": "1.8.280 新增免打扰时段与聊天桌宠指令：dnd_enabled 默认开、dnd_hours 默认 23-8（支持跨零点，留空或 off 关闭）；免打扰时段内澜雨 App 的聊天请求摘掉全部工具（请求级，不碰全局 llm_tools、不影响其他平台），不注入桌宠小分身规则、忽略聊天里的 @@PET 自发起念、后台桌宠循环暂停；新增不依赖 llm_tool 的确定性聊天指令解析，支持「让桌宠去左下/右下/中下/左上/右上/中间」、「跳个舞/表演小提琴/写代码/睡觉/起床」等动作以及「说一句/嘀咕一句…」气泡，免打扰内外都可用、不占每日自主动作次数；免打扰外保持澜宝自主起念与用户指令两条路。"
+    "version": "1.8.282",
+    "url": "https://aka.doubaocdn.com/s/YYyiJ43HaS",
+    "size": 291397,
+    "sha256": "39f2d2599d3b60e8217263dc2b73b1b13fdcd65e626f7944dcc7f498b87708f5",
+    "notes": "1.8.282 适配 AstrBot 4.30.5 Skills-like（两阶段）工具调用：工具参数说明与 required 补全，其他功能不变。"
   },
   "plugins": [
     {
       "id": "astrbot_plugin_self_app",
       "name": "澜雨直连",
-      "version": "1.8.280",
-      "url": "https://aka.doubaocdn.com/s/YKjrBx19E6",
-      "size": 285764,
-      "sha256": "cace886d77b89fc498e95c46f43e86c4011fbdd0a2a9cc2077f3b2c114c9388b",
+      "version": "1.8.282",
+      "url": "https://aka.doubaocdn.com/s/YYyiJ43HaS",
+      "size": 291397,
+      "sha256": "39f2d2599d3b60e8217263dc2b73b1b13fdcd65e626f7944dcc7f498b87708f5",
       "required": true,
-      "notes": "1.8.280 新增免打扰时段与聊天桌宠指令：dnd_enabled 默认开、dnd_hours 默认 23-8（支持跨零点，留空或 off 关闭）；免打扰时段内澜雨 App 的聊天请求摘掉全部工具（请求级，不碰全局 llm_tools、不影响其他平台），不注入桌宠小分身规则、忽略聊天里的 @@PET 自发起念、后台桌宠循环暂停；新增不依赖 llm_tool 的确定性聊天指令解析，支持「让桌宠去左下/右下/中下/左上/右上/中间」、「跳个舞/表演小提琴/写代码/睡觉/起床」等动作以及「说一句/嘀咕一句…」气泡，免打扰内外都可用、不占每日自主动作次数；免打扰外保持澜宝自主起念与用户指令两条路。"
+      "notes": "1.8.282 适配 AstrBot 4.30.5 Skills-like（两阶段）工具调用：工具参数说明与 required 补全，其他功能不变。"
+    },
+    {
+      "id": "astrbot_plugin_lanyu_finder",
+      "name": "澜雨文件助手",
+      "version": "1.0.7",
+      "url": "https://aka.doubaocdn.com/s/84YrH5AM7C",
+      "size": 21229,
+      "sha256": "17351731e9d53743de53df96499044cd7f320ddffd6f2a04682bf91771451ec5",
+      "notes": "1.0.7 适配 AstrBot 4.30.5 Skills-like（两阶段）：文件助手工具参数说明与 required 补全，功能不变。",
+      "required": false
     },
     {
       "id": "astrbot_plugin_lanyu_tools",
       "name": "澜雨工具服务",
-      "version": "1.0.41",
-      "url": "https://aka.doubaocdn.com/s/O4wvvux34P",
-      "size": 633867,
-      "sha256": "895eb7b949a7b371ec90c79a6091ea4ce1b589505149bb90f74b955b4d8ad80b",
-      "notes": "1.0.41 修旧棋局被当成今天下的：快照启动恢复并按 gid 保留真实终局时间，旧终局重复 sync/chat 不刷新时间戳；战绩按棋局真实结束时间落盘，汇总标明历史战绩与日期。"
+      "version": "1.0.42",
+      "url": "https://aka.doubaocdn.com/s/4hHeoAWYuz",
+      "size": 636268,
+      "sha256": "b94173ebd705a2ec9c47ac67328da26be10e4fab2ef4bdeae4d0a6442f5a7e11",
+      "notes": "1.0.42 适配 AstrBot 4.30.5 Skills-like（两阶段）：search_avatar_images 参数说明补全，功能不变。"
     },
     {
       "id": "astrbot_plugin_lanyu_context",
       "name": "澜雨上下文压缩",
-      "version": "1.0.5",
-      "url": "https://aka.doubaocdn.com/s/GSrjTmjmCu",
-      "size": 9875,
-      "sha256": "ed550b314eb8371e9e82cfcadc42242e48943918edb544359b598ad3a1d6c72b",
-      "notes": "仅改署名：作者「义父的插件工坊」统一改为「减减」，功能与配置零改动"
+      "version": "1.0.6",
+      "url": "https://aka.doubaocdn.com/s/Hp13xX7E1p",
+      "size": 11856,
+      "sha256": "c768d004b1179cd6d9c0ecff4fe622efbe69e4d7613fab916fda6b40b7efea6f",
+      "notes": "1.0.6 加入 Skills-like（两阶段）兼容加载校验（无 LLM 工具），功能不变。"
     },
     {
       "id": "astrbot_plugin_lanyu_schedule",
       "name": "澜雨作息表",
-      "version": "1.6.0",
-      "url": "https://aka.doubaocdn.com/s/IyXyNoqB4D",
-      "size": 22736,
-      "sha256": "92cb1962ec8a31ad295501a4d6266c0d5ed5e5478fc017dcae85e85d45da1dcc",
-      "notes": "1.6.0 保留 08/11/14/17/20/23 六个检查点：到点必须填「已完成+感受」或「未完成+原因」，待办/进行中/缺感受/缺原因都算未填好并强制督促澜宝补；新增 mark_schedule_unfinished 工具；23 点后每 5 分钟强制催排明天直到排好；只督促不代填，提醒不推聊天框。"
+      "version": "1.6.1",
+      "url": "https://aka.doubaocdn.com/s/KPUq974bX6",
+      "size": 25123,
+      "sha256": "e37090aaa826a374ba4ee19732bb4ce6809726bee751ed3041ba6d6a16f8a2aa",
+      "notes": "1.6.1 适配 AstrBot 4.30.5 Skills-like（两阶段）：作息工具参数说明与 required 补全，功能不变。"
     },
     {
       "id": "astrbot_plugin_life_state",
       "name": "澜雨生命状态",
-      "version": "1.3.0",
-      "url": "https://aka.doubaocdn.com/s/3VQmmKUZBT",
-      "size": 39934,
-      "sha256": "9df6b7347ae09299570e29d4ea36101c89c1a45707f31424dd904494e963d9a9",
-      "notes": "1.3.0 睡意分档 + 睡眠深度 + 唤醒难度：睡意<75% 正常、75–85% 有点困、85–95% 困（作息窗口内可自动入睡）、≥95% 很困（任何时段强制入睡）。入睡按睡意定深度（≥95% 深睡，否则浅睡，睡满 1 小时自动加深）；唤醒浅睡一次即醒、深睡第一次只翻身哼一声、第二次才醒；自然醒浅睡按原时间、深睡延后 20–40 分钟；睡着期间 App 睡意条不低于 90%，状态文案带「浅睡/深睡」。顺手把午睡门槛从「腺苷>0.22、每分钟 3% 随机」改成「睡意≥85%」，不再出现睡意 22% 就躺下"
+      "version": "1.3.1",
+      "url": "https://aka.doubaocdn.com/s/Tr6qKAv3rO",
+      "size": 41517,
+      "sha256": "73a56f7fe756f8465ea58e7c0aa1997c27a1dfb6a3a7e8c01a9131e52c37dd9e",
+      "notes": "1.3.1 加入 Skills-like（两阶段）兼容加载校验（无 LLM 工具），功能不变。"
     },
     {
       "id": "astrbot_plugin_lan_sleep",
       "name": "澜雨晚安联动",
-      "version": "1.0.8",
-      "url": "https://aka.doubaocdn.com/s/XSr7Xrf4AN",
-      "size": 25829,
-      "sha256": "606d67b953024ec7f493b9242d7f83fd1990a94877bf10515d8377b63de5b716",
-      "notes": "仅改署名：作者「义父的插件工坊」统一改为「减减」，功能与配置零改动",
+      "version": "1.0.10",
+      "url": "https://aka.doubaocdn.com/s/mFJsFMV1Rd",
+      "size": 28494,
+      "sha256": "7f57f71f417606f4186a265602f88463e8716ae29d22e42f55fcf043d26c1974",
+      "notes": "1.0.10 加入 Skills-like（两阶段）兼容加载校验（无 LLM 工具），功能不变。",
       "required": false
     },
     {
       "id": "astrbot_plugin_lanyu_info",
       "name": "澜雨信息窗",
-      "version": "1.1.2",
-      "url": "https://aka.doubaocdn.com/s/wugjhTD1hC",
-      "size": 9256,
-      "sha256": "031adfe76ba61c1e34ab4ff44cea882a0fb167b068231d3fbf82c973b2c4f293",
-      "notes": "仅改署名：作者「义父的插件工坊」统一改为「减减」，功能与配置零改动"
+      "version": "1.1.4",
+      "url": "https://aka.doubaocdn.com/s/XdKfXArMUM",
+      "size": 12038,
+      "sha256": "9ba58e88c1690803740b4512f1a8246c4dcbfd157937fb454ac53b4460e818dc",
+      "notes": "1.1.4 适配 Skills-like（两阶段）：kan_rebang / du_rebang 补齐 Args 参数说明（source/query/limit、source/index/keyword），两阶段下模型可正常填参；功能不变。"
     },
     {
       "id": "astrbot_plugin_feiyu_lanzhi",
       "name": "澜雨绘图",
-      "version": "1.1.2",
-      "url": "https://aka.doubaocdn.com/s/Yo1EUAttR7",
-      "size": 9095,
-      "sha256": "575e17159f6fb5b99ddb4bd52f9ebc8f450f76a75591663696c25637acde195f",
-      "notes": "仅改署名：作者「义父的插件工坊」统一改为「减减」，功能与配置零改动"
+      "version": "1.1.3",
+      "url": "https://aka.doubaocdn.com/s/VQpbO4fWiu",
+      "size": 11088,
+      "sha256": "596a5c70775b0537a8f621f984104d9b70db4d885476c73a8fa964449406060c",
+      "notes": "1.1.3 加入 Skills-like（两阶段）兼容加载校验（无 LLM 工具），功能不变。"
     },
     {
       "id": "astrbot_plugin_sticker_book",
       "name": "澜雨表情簿",
-      "version": "1.1.14",
-      "url": "https://aka.doubaocdn.com/s/pjwJV0UupK",
-      "size": 46392,
-      "sha256": "45a1ddc7d077a6b529b7cf5c18a9af3d60be2c6ca54ef6efd6893b7ccbb83b1d",
-      "notes": "1.1.14 修复 AstrBot 后台插件页 iframe 拦截 window.confirm 导致「删除选中」点了没反应：删除、清空标签、识图选中、全库重扫全部改为按钮内 3 秒两步确认；新增卡片右上角「删除」和编辑弹窗「删除这张」入口，删除时同步清理原图与缩略图。"
+      "version": "1.1.15",
+      "url": "https://aka.doubaocdn.com/s/OOQLtJhr5U",
+      "size": 48638,
+      "sha256": "f61eadc27499d54448794252523db289efdb2458e5ee825ef2fc217a2c8169b5",
+      "notes": "1.1.15 适配 AstrBot 4.30.5 Skills-like（两阶段）：send_sticker 参数说明保留，功能不变。"
     },
     {
       "id": "astrbot_plugin_qwen_tts",
       "name": "澜雨语音合成",
-      "version": "1.9.5",
-      "url": "https://aka.doubaocdn.com/s/jkw2mjaIVv",
-      "size": 43566,
-      "sha256": "f91b21dbd2b1bb46c68c4031c0d596025a9d535c75a78be9e99bedbf2c873bf6",
-      "notes": "仅改署名：作者「义父的插件工坊」统一改为「减减」，功能与配置零改动"
+      "version": "1.9.8",
+      "url": "https://aka.doubaocdn.com/s/I1U0UQTAyb",
+      "size": 45252,
+      "sha256": "c453f60be301b20df05b5811685dbe80dad802a6a335b4f199d7c03131c49970",
+      "notes": "1.9.8 适配 AstrBot 4.30.5 Skills-like（两阶段）：watch_video / send_voice / set_voice / draw_image 参数说明与 required 补全，功能不变。"
     },
     {
       "id": "astrbot_plugin_songloft_bridge",
@@ -118,69 +128,79 @@
     {
       "id": "astrbot_plugin_lanyu_music_plus",
       "name": "澜雨音乐桥·增强版",
-      "version": "1.7.22",
-      "url": "https://aka.doubaocdn.com/s/cfAsn39Hv0",
-      "size": 2378179,
-      "sha256": "8dc7f26f6a52c95ba8806a309bca79559ecc82206d466e165e5394bb67b25707",
-      "notes": "1.7.22 修米家登录隔几天失效要重新扫码：续期回调轮换的 passToken 会立即落盘并另存根凭据（mi_root.json），主 token 文件损坏也能静默续期；音箱控制/推流校验设备层 data.code，设备拒绝不再被当成成功"
+      "version": "1.7.24",
+      "url": "https://aka.doubaocdn.com/s/gcX6G9ZHAp",
+      "size": 2407395,
+      "sha256": "c8fc01f8bae2fa9bc4e97c5d9ad6bce1b6b3a27ba8e55d56b7ffc1efb6d9d408",
+      "notes": "1.7.24 适配 AstrBot 4.30.5 Skills-like（两阶段）：工具参数说明与 required 补全，功能不变。"
     },
     {
       "id": "astrbot_plugin_memory_vault",
       "name": "澜雨记忆库",
-      "version": "0.9.5",
-      "url": "https://aka.doubaocdn.com/s/vFVacGwNHd",
-      "size": 108048,
-      "sha256": "d713f7daac682337a1dd34575abf8a5bf79898b59a0ad6d58206593c37e67056",
-      "notes": "0.9.5 借鉴高意义事件保护、情绪权重与遗忘曲线：新记忆自动带 importance / emotion / emotion_weight / protected，约定、边界、明确要求记住和重要档案受保护；召回按重要度、情绪与年龄平滑衰减；低价值旧记忆超期只标 stale 降权，不删除文件。保留 0.9.4 一键清空记忆库、0.9.3 识屏保留期等全部功能，旧 Markdown 记忆向后兼容。"
+      "version": "0.9.6",
+      "url": "https://aka.doubaocdn.com/s/WsaCiAF5B6",
+      "size": 110131,
+      "sha256": "f6578aa05a2751f3c71f4f14cb7782ece5c6de4f28d8a3a7551784c5e8a74897",
+      "notes": "0.9.6 适配 AstrBot 4.30.5 Skills-like（两阶段）：7 个记忆工具参数说明与 required 补全，功能不变。"
     },
     {
       "id": "astrbot_plugin_lanyu_backup",
       "name": "澜雨定时备份",
-      "version": "1.1.0",
-      "url": "https://aka.doubaocdn.com/s/TqhzpMMdkp",
-      "size": 30509,
-      "sha256": "1835381384f58b411fca612ebfc00d03eca0fa6959a744aa9ecc19323128fa7f",
-      "notes": "1.1.0 新增后台「备份恢复」视图：可查看坚果云云端备份、上传本地 zip 一键恢复，恢复前自动做本机保护备份并默认跳过备份插件自身配置（避免覆盖当前坚果云账号），恢复后提示重启 AstrBot；备份范围补齐 data_v4.db（SQLite 一致快照）、config/ 全部插件配置（含 API Key / 模型 ID）、cmd_config.json、作息表、情感自习、表情簿、生命状态、晚安联动、绘图状态、DeepSeek 用量和记忆库旁路收件箱；修正 selfapp 快照路径；含配置/Key 时强制 AES-256 加密，缺 pyzipper 或密码为空直接中止、不再退回明文；MD5 去重改按内容摘要，AES 包不再每次重复上传。"
+      "version": "1.1.1",
+      "url": "https://aka.doubaocdn.com/s/V56PpEOKGf",
+      "size": 32497,
+      "sha256": "b7cfc0542ac0758d04dceb65e9c555b7ade8175f1b1109cac90942cb03a8dd60",
+      "notes": "1.1.1 加入 Skills-like（两阶段）兼容加载校验（无 LLM 工具），功能不变。"
     },
     {
       "id": "astrbot_plugin_deepseek_usage",
       "name": "DeepSeek 用量管家",
-      "version": "1.2.6",
-      "url": "https://aka.doubaocdn.com/s/jM1tOQ9snd",
-      "size": 24893,
-      "sha256": "ecbb48d95822d3e341ff848337ace91794d3143f1c3667966d15aea2dad23b51",
+      "version": "1.2.7",
+      "url": "https://aka.doubaocdn.com/s/6FEV22Utsu",
+      "size": 26902,
+      "sha256": "c4e63e9bbcd73a452365be6a7cfd3033da5079e0c15aa931364de683ae772ee6",
       "required": false,
-      "notes": "1.2.6 余额查询支持中转站：官方走 /user/balance，WorldCodes 等 sub2api 中转走 /v1/usage（balance/remaining + 今日 actual_cost）；新增 balance_api 配置（auto/official/relay），自动从同域名的提供商取 key；美元账户时 20/5 元口径预警线自动折算成 3/1 美元，避免误报「白饭没了」。"
+      "notes": "1.2.7 适配 AstrBot 4.30.5 Skills-like（两阶段）：deepseek_wallet 参数说明补全，功能不变。"
     },
     {
       "id": "astrbot_plugin_emotion_study",
       "name": "情感自习",
-      "version": "1.0.2",
-      "url": "https://aka.doubaocdn.com/s/UcAv3Hm1CA",
-      "size": 73588,
-      "sha256": "747b0c8b43d2a1083a68f5fb9769916c3713a1f11160d55cb36655b7142b489c",
+      "version": "1.0.3",
+      "url": "https://aka.doubaocdn.com/s/2qgJVKSxtG",
+      "size": 75577,
+      "sha256": "8e9138d9fa0273d9ea6b7b35c57d3a28733bbdc9cfc551e59e4776cccec32dc0",
       "required": false,
-      "notes": "1.0.2 新增 AstrBot 后台管理页面（概览 / 卡片库 / 候选卡 / 情感事件 / 注入记录），支持搜索筛选、分页、详情弹窗，可直接在页面通过或丢弃候选卡并回填事件关联；补齐后台 Web API 与存储分页/搜索/统计方法。"
+      "notes": "1.0.3 加入 Skills-like（两阶段）兼容加载校验（无 LLM 工具），功能不变。"
     },
     {
       "id": "astrbot_plugin_lanyu_douyin",
       "name": "澜雨抖音",
-      "version": "0.22.1",
-      "url": "https://aka.doubaocdn.com/s/VDH1ZTkKYJ",
-      "size": 99223,
-      "sha256": "dc2f0fb83e41baac5426d88f3093abe02ca06d5cb2f8ebb836da09f8c5fc19f6",
+      "version": "0.23.2",
+      "url": "https://aka.doubaocdn.com/s/D9cD4sf79E",
+      "size": 104061,
+      "sha256": "cbc438996ed734612b6bb65199c4b753a5e7feeac712332c1b82d1958c80bfc3",
       "required": false,
-      "notes": "通过澜雨桌面/手机网桥读/回抖音私信与评论、刷抖音推荐并分享。0.22.1 发布作品遇到抖音创作者中心登录态失效时，把桌面发布脚本抓到的登录二维码经本机 self_app 直接发到澜雨桌面聊天（同二维码 180 秒内不重复发），并提示扫码后重试；若回退手机桥也失败会保留桌面二维码，不会丢。0.22.0 分享视频卡片支持手机网桥回退：手机桥新增 /v1/share-card（手机桥 0.2.8+/澜雨 App v207+），douyin_share_video 桌面桥优先，桌面不可用或明确未发出时自动回退手机桥；预检通过后超时/结果未确认不回退，避免重复分享。0.21.1 分享视频只看好友昵称：传了 who 就直接按昵称过白名单并走分享面板，不再强制查1v1私信联系人列表；只传 sec_uid 才尝试反查昵称，反查失败明确提示补 who。0.21.0 白名单只按抖音昵称完全一致匹配：修复 0.16.0 后只传 sec_uid 时把 sec_uid 当昵称导致昵称白名单误拦的问题；私信/分享白名单校验前会按 sec_uid 反查联系人真实昵称。0.20.0 手机桥支持发布作品：手机桥新增 /v1/work/publish（手机桥 0.2.7+/澜雨 App v205+），douyin_publish_work 支持桌面桥优先、桌面不可用或明确未发布失败时回退手机桥，POSIX 路径直走手机桥，超时/未确认不回退避免重复发布。0.19.0 评论短信验证自动接码：真 @ 评论触发抖音短信安全验证时，澜宝会在聊天里请减减发 6 位验证码，收到后自动提交手机桥完成填码/验证/回读，临时验证码不写入插件状态与日志；手机桥 0.2.6+（澜雨 App v203）支持 pending 验证任务与短信提交/取消接口。0.18.0 真 @ 评论支持手机网桥：开着手机桥时先 2 秒短超时预检桌面桥，桌面不可用且手机桥 0.2.5+（App v202）时自动走手机桥 /v1/comments/mention（容器 Chromium 点选 @ 弹层并回读 text_extra 校验绑定），旧手机桥快速报不支持不再等 360 秒超时。0.17.0 修复桌面关闭时发送仍卡到超时：开着手机桥时发私信/评论前先 2 秒短超时预检桌面桥 /douyin/dsh/status，预检失败直接走手机桥；预检通过后桌面发送超时仍不回退避免重复发送。0.16.0 有 sec_uid 不再拉联系人列表，发送工具设置单独超时并带耗时诊断。0.15.0 手机网桥支持单张图片：桌面网桥不可用时，私信和评论回复可带一张图片（文字可选），手机桥 0.2.3+ 支持，旧版手机桥会明确拒绝图片不静默降级；表情/收藏表情仍仅桌面桥支持。0.14.0 新增手机网桥回退：桌面网桥与手机网桥连通性分开检测，读取/回复私信与评论优先走桌面网桥，桌面不可用自动改用澜雨 App 内置手机桥（仅纯文字）；后台轮询沿用原逻辑但只提醒澜宝，不再强制必须回复或未回复重试，回不回、回什么由澜宝决定。0.13.2 修复在线更新包结构：去掉 ZIP 里的目录条目（views/ 等），兼容澜雨 App 在线更新解包器，避免在线安装失败；本地安装与选配乐功能不变。0.13.1 修复旧版 AstrBot 安装时误把 .astrbot-plugin 资源目录当文件读取导致的安装失败，移除该可选国际化目录，选配乐功能不变。0.13.0 发布器支持选抖音曲库配乐：douyin_publish_work 与 douyin_publish_generated_image 新增 music 参数（歌曲名/歌手/风格关键词），发布时在发布页「选择音乐」搜索、选用并回读实际歌名与作者；只支持抖音曲库音乐，不能上传本地音频文件，选不上会中止发布。0.12.0 lanyu_screenshot 截完图后会用视觉模型认一眼画面（应用/在干什么/主题），结果回给澜宝，并按 kind=screen_active 写进记忆库收件箱（「主动识屏」标识），与定时/桌宠截屏的 screen 分开；识别失败或命中隐私词只发图不写库。0.11.3 新增 lanyu_screenshot 主动整屏截图并发到当前聊天。0.11.2 让 douyin_comments_read 把评论里的图片/表情作为多模态 ImageContent 直接交给模型看懂，不再只返回链接；0.11.1 在 0.11.0 基础上合入私信/评论表情与图片媒体能力：douyin_dm_send 支持抖音原生/收藏表情（emoji）与图片（image_url/image_base64），douyin_comment_reply 支持带图评论，douyin_dm_read/douyin_comments_read 读出 [图]/[表情] 标注（评论区贴纸图片从 sticker.static_url 读取），后台收到带图私信时用 ImageInput 喂给澜宝理解，图片/表情发送同样受重复发送防护。0.11.0 新增 douyin_delete_work：澜宝可按作品 ID 删除当前登录账号自己已发布的一条作品（视频/图文/文章），只支持单条、调用即直接删除，不再二次确认；删除后回读作品列表确认消失，并支持可选 title 校验防止删错。0.10.0 新增 douyin_publish_generated_image：澜宝生图插件生成图片后，可把 AstrBot 侧本地路径、http(s) URL 或 base64 传回电脑，自动保存到 D:\\澜宝文件库\\图片 后再发布抖音图文，减减已授权无需确认；douyin_publish_work 的 kind=image 也兼容生图结果。0.9.0 发布渠道从视频扩展到图文和文章：douyin_publish_work 新增 kind=image（1~35 张图片）与 kind=article（标题/摘要/正文<=20000字/必填封面/可选头图），不做全景视频；仍默认预览、confirm=true 才发布。0.8.1 修复私信/评论重复发送：同目标同正文 120 秒内幂等拦截，发送结果未确认不再自动重试；同时修复评论楼层丢失（通知 root_comment_id 透传、顶层评论自动识别、后台自动补楼根，配合澜雨桌面新版发布器直接签名发送，不再依赖页面滚动找楼层）。0.8.0 发作品支持真 @ 好友（mentions 参数，多个昵称用逗号分隔，最多 5 个），发布时走抖音 @ 弹层点选并回读 mention 节点，支持同时 @ 多人；仍受 @ 白名单过滤，同名歧义/找不到会中止发布。0.7.1 修复 lanyu_files_search 的 limit 参数类型标注导致 AstrBot 插件加载失败。0.7.0 新增 lanyu_files_search：通过澜雨桌面本机 Everything 索引静默搜索电脑文件（默认只搜视频，不打开 Everything 窗口），配合 douyin_publish_work 可按文件名或最新视频直接发作品。0.6.0 新增 douyin_publish_work：用当前登录账号在抖音创作者中心发布视频作品，支持标题/描述/可见范围（公开、好友、仅自己可见），默认先预览、confirm=true 才真正上传发布，发布后回读 aweme_id 并如实报告登录/安全验证/未确认；活跃状态改为调用任意抖音工具（含插件自动触发）即续期，不再只靠轮询到新消息；检测到新私信/新评论时插件不代发，但强制澜宝必须调用发送工具回复，未调用会重试。0.5.2 修复评论区真 @ 假成功：发布前强制校验真正的 mention token、拒绝补普通 @ 文本；同名候选多账号直接报歧义，不再按宽度瞎点；发布后回读评论接口 text_extra 并核对目标 sec_uid；识别抖音安全验证/未真正发布，明确报失败不再假成功。0.5.1 新增：独立「澜雨抖音 · 设置」页面（大表单改白名单/开关/关键词/轮询/自动刷，支持从联系人列表点选加入）；白名单三套分离且各自带开关，可直接填抖音昵称或 sec_uid；分享白名单独立；回复评论不再按白名单过滤；静默轮询默认 300 秒并可后台修改。0.5.0：douyin_feed 刷推荐流、关注关键词、douyin_share_video 分享卡片、douyin_comment_mention 评论区真 @、可选后台自动刷。"
+      "notes": "0.23.2 适配 AstrBot 4.30.5 Skills-like（两阶段）：抖音工具参数说明与 required 补全，功能不变。"
     },
     {
       "id": "astrbot_plugin_media_lens",
       "name": "媒体理解",
-      "version": "0.1.4",
-      "url": "https://aka.doubaocdn.com/s/QzkhQm10vU",
-      "size": 11512,
-      "sha256": "68f246cbf027c95004d8e8241f8075b3fa332458011a3810d83b267003f80815",
+      "version": "0.1.5",
+      "url": "https://aka.doubaocdn.com/s/6XhfTUiIQU",
+      "size": 13544,
+      "sha256": "c0c05ba63b39c2e892796991f4ae70a801c0bcce1365cf0c7b247fa1cb578e71",
       "required": false,
-      "notes": "0.1.4 新插件「媒体理解」：消息带图时先用视觉模型读出事实证据再交给对话模型，只注入当前这一轮；同一张图（sha256 相同）命中缓存不重复调模型；主模型自己能看图、或 AstrBot 的「图片转述」开关确实开着并指定了模型时不插手。0.1.4 修「关了图片转述插件也跟着不干活」：必须「开关开着 + 指定了模型」同时成立才让框架负责，并把取图补强到 data:/base64:// 与组件落盘转换。"
+      "notes": "0.1.5 加入 Skills-like（两阶段）兼容加载校验（无 LLM 工具），功能不变。"
+    },
+    {
+      "id": "astrbot_plugin_mijia",
+      "name": "米家智能家居",
+      "version": "1.0.2",
+      "url": "https://aka.doubaocdn.com/s/UKazerotnX",
+      "size": 38449,
+      "sha256": "85ba7b9aef1cc9707d48c1adfa4bb3cbe8b59d8215e06efabf9dcf14bde21d16",
+      "notes": "1.0.2 适配 AstrBot 4.30.5 Skills-like（两阶段）：米家 4 个工具参数说明与 required 补全，功能不变。",
+      "required": false
     }
   ],
   "app": {
