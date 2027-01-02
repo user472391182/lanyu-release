@@ -175,12 +175,12 @@
     {
       "id": "astrbot_plugin_lanyu_douyin",
       "name": "澜雨抖音",
-      "version": "0.23.4",
-      "url": "https://aka.doubaocdn.com/s/KULGxPktDw",
-      "size": 105576,
-      "sha256": "49a851ee88b0b44f95869389092076349b579416a244494244ae30f1bf64694b",
+      "version": "0.24.0",
+      "url": "https://aka.doubaocdn.com/s/XDGt6LCUm2",
+      "size": 112389,
+      "sha256": "ef0cb4b0bbb8741f1064c905b49504c8a603512113c906efc9d69f62c5e28cab",
       "required": false,
-      "notes": "0.23.4 抖音公共规则改为关键词触发：仅在当前消息/最近 4 条上下文命中抖音关键词（与 self_app 抖音工具门控对齐）或抖音自动轮次时注入 system_prompt，普通聊天不再每轮白带规则；工具兼容与业务逻辑不变。"
+      "notes": "0.24.0 基于 0.23.4 合入关注能力：douyin_check_new 新增 action=following 看关注列表、action=follow 单次关注、action=unfollow 单次取关（优先 sec_uid/主页链接，重名不猜，dry=true 预览，真实主页点击并回读确认，不批量、不自动回关，默认每日各 20 次）；互动通知 type=33「关注了你」只作新粉丝提醒，不自动回关/私信，首次升级建立新粉丝基线；创作者中心登录失效二维码可推送到澜雨桌面聊天（同二维码 180 秒内不重复）；保留 0.23.4 公共规则关键词触发与 0.23.3 今日用量统计，并补充关注相关触发词。"
     },
     {
       "id": "astrbot_plugin_media_lens",
