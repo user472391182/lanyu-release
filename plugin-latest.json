@@ -1,28 +1,28 @@
 {
   "plugin": "astrbot_plugin_self_app",
-  "version": "1.8.282",
-  "url": "https://aka.doubaocdn.com/s/YYyiJ43HaS",
-  "size": 291397,
-  "sha256": "39f2d2599d3b60e8217263dc2b73b1b13fdcd65e626f7944dcc7f498b87708f5",
+  "version": "1.8.283",
+  "url": "https://aka.doubaocdn.com/s/oEHUeViJ0n",
+  "size": 291322,
+  "sha256": "a551b13823b2d54e4181787bfdd62d6386f5e3c62d09f8adabde465e7f7f3fed",
   "layout": "flat",
-  "note": "1.8.282 适配 AstrBot 4.30.5 Skills-like（两阶段）工具调用：工具参数说明与 required 补全，其他功能不变。",
+  "note": "1.8.283 修复桌宠自发起念报错：_pet_self_intents_runner 误在 SelfAppPlatform 实例上调用只属于 SelfAppPlugin 的 _pet_send_obj，导致日志反复出现「桌宠自动控制检查出错：'SelfAppPlatform' object has no attribute '_pet_send_obj'」；改为走 SelfAppPlugin 的未绑定方法，其他功能不变。",
   "plugin_detail": {
-    "version": "1.8.282",
-    "url": "https://aka.doubaocdn.com/s/YYyiJ43HaS",
-    "size": 291397,
-    "sha256": "39f2d2599d3b60e8217263dc2b73b1b13fdcd65e626f7944dcc7f498b87708f5",
-    "notes": "1.8.282 适配 AstrBot 4.30.5 Skills-like（两阶段）工具调用：工具参数说明与 required 补全，其他功能不变。"
+    "version": "1.8.283",
+    "url": "https://aka.doubaocdn.com/s/oEHUeViJ0n",
+    "size": 291322,
+    "sha256": "a551b13823b2d54e4181787bfdd62d6386f5e3c62d09f8adabde465e7f7f3fed",
+    "notes": "1.8.283 修复桌宠自发起念报错：_pet_self_intents_runner 误在 SelfAppPlatform 实例上调用只属于 SelfAppPlugin 的 _pet_send_obj，导致日志反复出现「桌宠自动控制检查出错：'SelfAppPlatform' object has no attribute '_pet_send_obj'」；改为走 SelfAppPlugin 的未绑定方法，其他功能不变。"
   },
   "plugins": [
     {
       "id": "astrbot_plugin_self_app",
       "name": "澜雨直连",
-      "version": "1.8.282",
-      "url": "https://aka.doubaocdn.com/s/YYyiJ43HaS",
-      "size": 291397,
-      "sha256": "39f2d2599d3b60e8217263dc2b73b1b13fdcd65e626f7944dcc7f498b87708f5",
+      "version": "1.8.283",
+      "url": "https://aka.doubaocdn.com/s/oEHUeViJ0n",
+      "size": 291322,
+      "sha256": "a551b13823b2d54e4181787bfdd62d6386f5e3c62d09f8adabde465e7f7f3fed",
       "required": true,
-      "notes": "1.8.282 适配 AstrBot 4.30.5 Skills-like（两阶段）工具调用：工具参数说明与 required 补全，其他功能不变。"
+      "notes": "1.8.283 修复桌宠自发起念报错：_pet_self_intents_runner 误在 SelfAppPlatform 实例上调用只属于 SelfAppPlugin 的 _pet_send_obj，导致日志反复出现「桌宠自动控制检查出错：'SelfAppPlatform' object has no attribute '_pet_send_obj'」；改为走 SelfAppPlugin 的未绑定方法，其他功能不变。"
     },
     {
       "id": "astrbot_plugin_lanyu_finder",
@@ -175,12 +175,12 @@
     {
       "id": "astrbot_plugin_lanyu_douyin",
       "name": "澜雨抖音",
-      "version": "0.23.2",
-      "url": "https://aka.doubaocdn.com/s/D9cD4sf79E",
-      "size": 104061,
-      "sha256": "cbc438996ed734612b6bb65199c4b753a5e7feeac712332c1b82d1958c80bfc3",
+      "version": "0.23.3",
+      "url": "https://aka.doubaocdn.com/s/5Ud7WNSDS2",
+      "size": 104778,
+      "sha256": "0b07c1387020ca77fc806d2de78885d7130f3af46f55890ec1870edfe2e64172",
       "required": false,
-      "notes": "0.23.2 适配 AstrBot 4.30.5 Skills-like（两阶段）：抖音工具参数说明与 required 补全，功能不变。"
+      "notes": "0.23.3 新增今日用量记录：后台自动/手动刷到的视频数、后台自动/手动回评论数、后台自动/手动回私信数写入 usage_state.json（按天重置），供 self_app 状态页「抖音今日」读取；工具兼容与业务逻辑不变。"
     },
     {
       "id": "astrbot_plugin_media_lens",
